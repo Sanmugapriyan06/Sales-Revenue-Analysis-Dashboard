@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales & Revenue Analysis Dashboard</title>
+    <!-- Google Fonts: Inter & Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- ApexCharts -->
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+    <!-- CSS Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar: Slicers / Filters -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-container">
+                    <svg class="logo" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L2 7L12 12L22 7L12 2Z" fill="var(--primary-color)" stroke="var(--primary-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 17L12 22L22 17" stroke="var(--primary-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M2 12L12 17L22 12" stroke="var(--primary-color)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    <span class="logo-text">ApexCorp</span>
+                </div>
+                <button class="reset-btn" id="reset-filters" title="Reset all filters">
+                    <i data-lucide="rotate-ccw"></i> Reset Filters
+                </button>
+            </div>
+            
+            <div class="slicers-container">
+                <!-- Date Filter -->
+                <div class="slicer-card">
+                    <div class="slicer-header">
+                        <i data-lucide="calendar"></i>
+                        <span>Date Range</span>
+                    </div>
+                    <div class="slicer-body">
+                        <div class="date-inputs">
+                            <div>
+                                <label for="start-date">Start</label>
+                                <input type="date" id="start-date">
+                            </div>
+                            <div>
+                                <label for="end-date">End</label>
+                                <input type="date" id="end-date">
+                            </div>
+                        </div>
+                        <input type="range" id="date-slider" class="range-slider" min="0" max="100" value="0">
+                        <span class="slider-hint">Slide to adjust start date</span>
+                    </div>
+                </div>
+
+                <!-- Product Category Filter -->
+                <div class="slicer-card">
+                    <div class="slicer-header">
+                        <i data-lucide="tag"></i>
+                        <span>Product Category</span>
+                    </div>
+                    <div class="slicer-body" id="category-slicer">
+                        <!-- Dynamic Checkboxes -->
+                    </div>
+                </div>
+
+                <!-- Region Filter -->
+                <div class="slicer-card">
+                    <div class="slicer-header">
+                        <i data-lucide="globe"></i>
+                        <span>Region</span>
+                    </div>
+                    <div class="slicer-body" id="region-slicer">
+                        <!-- Dynamic Checkboxes -->
+                    </div>
+                </div>
+
+                <!-- State Filter -->
+                <div class="slicer-card">
+                    <div class="slicer-header">
+                        <i data-lucide="map-pin"></i>
+                        <span>State</span>
+                    </div>
+                    <div class="slicer-body">
+                        <select id="state-select" class="slicer-select">
+                            <option value="">All States</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Sales Representative Filter -->
+                <div class="slicer-card">
+                    <div class="slicer-header">
+                        <i data-lucide="users"></i>
+                        <span>Sales Representative</span>
+                    </div>
+                    <div class="slicer-body">
+                        <select id="rep-select" class="slicer-select">
+                            <option value="">All Representatives</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Payment Mode Filter -->
+                <div class="slicer-card">
+                    <div class="slicer-header">
+                        <i data-lucide="credit-card"></i>
+                        <span>Payment Mode</span>
+                    </div>
+                    <div class="slicer-body" id="payment-slicer">
+                        <!-- Dynamic Checkboxes -->
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sidebar-footer">
+                <span class="system-time">Local Time: <span id="time-display">11:21 AM</span></span>
+            </div>
+        </aside>
+
+        <!-- Main Dashboard View -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-title-container">
+                    <h1>Sales & Revenue Analysis Dashboard</h1>
+                    <p class="subtitle">Real-time enterprise reporting and performance metrics</p>
+                </div>
+                <div class="header-actions">
+                    <button class="action-btn" id="export-csv">
+                        <i data-lucide="download"></i> Export Data (CSV)
+                    </button>
+                    <button class="action-btn primary" id="show-dax-btn">
+                        <i data-lucide="code-2"></i> View DAX Formulas
+                    </button>
+                </div>
+            </header>
+
+            <!-- DAX Formulas Modal / Card -->
+            <div class="dax-modal" id="dax-modal" style="display: none;">
+                <div class="dax-modal-content">
+                    <div class="dax-modal-header">
+                        <h3><i data-lucide="calculator"></i> Power BI DAX Measures</h3>
+                        <button class="close-btn" id="close-dax-btn">&times;</button>
+                    </div>
+                    <div class="dax-modal-body">
+                        <div class="dax-code-block">
+                            <strong>Total Sales</strong>
+                            <code>Total Sales = SUM('Sales'[Sales])</code>
+                        </div>
+                        <div class="dax-code-block">
+                            <strong>Total Revenue</strong>
+                            <code>Total Revenue = SUM('Sales'[Revenue])</code>
+                        </div>
+                        <div class="dax-code-block">
+                            <strong>Total Profit</strong>
+                            <code>Total Profit = SUM('Sales'[Profit])</code>
+                        </div>
+                        <div class="dax-code-block">
+                            <strong>Total Orders</strong>
+                            <code>Total Orders = DISTINCTCOUNT('Sales'[Order ID])</code>
+                        </div>
+                        <div class="dax-code-block">
+                            <strong>Average Order Value</strong>
+                            <code>Average Order Value = DIVIDE([Total Sales], [Total Orders])</code>
+                        </div>
+                        <div class="dax-code-block">
+                            <strong>Profit Margin (%)</strong>
+                            <code>Profit Margin = DIVIDE([Total Profit], [Total Revenue])</code>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KPI Summary Cards Row -->
+            <section class="kpi-section">
+                <!-- Total Sales -->
+                <div class="kpi-card" id="kpi-sales">
+                    <div class="kpi-icon-container bg-blue">
+                        <i data-lucide="shopping-bag"></i>
+                    </div>
+                    <div class="kpi-details">
+                        <span class="kpi-label">Total Sales</span>
+                        <h2 class="kpi-val" id="val-sales">$0.00</h2>
+                        <span class="kpi-trend positive" id="trend-sales"><i data-lucide="trending-up"></i> +0.0% vs prev</span>
+                    </div>
+                </div>
+                <!-- Total Revenue -->
+                <div class="kpi-card" id="kpi-revenue">
+                    <div class="kpi-icon-container bg-emerald">
+                        <i data-lucide="dollar-sign"></i>
+                    </div>
+                    <div class="kpi-details">
+                        <span class="kpi-label">Total Revenue</span>
+                        <h2 class="kpi-val" id="val-revenue">$0.00</h2>
+                        <span class="kpi-trend positive" id="trend-revenue"><i data-lucide="trending-up"></i> +0.0% vs prev</span>
+                    </div>
+                </div>
+                <!-- Total Profit -->
+                <div class="kpi-card" id="kpi-profit">
+                    <div class="kpi-icon-container bg-purple">
+                        <i data-lucide="bar-chart-3"></i>
+                    </div>
+                    <div class="kpi-details">
+                        <span class="kpi-label">Total Profit</span>
+                        <h2 class="kpi-val" id="val-profit">$0.00</h2>
+                        <span class="kpi-trend positive" id="trend-profit"><i data-lucide="trending-up"></i> +0.0% vs prev</span>
+                    </div>
+                </div>
+                <!-- Total Orders -->
+                <div class="kpi-card" id="kpi-orders">
+                    <div class="kpi-icon-container bg-orange">
+                        <i data-lucide="package"></i>
+                    </div>
+                    <div class="kpi-details">
+                        <span class="kpi-label">Total Orders</span>
+                        <h2 class="kpi-val" id="val-orders">0</h2>
+                        <span class="kpi-trend neutral" id="trend-orders"><i data-lucide="minus"></i> 0.0% vs prev</span>
+                    </div>
+                </div>
+                <!-- Avg Order Value -->
+                <div class="kpi-card" id="kpi-aov">
+                    <div class="kpi-icon-container bg-indigo">
+                        <i data-lucide="trending-up"></i>
+                    </div>
+                    <div class="kpi-details">
+                        <span class="kpi-label">Avg Order Value</span>
+                        <h2 class="kpi-val" id="val-aov">$0.00</h2>
+                        <span class="kpi-trend positive" id="trend-aov"><i data-lucide="trending-up"></i> +0.0% vs prev</span>
+                    </div>
+                </div>
+                <!-- Profit Margin -->
+                <div class="kpi-card" id="kpi-margin">
+                    <div class="kpi-icon-container bg-rose">
+                        <i data-lucide="percent"></i>
+                    </div>
+                    <div class="kpi-details">
+                        <span class="kpi-label">Profit Margin</span>
+                        <h2 class="kpi-val" id="val-margin">0.0%</h2>
+                        <span class="kpi-trend positive" id="trend-margin"><i data-lucide="trending-up"></i> +0.0% vs prev</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Charts Area -->
+            <!-- 1. Center Trend Section -->
+            <section class="dashboard-row trend-row">
+                <div class="chart-card full-width">
+                    <div class="chart-header">
+                        <div>
+                            <h3>Monthly Performance Trend</h3>
+                            <span class="card-subtitle">Monthly breakdown of Total Sales vs Total Revenue</span>
+                        </div>
+                        <div class="chart-legend">
+                            <span class="legend-item"><span class="legend-color sales"></span>Sales</span>
+                            <span class="legend-item"><span class="legend-color revenue"></span>Revenue</span>
+                        </div>
+                    </div>
+                    <div class="chart-body">
+                        <div id="monthly-trend-chart" class="main-chart"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Middle Row: Regional / Product Categories Analysis (Left) vs Top Products / Sales Rep (Right) -->
+            <div class="dashboard-grid">
+                <!-- Left Column: Category & Regional Analysis -->
+                <div class="grid-column">
+                    <!-- Regional Sales (Custom Map) -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <div>
+                                <h3>Sales by Region</h3>
+                                <span class="card-subtitle">Geographic distribution of sales (Click region to filter)</span>
+                            </div>
+                        </div>
+                        <div class="chart-body map-container">
+                            <!-- Stylized USA Region SVG Map -->
+                            <svg id="region-map" viewBox="0 0 800 500" class="usa-svg">
+                                <g id="map-states">
+                                    <!-- West Region -->
+                                    <path id="map-west" class="map-region-path" data-region="West" d="M30,100 L120,70 L280,70 L280,180 L220,180 L220,320 L160,350 L100,450 L30,420 Z" />
+                                    <!-- Central Region -->
+                                    <path id="map-central" class="map-region-path" data-region="Central" d="M280,70 L480,70 L480,240 L380,240 L380,300 L440,300 L460,450 L270,450 L220,320 L220,180 L280,180 Z" />
+                                    <!-- South Region -->
+                                    <path id="map-south" class="map-region-path" data-region="South" d="M480,240 L620,240 L650,300 L720,320 L780,450 L700,450 L590,380 L460,450 L440,300 L380,300 L380,240 Z" />
+                                    <!-- East Region -->
+                                    <path id="map-east" class="map-region-path" data-region="East" d="M480,70 L720,70 L780,150 L750,220 L720,320 L650,300 L620,240 L480,240 Z" />
+                                </g>
+                                <!-- Regional Labels & Hover Anchors -->
+                                <g class="map-labels">
+                                    <rect class="map-label-bg" x="110" y="210" width="80" height="28" rx="5" />
+                                    <text x="150" y="228" class="map-label" text-anchor="middle">WEST</text>
+                                    
+                                    <rect class="map-label-bg" x="310" y="190" width="100" height="28" rx="5" />
+                                    <text x="360" y="208" class="map-label" text-anchor="middle">CENTRAL</text>
+                                    
+                                    <rect class="map-label-bg" x="510" y="320" width="90" height="28" rx="5" />
+                                    <text x="555" y="338" class="map-label" text-anchor="middle">SOUTH</text>
+                                    
+                                    <rect class="map-label-bg" x="590" y="130" width="80" height="28" rx="5" />
+                                    <text x="630" y="148" class="map-label" text-anchor="middle">EAST</text>
+                                </g>
+                            </svg>
+                            <div class="map-legend">
+                                <span class="legend-pill west">West</span>
+                                <span class="legend-pill central">Central</span>
+                                <span class="legend-pill south">South</span>
+                                <span class="legend-pill east">East</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sales by Product Category -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <div>
+                                <h3>Sales by Product Category</h3>
+                                <span class="card-subtitle">Volume breakdown across categories</span>
+                            </div>
+                        </div>
+                        <div class="chart-body">
+                            <div id="sales-category-chart"></div>
+                        </div>
+                    </div>
+
+                    <!-- Profit by Category -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <div>
+                                <h3>Profit by Product Category</h3>
+                                <span class="card-subtitle">Direct profit breakdown per group</span>
+                            </div>
+                        </div>
+                        <div class="chart-body">
+                            <div id="profit-category-chart"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Top Products & Sales Performance -->
+                <div class="grid-column">
+                    <!-- Top 10 Products by Revenue -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <div>
+                                <h3>Top 10 Products by Revenue</h3>
+                                <span class="card-subtitle">Highest grossing items sold</span>
+                            </div>
+                        </div>
+                        <div class="chart-body">
+                            <div id="top-products-chart"></div>
+                        </div>
+                    </div>
+
+                    <!-- Revenue by Sales Representative -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <div>
+                                <h3>Revenue by Sales Representative</h3>
+                                <span class="card-subtitle">Sales contribution per agent</span>
+                            </div>
+                        </div>
+                        <div class="chart-body">
+                            <div id="sales-rep-chart"></div>
+                        </div>
+                    </div>
+
+                    <!-- Payment Mode Distribution -->
+                    <div class="chart-card">
+                        <div class="chart-header">
+                            <div>
+                                <h3>Payment Mode Distribution</h3>
+                                <span class="card-subtitle">Preferred payment methods of customers</span>
+                            </div>
+                        </div>
+                        <div class="chart-body">
+                            <div id="payment-mode-chart" class="flex-center"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Insights Section -->
+            <section class="insights-section">
+                <div class="chart-card full-width">
+                    <div class="chart-header">
+                        <div class="insights-header-left">
+                            <i data-lucide="sparkles" class="insights-icon"></i>
+                            <h3>Dynamic Business Insights</h3>
+                        </div>
+                        <span class="card-subtitle">Automatically updated based on active filters</span>
+                    </div>
+                    <div class="chart-body">
+                        <div class="insights-grid" id="insights-container">
+                            <!-- Dynamic Insights Cards will go here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Detailed Sales Table Section -->
+            <section class="table-section">
+                <div class="chart-card full-width">
+                    <div class="table-header-row">
+                        <div>
+                            <h3>Detailed Transaction Records</h3>
+                            <span class="card-subtitle">Filtered sales data table</span>
+                        </div>
+                        <div class="table-controls">
+                            <div class="search-box">
+                                <i data-lucide="search"></i>
+                                <input type="text" id="table-search" placeholder="Search orders, products, customers...">
+                            </div>
+                            <div class="page-size-selector">
+                                <label for="page-size">Show</label>
+                                <select id="page-size">
+                                    <option value="10">10</option>
+                                    <option value="25">25</option>
+                                    <option value="50">50</option>
+                                    <option value="100">100</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="table-wrapper">
+                        <table id="sales-table">
+                            <thead>
+                                <tr>
+                                    <th class="sortable" data-sort="Order ID">Order ID <i class="sort-icon" data-lucide="chevrons-up-down"></i></th>
+                                    <th class="sortable" data-sort="Order Date">Date <i class="sort-icon" data-lucide="chevrons-up-down"></i></th>
+                                    <th class="sortable" data-sort="Product Name">Product Name <i class="sort-icon" data-lucide="chevrons-up-down"></i></th>
+                                    <th class="sortable" data-sort="Customer Name">Customer <i class="sort-icon" data-lucide="chevrons-up-down"></i></th>
+                                    <th class="sortable" data-sort="Quantity Sold">Qty <i class="sort-icon" data-lucide="chevrons-up-down"></i></th>
+                                    <th class="sortable" data-sort="Total Sales">Sales <i class="sort-icon" data-lucide="chevrons-up-down"></i></th>
+                                    <th class="sortable" data-sort="Revenue">Revenue <i class="sort-icon" data-lucide="chevrons-up-down"></i></th>
+                                    <th class="sortable" data-sort="Profit">Profit <i class="sort-icon" data-lucide="chevrons-up-down"></i></th>
+                                </tr>
+                            </thead>
+                            <tbody id="table-body">
+                                <!-- Dynamic rows -->
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-footer">
+                        <span id="table-showing-text">Showing 1 to 10 of 1000 entries</span>
+                        <div class="pagination-controls" id="pagination-controls">
+                            <!-- Dynamic page buttons -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Preloaded Data script -->
+    <script src="data.js"></script>
+    <!-- Application script -->
+    <script src="app.js"></script>
+    <script>
+        // Init Lucide Icons on load
+        lucide.createIcons();
+    </script>
+</body>
+</html>

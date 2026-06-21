@@ -1,0 +1,1001 @@
+Order ID,Order Date,Customer Name,Customer ID,Product Name,Product Category,Region,State,City,Sales Representative,Quantity Sold,Unit Price,Discount (%),Total Sales,Revenue,Profit,Cost,Payment Mode
+ORD-10146,2025-01-01,Summit Enterprises,CUST-1009,Jackets,Apparel,East,Massachusetts,Worcester,Robert Chen,2,108.81,0,217.62,217.62,109.1,108.52,Credit Card
+ORD-10968,2025-01-01,Beacon Systems,CUST-1010,Smartphones,Technology,Central,Ohio,Cleveland,Emma Rodriguez,1,915.78,0,915.78,915.78,340.42,575.36,Bank Transfer
+ORD-10669,2025-01-02,David Wilson,CUST-5005,Smartphones,Technology,South,Georgia,Savannah,James Wilson,1,981.9,0,981.9,981.9,314.95,666.95,Credit Card
+ORD-10569,2025-01-03,Alpha Retailers,CUST-1004,Table Lamps,Furniture,East,Massachusetts,Worcester,Sarah Jenkins,1,62.42,5,62.42,59.3,17.28,42.02,Bank Transfer
+ORD-10392,2025-01-04,Global Industries,CUST-1002,Sneakers,Apparel,West,Washington,Seattle,Jessica Taylor,5,92.9,0,464.5,464.5,212.04,252.46,PayPal
+ORD-10467,2025-01-04,Alpha Retailers,CUST-1004,Smartphones,Technology,West,Washington,Spokane,Michael Chang,2,923.38,0,1846.76,1846.76,723.97,1122.79,PayPal
+ORD-10497,2025-01-04,Apex Solutions,CUST-1007,Monitors,Technology,East,Pennsylvania,Philadelphia,Robert Chen,2,361.41,0,722.82,722.82,257.59,465.23,Credit Card
+ORD-10083,2025-01-05,Robert Vance,CUST-5009,Bookshelves,Furniture,Central,Illinois,Springfield,Emma Rodriguez,5,224.31,0,1121.55,1121.55,329.15,792.4,Cash
+ORD-10985,2025-01-05,Patricia Green,CUST-5008,Filing Cabinets,Furniture,South,North Carolina,Raleigh,James Wilson,1,186.61,5,186.61,177.28,34.66,142.62,Cash
+ORD-10811,2025-01-06,Nexus Ventures,CUST-1006,Backpacks,Apparel,East,Massachusetts,Boston,Robert Chen,1,62.39,0,62.39,62.39,30.57,31.82,PayPal
+ORD-10186,2025-01-08,James Carter,CUST-5007,Tablets,Technology,West,California,San Francisco,Michael Chang,1,563.33,5,563.33,535.16,133.97,401.19,Credit Card
+ORD-10208,2025-01-08,David Wilson,CUST-5005,Socks,Apparel,West,California,Los Angeles,Michael Chang,5,12.24,5,61.2,58.14,29.83,28.31,Credit Card
+ORD-10724,2025-01-08,Patricia Green,CUST-5008,Envelopes,Office Supplies,East,Massachusetts,Boston,Sarah Jenkins,13,8.91,5,115.83,110.04,65.18,44.86,PayPal
+ORD-10918,2025-01-08,John Doe,CUST-5001,Envelopes,Office Supplies,Central,Ohio,Cleveland,David Miller,15,8.93,5,133.95,127.25,75.07,52.18,Cash
+ORD-10563,2025-01-09,Michael Johnson,CUST-5003,Table Lamps,Furniture,South,Florida,Tampa,James Wilson,2,59.79,0,119.58,119.58,37.17,82.41,Bank Transfer
+ORD-10914,2025-01-09,Robert Vance,CUST-5009,Desks,Furniture,Central,Illinois,Springfield,David Miller,1,453.17,0,453.17,453.17,150.52,302.65,Cash
+ORD-10945,2025-01-10,TechStart LLC,CUST-1003,Pens & Markers,Office Supplies,West,Washington,Seattle,Jessica Taylor,10,6.05,0,60.5,60.5,36.39,24.11,Credit Card
+ORD-10352,2025-01-11,Beacon Systems,CUST-1010,Laptops,Technology,West,California,San Diego,Jessica Taylor,3,1411.49,0,4234.47,4234.47,1412.39,2822.08,Credit Card
+ORD-10627,2025-01-11,Global Industries,CUST-1002,Bookshelves,Furniture,West,Washington,Spokane,Michael Chang,1,228.19,0,228.19,228.19,61.41,166.78,Credit Card
+ORD-10338,2025-01-12,Robert Vance,CUST-5009,Binders,Office Supplies,Central,Ohio,Columbus,David Miller,4,12.0,0,48.0,48.0,29.63,18.37,Bank Transfer
+ORD-10823,2025-01-12,Sarah Connor,CUST-5006,Office Chairs,Furniture,East,Pennsylvania,Philadelphia,Robert Chen,1,274.72,0,274.72,274.72,89.77,184.95,Bank Transfer
+ORD-10406,2025-01-13,Emily Davis,CUST-5004,Jackets,Apparel,South,Florida,Tampa,Amanda Martinez,2,113.79,5,227.58,216.2,100.55,115.65,Bank Transfer
+ORD-10312,2025-01-14,John Doe,CUST-5001,Desks,Furniture,South,North Carolina,Raleigh,Amanda Martinez,1,428.29,0,428.29,428.29,147.16,281.13,Credit Card
+ORD-10331,2025-01-14,Michael Johnson,CUST-5003,Desks,Furniture,South,Florida,Tampa,Amanda Martinez,2,446.93,0,893.86,893.86,304.48,589.38,Credit Card
+ORD-10716,2025-01-14,Sarah Connor,CUST-5006,T-shirts,Apparel,Central,Ohio,Columbus,Emma Rodriguez,4,27.1,0,108.4,108.4,56.76,51.64,Bank Transfer
+ORD-10054,2025-01-15,Emily Davis,CUST-5004,Jackets,Apparel,South,North Carolina,Charlotte,Amanda Martinez,3,113.61,0,340.83,340.83,183.94,156.89,Credit Card
+ORD-10324,2025-01-16,Beacon Systems,CUST-1010,Jackets,Apparel,South,Florida,Miami,James Wilson,3,105.28,0,315.84,315.84,166.09,149.75,Credit Card
+ORD-10612,2025-01-16,John Doe,CUST-5001,Paper,Office Supplies,Central,Illinois,Chicago,David Miller,3,15.63,0,46.89,46.89,27.76,19.13,PayPal
+ORD-10434,2025-01-17,Summit Enterprises,CUST-1009,Table Lamps,Furniture,Central,Illinois,Chicago,David Miller,4,57.9,0,231.6,231.6,57.52,174.08,Bank Transfer
+ORD-10240,2025-01-19,Sarah Connor,CUST-5006,Backpacks,Apparel,Central,Ohio,Cleveland,David Miller,4,62.79,10,251.16,226.04,94.86,131.18,Credit Card
+ORD-10395,2025-01-19,Sarah Connor,CUST-5006,Filing Cabinets,Furniture,East,Massachusetts,Worcester,Robert Chen,2,188.82,0,377.64,377.64,138.53,239.11,PayPal
+ORD-10548,2025-01-20,Linda Taylor,CUST-5010,Jackets,Apparel,Central,Ohio,Columbus,Emma Rodriguez,4,106.79,10,427.16,384.44,179.93,204.51,Credit Card
+ORD-10899,2025-01-20,Beacon Systems,CUST-1010,Socks,Apparel,West,Washington,Spokane,Michael Chang,6,11.65,15,69.9,59.42,25.46,33.96,PayPal
+ORD-10135,2025-01-21,Apex Solutions,CUST-1007,T-shirts,Apparel,South,Florida,Miami,Amanda Martinez,2,29.06,10,58.12,52.31,25.56,26.75,Credit Card
+ORD-10855,2025-01-21,Beacon Systems,CUST-1010,Pens & Markers,Office Supplies,West,Oregon,Eugene,Michael Chang,3,6.16,0,18.48,18.48,11.35,7.13,Credit Card
+ORD-10117,2025-01-22,Alpha Retailers,CUST-1004,Envelopes,Office Supplies,West,California,Sacramento,Michael Chang,3,8.88,5,26.64,25.31,15.63,9.68,Bank Transfer
+ORD-10445,2025-01-22,Nexus Ventures,CUST-1006,Sneakers,Apparel,West,California,San Francisco,Michael Chang,2,93.05,15,186.1,158.19,63.64,94.55,PayPal
+ORD-10710,2025-01-22,Beacon Systems,CUST-1010,Laptops,Technology,South,North Carolina,Charlotte,James Wilson,1,1499.34,0,1499.34,1499.34,450.14,1049.2,Credit Card
+ORD-10325,2025-01-23,Pinnacle Group,CUST-1008,Smartphones,Technology,West,Washington,Spokane,Michael Chang,1,989.16,0,989.16,989.16,294.93,694.23,Credit Card
+ORD-10728,2025-01-23,Global Industries,CUST-1002,Paper,Office Supplies,West,California,Los Angeles,Michael Chang,14,15.38,5,215.32,204.55,122.38,82.17,PayPal
+ORD-10915,2025-01-23,Apex Solutions,CUST-1007,Filing Cabinets,Furniture,West,California,Los Angeles,Michael Chang,4,188.22,5,752.88,715.24,165.13,550.11,Credit Card
+ORD-10594,2025-01-24,Summit Enterprises,CUST-1009,Filing Cabinets,Furniture,East,Massachusetts,Boston,Robert Chen,2,184.66,0,369.32,369.32,101.97,267.35,Credit Card
+ORD-10699,2025-01-24,TechStart LLC,CUST-1003,Filing Cabinets,Furniture,South,Georgia,Atlanta,James Wilson,5,178.15,0,890.75,890.75,242.68,648.07,PayPal
+ORD-10498,2025-01-25,Beacon Systems,CUST-1010,Sneakers,Apparel,East,New York,Buffalo,Sarah Jenkins,5,88.9,0,444.5,444.5,238.82,205.68,Credit Card
+ORD-10585,2025-01-25,Global Industries,CUST-1002,Office Chairs,Furniture,East,Massachusetts,Boston,Sarah Jenkins,2,274.85,10,549.7,494.73,72.94,421.79,PayPal
+ORD-10714,2025-01-25,Michael Johnson,CUST-5003,Backpacks,Apparel,South,Florida,Tampa,James Wilson,3,64.02,5,192.06,182.46,95.38,87.08,Bank Transfer
+ORD-10896,2025-01-25,Michael Johnson,CUST-5003,Monitors,Technology,East,New York,Buffalo,Robert Chen,1,347.45,5,347.45,330.08,105.1,224.98,Credit Card
+ORD-10361,2025-01-26,Beacon Systems,CUST-1010,Accessories,Technology,South,North Carolina,Charlotte,Amanda Martinez,1,44.12,0,44.12,44.12,13.54,30.58,Cash
+ORD-10893,2025-01-26,Jane Smith,CUST-5002,Binders,Office Supplies,Central,Texas,San Antonio,David Miller,12,12.54,0,150.48,150.48,95.69,54.79,Bank Transfer
+ORD-10119,2025-01-27,Pinnacle Group,CUST-1008,Monitors,Technology,West,Oregon,Eugene,Michael Chang,2,336.42,5,672.84,639.2,230.52,408.68,Credit Card
+ORD-10525,2025-01-27,David Wilson,CUST-5005,Office Chairs,Furniture,South,Georgia,Atlanta,James Wilson,1,286.37,10,286.37,257.73,46.15,211.58,Cash
+ORD-10884,2025-01-27,John Doe,CUST-5001,Smartphones,Technology,East,New York,Buffalo,Robert Chen,1,950.18,5,950.18,902.67,331.79,570.88,Credit Card
+ORD-10553,2025-01-28,Emily Davis,CUST-5004,Desks,Furniture,West,California,San Diego,Jessica Taylor,1,472.04,0,472.04,472.04,133.97,338.07,Cash
+ORD-10148,2025-01-29,TechStart LLC,CUST-1003,Tablets,Technology,Central,Ohio,Cleveland,Emma Rodriguez,1,569.52,5,569.52,541.04,194.15,346.89,Cash
+ORD-10349,2025-01-29,James Carter,CUST-5007,T-shirts,Apparel,West,California,San Francisco,Jessica Taylor,4,28.37,5,113.48,107.81,56.74,51.07,Credit Card
+ORD-10032,2025-01-31,Acme Corporation,CUST-1001,Monitors,Technology,South,Georgia,Savannah,Amanda Martinez,1,340.64,0,340.64,340.64,118.91,221.73,Bank Transfer
+ORD-10588,2025-01-31,Global Industries,CUST-1002,T-shirts,Apparel,Central,Ohio,Columbus,Emma Rodriguez,3,28.3,5,84.9,80.66,41.2,39.46,Credit Card
+ORD-10839,2025-01-31,Jane Smith,CUST-5002,T-shirts,Apparel,South,North Carolina,Raleigh,Amanda Martinez,4,28.18,5,112.72,107.08,52.9,54.18,PayPal
+ORD-10614,2025-02-04,Emily Davis,CUST-5004,Monitors,Technology,West,California,San Diego,Michael Chang,1,334.46,0,334.46,334.46,130.44,204.02,Bank Transfer
+ORD-10623,2025-02-04,Patricia Green,CUST-5008,Table Lamps,Furniture,East,Pennsylvania,Philadelphia,Sarah Jenkins,3,58.84,0,176.52,176.52,53.47,123.05,Credit Card
+ORD-10494,2025-02-06,Acme Corporation,CUST-1001,Binders,Office Supplies,West,California,Los Angeles,Jessica Taylor,13,12.38,10,160.94,144.85,84.24,60.61,Credit Card
+ORD-10111,2025-02-07,Robert Vance,CUST-5009,Envelopes,Office Supplies,South,Georgia,Atlanta,Amanda Martinez,5,9.42,0,47.1,47.1,26.43,20.67,Credit Card
+ORD-10427,2025-02-07,Summit Enterprises,CUST-1009,Envelopes,Office Supplies,West,Oregon,Eugene,Jessica Taylor,15,8.69,5,130.35,123.83,76.74,47.09,Credit Card
+ORD-10436,2025-02-07,Acme Corporation,CUST-1001,Desks,Furniture,East,New York,New York City,Robert Chen,1,465.06,0,465.06,465.06,170.89,294.17,Credit Card
+ORD-10608,2025-02-07,Apex Solutions,CUST-1007,Smartphones,Technology,Central,Ohio,Columbus,Emma Rodriguez,4,910.34,5,3641.36,3459.29,1076.62,2382.67,Bank Transfer
+ORD-10879,2025-02-07,Michael Johnson,CUST-5003,Jackets,Apparel,Central,Illinois,Chicago,David Miller,3,113.12,10,339.36,305.42,147.5,157.92,Bank Transfer
+ORD-10316,2025-02-08,Beacon Systems,CUST-1010,Backpacks,Apparel,West,California,Sacramento,Michael Chang,5,66.04,0,330.2,330.2,176.21,153.99,Bank Transfer
+ORD-10942,2025-02-08,John Doe,CUST-5001,Desks,Furniture,West,Washington,Seattle,Jessica Taylor,1,467.1,0,467.1,467.1,119.42,347.68,Credit Card
+ORD-10589,2025-02-09,TechStart LLC,CUST-1003,Backpacks,Apparel,South,Georgia,Atlanta,James Wilson,3,64.24,0,192.72,192.72,102.73,89.99,Credit Card
+ORD-10693,2025-02-09,Pinnacle Group,CUST-1008,Jackets,Apparel,South,Florida,Orlando,James Wilson,4,111.95,10,447.8,403.02,190.04,212.98,Credit Card
+ORD-10138,2025-02-10,Emily Davis,CUST-5004,Laptops,Technology,East,Pennsylvania,Philadelphia,Sarah Jenkins,2,1447.57,0,2895.14,2895.14,1016.99,1878.15,Credit Card
+ORD-10949,2025-02-11,Alpha Retailers,CUST-1004,Tablets,Technology,South,North Carolina,Raleigh,Amanda Martinez,1,573.37,0,573.37,573.37,176.18,397.19,PayPal
+ORD-10038,2025-02-13,Patricia Green,CUST-5008,Filing Cabinets,Furniture,East,New York,New York City,Sarah Jenkins,4,184.31,5,737.24,700.38,212.24,488.14,Credit Card
+ORD-10221,2025-02-13,Jane Smith,CUST-5002,Pens & Markers,Office Supplies,West,Washington,Seattle,Jessica Taylor,14,5.88,0,82.32,82.32,46.71,35.61,PayPal
+ORD-10283,2025-02-13,James Carter,CUST-5007,Pens & Markers,Office Supplies,East,Pennsylvania,Pittsburgh,Sarah Jenkins,15,5.92,0,88.8,88.8,53.37,35.43,Credit Card
+ORD-10564,2025-02-14,Apex Solutions,CUST-1007,Table Lamps,Furniture,South,North Carolina,Charlotte,James Wilson,5,57.41,10,287.05,258.35,55.28,203.07,Credit Card
+ORD-10846,2025-02-14,Linda Taylor,CUST-5010,T-shirts,Apparel,Central,Illinois,Chicago,David Miller,3,26.7,0,80.1,80.1,38.09,42.01,PayPal
+ORD-10906,2025-02-14,Global Industries,CUST-1002,Table Lamps,Furniture,East,Massachusetts,Worcester,Robert Chen,4,57.14,5,228.56,217.13,61.04,156.09,Bank Transfer
+ORD-10355,2025-02-15,David Wilson,CUST-5005,Socks,Apparel,East,Massachusetts,Worcester,Robert Chen,3,11.43,0,34.29,34.29,18.45,15.84,PayPal
+ORD-10229,2025-02-17,Global Industries,CUST-1002,Tablets,Technology,Central,Ohio,Columbus,David Miller,2,548.07,5,1096.14,1041.33,348.77,692.56,Credit Card
+ORD-10274,2025-02-17,Michael Johnson,CUST-5003,Backpacks,Apparel,Central,Illinois,Springfield,David Miller,4,67.73,0,270.92,270.92,142.95,127.97,Credit Card
+ORD-10322,2025-02-17,Alpha Retailers,CUST-1004,Laptops,Technology,East,Pennsylvania,Pittsburgh,Sarah Jenkins,1,1406.53,0,1406.53,1406.53,408.97,997.56,PayPal
+ORD-10376,2025-02-17,Michael Johnson,CUST-5003,T-shirts,Apparel,South,North Carolina,Raleigh,James Wilson,1,26.83,0,26.83,26.83,13.89,12.94,Credit Card
+ORD-10941,2025-02-18,Linda Taylor,CUST-5010,Paper,Office Supplies,South,Georgia,Atlanta,James Wilson,4,14.77,0,59.08,59.08,36.71,22.37,Credit Card
+ORD-10776,2025-02-19,Emily Davis,CUST-5004,Table Lamps,Furniture,Central,Texas,Austin,David Miller,3,60.07,5,180.21,171.2,36.64,134.56,PayPal
+ORD-10987,2025-02-19,Nexus Ventures,CUST-1006,Envelopes,Office Supplies,West,California,San Francisco,Jessica Taylor,5,9.07,5,45.35,43.08,24.22,18.86,PayPal
+ORD-10057,2025-02-20,Sarah Connor,CUST-5006,Jackets,Apparel,Central,Illinois,Springfield,David Miller,4,110.53,10,442.12,397.91,181.13,216.78,Credit Card
+ORD-10424,2025-02-20,Sarah Connor,CUST-5006,Smartphones,Technology,Central,Illinois,Springfield,David Miller,2,995.98,0,1991.96,1991.96,595.62,1396.34,PayPal
+ORD-10759,2025-02-20,Robert Vance,CUST-5009,T-shirts,Apparel,Central,Texas,Houston,David Miller,5,27.91,5,139.55,132.57,59.26,73.31,Cash
+ORD-10708,2025-02-22,Beacon Systems,CUST-1010,Envelopes,Office Supplies,East,Massachusetts,Boston,Robert Chen,12,9.06,5,108.72,103.28,57.67,45.61,Credit Card
+ORD-10740,2025-02-22,Global Industries,CUST-1002,Bookshelves,Furniture,West,Oregon,Portland,Jessica Taylor,1,215.04,0,215.04,215.04,75.01,140.03,Bank Transfer
+ORD-10895,2025-02-22,Robert Vance,CUST-5009,Laptops,Technology,Central,Illinois,Chicago,Emma Rodriguez,1,1463.7,0,1463.7,1463.7,532.6,931.1,Credit Card
+ORD-10916,2025-02-22,Michael Johnson,CUST-5003,Bookshelves,Furniture,West,Washington,Spokane,Michael Chang,1,210.03,5,210.03,199.53,40.67,158.86,Credit Card
+ORD-10087,2025-02-23,Jane Smith,CUST-5002,Binders,Office Supplies,South,North Carolina,Raleigh,James Wilson,10,12.02,5,120.2,114.19,69.69,44.5,Cash
+ORD-10486,2025-02-23,Linda Taylor,CUST-5010,Storage Boxes,Office Supplies,East,Pennsylvania,Pittsburgh,Robert Chen,7,35.98,0,251.86,251.86,157.36,94.5,Credit Card
+ORD-10637,2025-02-23,Jane Smith,CUST-5002,Accessories,Technology,East,Massachusetts,Boston,Sarah Jenkins,2,43.79,5,87.58,83.2,21.1,62.1,Credit Card
+ORD-10303,2025-02-24,Global Industries,CUST-1002,Binders,Office Supplies,Central,Ohio,Cleveland,David Miller,7,12.37,0,86.59,86.59,53.66,32.93,Credit Card
+ORD-10369,2025-02-24,Apex Solutions,CUST-1007,Jackets,Apparel,East,Pennsylvania,Pittsburgh,Sarah Jenkins,1,109.89,5,109.89,104.4,44.74,59.66,PayPal
+ORD-10559,2025-02-24,Michael Johnson,CUST-5003,Sneakers,Apparel,East,Massachusetts,Boston,Sarah Jenkins,1,86.01,5,86.01,81.71,35.77,45.94,Credit Card
+ORD-10172,2025-02-25,Robert Vance,CUST-5009,Jackets,Apparel,South,Georgia,Atlanta,James Wilson,4,111.41,0,445.64,445.64,232.13,213.51,PayPal
+ORD-10196,2025-02-25,TechStart LLC,CUST-1003,Paper,Office Supplies,West,Oregon,Eugene,Jessica Taylor,9,15.04,0,135.36,135.36,85.59,49.77,Bank Transfer
+ORD-10863,2025-02-26,John Doe,CUST-5001,Bookshelves,Furniture,East,Pennsylvania,Pittsburgh,Sarah Jenkins,2,211.49,0,422.98,422.98,104.8,318.18,Cash
+ORD-10130,2025-02-27,Michael Johnson,CUST-5003,Accessories,Technology,Central,Texas,Houston,Emma Rodriguez,2,42.82,5,85.64,81.36,30.16,51.2,Credit Card
+ORD-10597,2025-02-27,John Doe,CUST-5001,Table Lamps,Furniture,West,California,San Diego,Michael Chang,5,62.32,0,311.6,311.6,90.83,220.77,Bank Transfer
+ORD-10782,2025-02-27,Beacon Systems,CUST-1010,Storage Boxes,Office Supplies,Central,Texas,Houston,Emma Rodriguez,11,35.62,5,391.82,372.23,228.94,143.29,PayPal
+ORD-10600,2025-02-28,Robert Vance,CUST-5009,Socks,Apparel,South,North Carolina,Raleigh,James Wilson,3,11.8,5,35.4,33.63,15.79,17.84,Bank Transfer
+ORD-10859,2025-02-28,Apex Solutions,CUST-1007,Office Chairs,Furniture,West,California,San Francisco,Jessica Taylor,2,283.3,5,566.6,538.27,119.29,418.98,Credit Card
+ORD-10940,2025-03-01,Acme Corporation,CUST-1001,Table Lamps,Furniture,West,Washington,Seattle,Jessica Taylor,5,62.41,0,312.05,312.05,102.71,209.34,Credit Card
+ORD-10184,2025-03-02,Nexus Ventures,CUST-1006,Accessories,Technology,West,Washington,Seattle,Jessica Taylor,1,45.74,0,45.74,45.74,15.52,30.22,Bank Transfer
+ORD-10257,2025-03-02,Omega Solutions,CUST-1005,Bookshelves,Furniture,Central,Ohio,Cleveland,David Miller,1,223.0,0,223.0,223.0,75.12,147.88,PayPal
+ORD-10611,2025-03-02,Michael Johnson,CUST-5003,Tablets,Technology,South,North Carolina,Raleigh,James Wilson,1,550.9,0,550.9,550.9,193.69,357.21,Bank Transfer
+ORD-10026,2025-03-03,Pinnacle Group,CUST-1008,Backpacks,Apparel,South,Florida,Orlando,Amanda Martinez,2,67.74,0,135.48,135.48,64.89,70.59,Bank Transfer
+ORD-10294,2025-03-03,Summit Enterprises,CUST-1009,Jackets,Apparel,West,California,San Francisco,Michael Chang,4,115.43,0,461.72,461.72,236.21,225.51,Credit Card
+ORD-10901,2025-03-04,Sarah Connor,CUST-5006,Filing Cabinets,Furniture,West,Oregon,Eugene,Jessica Taylor,5,183.81,5,919.05,873.1,214.08,659.02,Credit Card
+ORD-10077,2025-03-05,Acme Corporation,CUST-1001,Office Chairs,Furniture,South,North Carolina,Charlotte,Amanda Martinez,2,290.54,5,581.08,552.03,146.92,405.11,Credit Card
+ORD-10457,2025-03-05,Michael Johnson,CUST-5003,Paper,Office Supplies,East,Pennsylvania,Philadelphia,Sarah Jenkins,12,14.78,0,177.36,177.36,109.03,68.33,Cash
+ORD-10046,2025-03-06,Apex Solutions,CUST-1007,Jackets,Apparel,Central,Texas,San Antonio,Emma Rodriguez,3,109.82,10,329.46,296.51,142.18,154.33,Bank Transfer
+ORD-10663,2025-03-06,Sarah Connor,CUST-5006,Laptops,Technology,East,Pennsylvania,Pittsburgh,Robert Chen,3,1386.5,0,4159.5,4159.5,1725.66,2433.84,Credit Card
+ORD-10952,2025-03-06,Beacon Systems,CUST-1010,Bookshelves,Furniture,East,Pennsylvania,Philadelphia,Sarah Jenkins,2,212.81,5,425.62,404.34,130.62,273.72,Bank Transfer
+ORD-10123,2025-03-07,Nexus Ventures,CUST-1006,Envelopes,Office Supplies,South,Florida,Orlando,Amanda Martinez,15,9.24,0,138.6,138.6,78.3,60.3,Bank Transfer
+ORD-10368,2025-03-08,Apex Solutions,CUST-1007,Bookshelves,Furniture,South,Florida,Tampa,Amanda Martinez,2,214.99,10,429.98,386.98,115.07,271.91,PayPal
+ORD-10830,2025-03-08,Jane Smith,CUST-5002,Table Lamps,Furniture,Central,Texas,San Antonio,Emma Rodriguez,3,58.55,0,175.65,175.65,64.46,111.19,Bank Transfer
+ORD-10052,2025-03-09,Acme Corporation,CUST-1001,Monitors,Technology,West,California,San Diego,Jessica Taylor,3,344.45,5,1033.35,981.68,367.61,614.07,PayPal
+ORD-10209,2025-03-09,Sarah Connor,CUST-5006,Binders,Office Supplies,South,Georgia,Savannah,James Wilson,3,12.08,0,36.24,36.24,21.27,14.97,Credit Card
+ORD-10045,2025-03-10,Omega Solutions,CUST-1005,Paper,Office Supplies,West,California,Los Angeles,Jessica Taylor,11,14.59,0,160.49,160.49,95.6,64.89,Credit Card
+ORD-10041,2025-03-12,Linda Taylor,CUST-5010,T-shirts,Apparel,Central,Illinois,Springfield,Emma Rodriguez,5,28.05,10,140.25,126.23,55.73,70.5,Credit Card
+ORD-10982,2025-03-13,Jane Smith,CUST-5002,Bookshelves,Furniture,East,Massachusetts,Worcester,Sarah Jenkins,2,216.73,10,433.46,390.11,112.05,278.06,Credit Card
+ORD-10570,2025-03-14,Beacon Systems,CUST-1010,Smartphones,Technology,East,Pennsylvania,Philadelphia,Robert Chen,1,918.23,15,918.23,780.5,149.94,630.56,Credit Card
+ORD-10574,2025-03-14,Apex Solutions,CUST-1007,Filing Cabinets,Furniture,South,Florida,Orlando,Amanda Martinez,3,174.36,10,523.08,470.77,107.36,363.41,Bank Transfer
+ORD-10908,2025-03-14,Apex Solutions,CUST-1007,Envelopes,Office Supplies,West,Washington,Seattle,Jessica Taylor,7,8.94,5,62.58,59.45,34.63,24.82,Credit Card
+ORD-10158,2025-03-15,Beacon Systems,CUST-1010,Sneakers,Apparel,West,Washington,Spokane,Michael Chang,1,93.12,0,93.12,93.12,43.19,49.93,Bank Transfer
+ORD-10249,2025-03-15,James Carter,CUST-5007,Monitors,Technology,South,North Carolina,Raleigh,Amanda Martinez,1,337.43,0,337.43,337.43,101.82,235.61,Cash
+ORD-10458,2025-03-15,Michael Johnson,CUST-5003,Storage Boxes,Office Supplies,South,Florida,Orlando,James Wilson,10,35.16,0,351.6,351.6,223.12,128.48,Credit Card
+ORD-10829,2025-03-15,John Doe,CUST-5001,Bookshelves,Furniture,Central,Illinois,Chicago,Emma Rodriguez,4,223.23,0,892.92,892.92,324.76,568.16,Credit Card
+ORD-10921,2025-03-15,Patricia Green,CUST-5008,Office Chairs,Furniture,West,Washington,Seattle,Michael Chang,1,272.09,0,272.09,272.09,70.99,201.1,Credit Card
+ORD-10248,2025-03-16,TechStart LLC,CUST-1003,Smartphones,Technology,East,New York,Rochester,Robert Chen,1,975.27,10,975.27,877.74,199.26,678.48,Credit Card
+ORD-10231,2025-03-17,Summit Enterprises,CUST-1009,Office Chairs,Furniture,Central,Illinois,Springfield,David Miller,2,277.07,5,554.14,526.43,125.33,401.1,Credit Card
+ORD-10272,2025-03-17,Pinnacle Group,CUST-1008,Tablets,Technology,West,Washington,Seattle,Michael Chang,1,550.24,10,550.24,495.22,123.66,371.56,Credit Card
+ORD-10269,2025-03-19,Linda Taylor,CUST-5010,Backpacks,Apparel,South,North Carolina,Charlotte,Amanda Martinez,4,67.98,5,271.92,258.32,126.7,131.62,Cash
+ORD-10343,2025-03-19,Summit Enterprises,CUST-1009,Table Lamps,Furniture,East,Pennsylvania,Pittsburgh,Sarah Jenkins,2,59.85,0,119.7,119.7,38.88,80.82,Credit Card
+ORD-10105,2025-03-21,Beacon Systems,CUST-1010,Jackets,Apparel,South,Florida,Orlando,Amanda Martinez,4,109.29,0,437.16,437.16,212.04,225.12,Credit Card
+ORD-10551,2025-03-22,Apex Solutions,CUST-1007,Sneakers,Apparel,South,North Carolina,Raleigh,James Wilson,1,87.03,5,87.03,82.68,40.53,42.15,Credit Card
+ORD-10822,2025-03-22,Emily Davis,CUST-5004,Tablets,Technology,Central,Ohio,Columbus,Emma Rodriguez,1,553.72,5,553.72,526.03,139.46,386.57,PayPal
+ORD-10939,2025-03-22,Beacon Systems,CUST-1010,Tablets,Technology,Central,Illinois,Springfield,David Miller,1,564.73,0,564.73,564.73,202.56,362.17,PayPal
+ORD-10425,2025-03-23,John Doe,CUST-5001,Socks,Apparel,West,Oregon,Portland,Jessica Taylor,6,11.62,0,69.72,69.72,32.97,36.75,PayPal
+ORD-10986,2025-03-24,TechStart LLC,CUST-1003,Envelopes,Office Supplies,Central,Texas,Dallas,Emma Rodriguez,5,8.78,0,43.9,43.9,25.01,18.89,Credit Card
+ORD-10165,2025-03-25,Beacon Systems,CUST-1010,Accessories,Technology,East,Pennsylvania,Pittsburgh,Sarah Jenkins,2,46.96,5,93.92,89.22,24.93,64.29,Credit Card
+ORD-10218,2025-03-25,Alpha Retailers,CUST-1004,Storage Boxes,Office Supplies,West,Oregon,Portland,Jessica Taylor,7,34.02,10,238.14,214.33,126.86,87.47,Credit Card
+ORD-10696,2025-03-25,Robert Vance,CUST-5009,Backpacks,Apparel,Central,Texas,San Antonio,Emma Rodriguez,3,64.28,5,192.84,183.2,84.3,98.9,PayPal
+ORD-10813,2025-03-25,Apex Solutions,CUST-1007,Paper,Office Supplies,Central,Texas,San Antonio,David Miller,9,14.27,0,128.43,128.43,75.25,53.18,Credit Card
+ORD-10005,2025-03-27,Global Industries,CUST-1002,Tablets,Technology,Central,Texas,San Antonio,David Miller,1,568.48,10,568.48,511.63,147.33,364.3,Bank Transfer
+ORD-10210,2025-03-27,Linda Taylor,CUST-5010,Binders,Office Supplies,West,California,San Diego,Jessica Taylor,10,12.5,0,125.0,125.0,70.9,54.1,Bank Transfer
+ORD-10484,2025-03-27,Beacon Systems,CUST-1010,Binders,Office Supplies,South,Georgia,Atlanta,James Wilson,9,12.55,10,112.95,101.66,58.27,43.39,Credit Card
+ORD-10862,2025-03-28,Summit Enterprises,CUST-1009,Tablets,Technology,Central,Ohio,Cleveland,Emma Rodriguez,1,540.96,10,540.96,486.86,105.96,380.9,PayPal
+ORD-10271,2025-03-30,Linda Taylor,CUST-5010,Smartphones,Technology,West,California,Los Angeles,Michael Chang,1,939.29,5,939.29,892.33,247.51,644.82,Bank Transfer
+ORD-10539,2025-03-30,Jane Smith,CUST-5002,Filing Cabinets,Furniture,Central,Illinois,Chicago,Emma Rodriguez,1,174.87,5,174.87,166.13,53.88,112.25,Cash
+ORD-10531,2025-03-31,James Carter,CUST-5007,Socks,Apparel,Central,Ohio,Columbus,Emma Rodriguez,15,11.55,10,173.25,155.93,71.44,84.49,Credit Card
+ORD-10631,2025-03-31,Beacon Systems,CUST-1010,Storage Boxes,Office Supplies,East,Massachusetts,Boston,Sarah Jenkins,9,36.45,0,328.05,328.05,207.06,120.99,Credit Card
+ORD-10891,2025-03-31,Sarah Connor,CUST-5006,Smartphones,Technology,West,Washington,Seattle,Jessica Taylor,1,988.31,0,988.31,988.31,314.53,673.78,Bank Transfer
+ORD-10115,2025-04-01,Alpha Retailers,CUST-1004,Table Lamps,Furniture,South,Florida,Miami,Amanda Martinez,3,57.35,15,172.05,146.24,32.6,113.64,PayPal
+ORD-10394,2025-04-04,Acme Corporation,CUST-1001,Laptops,Technology,South,Florida,Orlando,Amanda Martinez,2,1388.38,0,2776.76,2776.76,1036.64,1740.12,Cash
+ORD-10408,2025-04-05,Acme Corporation,CUST-1001,T-shirts,Apparel,Central,Illinois,Chicago,David Miller,4,27.64,10,110.56,99.5,41.62,57.88,PayPal
+ORD-10628,2025-04-05,Alpha Retailers,CUST-1004,Pens & Markers,Office Supplies,South,Florida,Miami,James Wilson,15,5.94,0,89.1,89.1,53.63,35.47,Credit Card
+ORD-10951,2025-04-05,David Wilson,CUST-5005,Accessories,Technology,South,North Carolina,Charlotte,Amanda Martinez,3,44.4,5,133.2,126.54,35.51,91.03,Credit Card
+ORD-10416,2025-04-07,Apex Solutions,CUST-1007,Table Lamps,Furniture,East,New York,Rochester,Sarah Jenkins,5,62.59,5,312.95,297.3,85.86,211.44,Cash
+ORD-10468,2025-04-08,Linda Taylor,CUST-5010,Paper,Office Supplies,Central,Texas,Houston,Emma Rodriguez,6,15.72,10,94.32,84.89,43.83,41.06,Credit Card
+ORD-10966,2025-04-08,Jane Smith,CUST-5002,Laptops,Technology,East,Pennsylvania,Philadelphia,Robert Chen,1,1416.04,5,1416.04,1345.24,460.41,884.83,Credit Card
+ORD-10528,2025-04-10,David Wilson,CUST-5005,Envelopes,Office Supplies,Central,Illinois,Springfield,Emma Rodriguez,7,9.37,0,65.59,65.59,39.19,26.4,PayPal
+ORD-10998,2025-04-10,John Doe,CUST-5001,Accessories,Technology,East,New York,Buffalo,Robert Chen,1,46.69,5,46.69,44.36,11.06,33.3,PayPal
+ORD-10667,2025-04-11,Robert Vance,CUST-5009,Tablets,Technology,West,California,San Francisco,Jessica Taylor,1,562.13,5,562.13,534.02,184.79,349.23,PayPal
+ORD-10933,2025-04-11,Emily Davis,CUST-5004,Sneakers,Apparel,East,New York,Rochester,Robert Chen,5,91.05,5,455.25,432.49,197.45,235.04,Credit Card
+ORD-10030,2025-04-12,Beacon Systems,CUST-1010,Bookshelves,Furniture,West,Washington,Spokane,Jessica Taylor,3,225.1,5,675.3,641.53,214.49,427.04,PayPal
+ORD-10228,2025-04-12,Summit Enterprises,CUST-1009,Monitors,Technology,South,Florida,Miami,James Wilson,1,343.08,5,343.08,325.93,115.13,210.8,Credit Card
+ORD-10575,2025-04-13,Sarah Connor,CUST-5006,Binders,Office Supplies,South,Georgia,Atlanta,Amanda Martinez,14,12.03,5,168.42,160.0,90.07,69.93,Bank Transfer
+ORD-10999,2025-04-13,Jane Smith,CUST-5002,Monitors,Technology,West,Washington,Seattle,Jessica Taylor,1,344.81,0,344.81,344.81,138.48,206.33,Credit Card
+ORD-10875,2025-04-14,Acme Corporation,CUST-1001,Table Lamps,Furniture,South,North Carolina,Raleigh,Amanda Martinez,4,59.96,5,239.84,227.85,76.64,151.21,Credit Card
+ORD-10420,2025-04-15,David Wilson,CUST-5005,Pens & Markers,Office Supplies,Central,Texas,Dallas,David Miller,14,5.7,15,79.8,67.83,34.04,33.79,PayPal
+ORD-10508,2025-04-15,Nexus Ventures,CUST-1006,Table Lamps,Furniture,South,Florida,Orlando,Amanda Martinez,3,61.42,5,184.26,175.05,43.7,131.35,PayPal
+ORD-10016,2025-04-16,Michael Johnson,CUST-5003,Backpacks,Apparel,Central,Illinois,Chicago,David Miller,3,66.42,5,199.26,189.3,96.24,93.06,Bank Transfer
+ORD-10414,2025-04-16,Acme Corporation,CUST-1001,Envelopes,Office Supplies,South,Florida,Orlando,James Wilson,4,9.19,0,36.76,36.76,22.57,14.19,PayPal
+ORD-10263,2025-04-19,John Doe,CUST-5001,Paper,Office Supplies,Central,Texas,Austin,David Miller,6,15.51,0,93.06,93.06,54.66,38.4,Bank Transfer
+ORD-10807,2025-04-20,Linda Taylor,CUST-5010,Laptops,Technology,Central,Illinois,Springfield,David Miller,1,1382.87,0,1382.87,1382.87,557.08,825.79,Credit Card
+ORD-10060,2025-04-21,James Carter,CUST-5007,Laptops,Technology,South,North Carolina,Charlotte,James Wilson,1,1433.67,5,1433.67,1361.99,347.85,1014.14,Credit Card
+ORD-10405,2025-04-21,Patricia Green,CUST-5008,Sneakers,Apparel,East,Massachusetts,Boston,Robert Chen,5,87.32,5,436.6,414.77,185.07,229.7,Credit Card
+ORD-10842,2025-04-21,Robert Vance,CUST-5009,Backpacks,Apparel,East,Massachusetts,Boston,Robert Chen,5,63.05,0,315.25,315.25,159.23,156.02,Credit Card
+ORD-10727,2025-04-22,TechStart LLC,CUST-1003,Desks,Furniture,Central,Illinois,Chicago,Emma Rodriguez,1,461.75,15,461.75,392.49,95.35,297.14,Credit Card
+ORD-10131,2025-04-23,Sarah Connor,CUST-5006,Smartphones,Technology,West,Washington,Spokane,Jessica Taylor,2,910.74,0,1821.48,1821.48,596.34,1225.14,PayPal
+ORD-10459,2025-04-23,Global Industries,CUST-1002,Binders,Office Supplies,South,Florida,Tampa,Amanda Martinez,11,12.57,0,138.27,138.27,82.42,55.85,Cash
+ORD-10217,2025-04-24,Nexus Ventures,CUST-1006,T-shirts,Apparel,East,Pennsylvania,Philadelphia,Sarah Jenkins,2,27.73,5,55.46,52.69,26.13,26.56,Cash
+ORD-10300,2025-04-24,Alpha Retailers,CUST-1004,Backpacks,Apparel,East,Pennsylvania,Pittsburgh,Robert Chen,5,64.59,0,322.95,322.95,153.34,169.61,Cash
+ORD-10092,2025-04-25,Nexus Ventures,CUST-1006,Tablets,Technology,West,Washington,Seattle,Jessica Taylor,1,571.19,0,571.19,571.19,209.7,361.49,Bank Transfer
+ORD-10314,2025-04-25,Pinnacle Group,CUST-1008,Monitors,Technology,West,Washington,Seattle,Michael Chang,1,344.54,5,344.54,327.31,107.25,220.06,PayPal
+ORD-10670,2025-04-25,James Carter,CUST-5007,Storage Boxes,Office Supplies,Central,Texas,Dallas,Emma Rodriguez,10,35.4,0,354.0,354.0,216.83,137.17,Credit Card
+ORD-10795,2025-04-25,Patricia Green,CUST-5008,Socks,Apparel,West,California,Sacramento,Michael Chang,14,12.37,0,173.18,173.18,92.17,81.01,Credit Card
+ORD-10415,2025-04-26,TechStart LLC,CUST-1003,Socks,Apparel,West,California,Los Angeles,Jessica Taylor,7,11.46,0,80.22,80.22,38.48,41.74,Credit Card
+ORD-10435,2025-04-26,Apex Solutions,CUST-1007,Filing Cabinets,Furniture,Central,Texas,Dallas,David Miller,3,176.29,5,528.87,502.43,108.09,394.34,PayPal
+ORD-10928,2025-04-26,Acme Corporation,CUST-1001,Paper,Office Supplies,West,California,Los Angeles,Jessica Taylor,15,15.13,10,226.95,204.25,106.47,97.78,Bank Transfer
+ORD-10581,2025-04-27,Patricia Green,CUST-5008,Binders,Office Supplies,East,Massachusetts,Boston,Sarah Jenkins,12,12.17,0,146.04,146.04,91.76,54.28,Bank Transfer
+ORD-10492,2025-04-28,John Doe,CUST-5001,Pens & Markers,Office Supplies,West,California,San Diego,Jessica Taylor,6,5.99,10,35.94,32.35,18.37,13.98,Bank Transfer
+ORD-10160,2025-04-29,Jane Smith,CUST-5002,Table Lamps,Furniture,West,Oregon,Eugene,Michael Chang,3,57.42,0,172.26,172.26,48.31,123.95,Credit Card
+ORD-10385,2025-04-29,John Doe,CUST-5001,Envelopes,Office Supplies,Central,Ohio,Columbus,Emma Rodriguez,6,9.13,0,54.78,54.78,32.21,22.57,Credit Card
+ORD-10471,2025-04-29,Beacon Systems,CUST-1010,Socks,Apparel,West,Oregon,Eugene,Michael Chang,4,11.97,0,47.88,47.88,23.52,24.36,Bank Transfer
+ORD-10529,2025-04-29,Omega Solutions,CUST-1005,Storage Boxes,Office Supplies,Central,Illinois,Springfield,Emma Rodriguez,10,34.05,5,340.5,323.47,183.03,140.44,Bank Transfer
+ORD-10103,2025-04-30,Sarah Connor,CUST-5006,Pens & Markers,Office Supplies,South,Georgia,Atlanta,Amanda Martinez,14,5.91,5,82.74,78.6,46.94,31.66,Credit Card
+ORD-10383,2025-04-30,Beacon Systems,CUST-1010,Backpacks,Apparel,East,New York,New York City,Robert Chen,1,65.71,0,65.71,65.71,31.38,34.33,PayPal
+ORD-10082,2025-05-02,Linda Taylor,CUST-5010,Socks,Apparel,South,North Carolina,Charlotte,James Wilson,8,11.45,5,91.6,87.02,44.03,42.99,Credit Card
+ORD-10308,2025-05-02,Linda Taylor,CUST-5010,Table Lamps,Furniture,West,California,San Diego,Jessica Taylor,4,58.33,0,233.32,233.32,63.45,169.87,PayPal
+ORD-10367,2025-05-02,Jane Smith,CUST-5002,Binders,Office Supplies,Central,Ohio,Columbus,David Miller,8,11.51,15,92.08,78.27,44.71,33.56,PayPal
+ORD-10464,2025-05-03,Emily Davis,CUST-5004,Paper,Office Supplies,West,California,San Francisco,Michael Chang,10,15.39,5,153.9,146.21,90.04,56.17,Credit Card
+ORD-10803,2025-05-03,Jane Smith,CUST-5002,Envelopes,Office Supplies,West,California,Los Angeles,Michael Chang,13,9.07,5,117.91,112.01,63.96,48.05,Bank Transfer
+ORD-10857,2025-05-03,Beacon Systems,CUST-1010,Table Lamps,Furniture,West,California,San Diego,Michael Chang,3,58.51,5,175.53,166.75,41.54,125.21,PayPal
+ORD-10661,2025-05-04,James Carter,CUST-5007,Envelopes,Office Supplies,East,Massachusetts,Boston,Sarah Jenkins,14,9.0,5,126.0,119.7,73.27,46.43,Bank Transfer
+ORD-10683,2025-05-04,James Carter,CUST-5007,T-shirts,Apparel,South,Georgia,Savannah,James Wilson,5,29.21,0,146.05,146.05,79.19,66.86,PayPal
+ORD-10363,2025-05-05,Sarah Connor,CUST-5006,Desks,Furniture,Central,Texas,San Antonio,David Miller,1,446.65,0,446.65,446.65,103.1,343.55,PayPal
+ORD-10647,2025-05-05,Summit Enterprises,CUST-1009,Pens & Markers,Office Supplies,East,Pennsylvania,Philadelphia,Sarah Jenkins,8,6.1,0,48.8,48.8,28.05,20.75,Credit Card
+ORD-10084,2025-05-07,Summit Enterprises,CUST-1009,Jackets,Apparel,West,Washington,Seattle,Jessica Taylor,2,109.44,10,218.88,196.99,84.03,112.96,Credit Card
+ORD-10328,2025-05-07,Omega Solutions,CUST-1005,Tablets,Technology,Central,Illinois,Springfield,David Miller,2,553.98,5,1107.96,1052.56,267.56,785.0,PayPal
+ORD-10478,2025-05-07,Pinnacle Group,CUST-1008,Binders,Office Supplies,South,North Carolina,Raleigh,Amanda Martinez,14,12.4,0,173.6,173.6,109.78,63.82,Credit Card
+ORD-10293,2025-05-09,Jane Smith,CUST-5002,Envelopes,Office Supplies,South,Georgia,Savannah,Amanda Martinez,10,9.42,5,94.2,89.49,50.16,39.33,Credit Card
+ORD-10774,2025-05-09,Pinnacle Group,CUST-1008,Paper,Office Supplies,Central,Illinois,Chicago,Emma Rodriguez,12,14.56,0,174.72,174.72,109.35,65.37,Bank Transfer
+ORD-10997,2025-05-09,Emily Davis,CUST-5004,Table Lamps,Furniture,West,Oregon,Eugene,Michael Chang,1,57.6,0,57.6,57.6,20.7,36.9,Credit Card
+ORD-10960,2025-05-10,Robert Vance,CUST-5009,Tablets,Technology,South,Florida,Tampa,James Wilson,1,547.22,0,547.22,547.22,212.77,334.45,Cash
+ORD-10512,2025-05-11,Summit Enterprises,CUST-1009,Paper,Office Supplies,East,Pennsylvania,Pittsburgh,Robert Chen,12,14.92,0,179.04,179.04,107.37,71.67,Credit Card
+ORD-10601,2025-05-11,Michael Johnson,CUST-5003,Laptops,Technology,South,North Carolina,Raleigh,James Wilson,1,1450.48,15,1450.48,1232.91,317.11,915.8,Credit Card
+ORD-10971,2025-05-11,Nexus Ventures,CUST-1006,Monitors,Technology,West,Washington,Spokane,Michael Chang,1,338.54,0,338.54,338.54,135.23,203.31,Credit Card
+ORD-10010,2025-05-12,Patricia Green,CUST-5008,Filing Cabinets,Furniture,South,Georgia,Atlanta,Amanda Martinez,5,185.79,0,928.95,928.95,334.41,594.54,Bank Transfer
+ORD-10014,2025-05-12,Acme Corporation,CUST-1001,Smartphones,Technology,East,Pennsylvania,Philadelphia,Robert Chen,1,976.42,5,976.42,927.6,347.47,580.13,Credit Card
+ORD-10225,2025-05-12,Nexus Ventures,CUST-1006,Accessories,Technology,West,Oregon,Portland,Jessica Taylor,2,44.16,15,88.32,75.07,20.06,55.01,Credit Card
+ORD-10599,2025-05-12,Acme Corporation,CUST-1001,Desks,Furniture,West,California,Los Angeles,Michael Chang,1,456.55,5,456.55,433.72,115.58,318.14,Credit Card
+ORD-10705,2025-05-12,Apex Solutions,CUST-1007,Table Lamps,Furniture,Central,Ohio,Columbus,David Miller,2,57.12,10,114.24,102.82,25.3,77.52,Bank Transfer
+ORD-10330,2025-05-13,James Carter,CUST-5007,Backpacks,Apparel,West,California,Los Angeles,Jessica Taylor,5,66.26,0,331.3,331.3,158.04,173.26,PayPal
+ORD-10556,2025-05-13,John Doe,CUST-5001,Storage Boxes,Office Supplies,East,Pennsylvania,Pittsburgh,Sarah Jenkins,5,36.16,5,180.8,171.76,95.39,76.37,Bank Transfer
+ORD-10983,2025-05-13,Nexus Ventures,CUST-1006,Smartphones,Technology,South,North Carolina,Raleigh,James Wilson,1,996.9,0,996.9,996.9,307.23,689.67,Credit Card
+ORD-10973,2025-05-14,Beacon Systems,CUST-1010,Jackets,Apparel,West,California,San Francisco,Jessica Taylor,4,110.25,0,441.0,441.0,201.24,239.76,Credit Card
+ORD-10996,2025-05-14,David Wilson,CUST-5005,Desks,Furniture,West,California,San Francisco,Michael Chang,2,452.82,0,905.64,905.64,301.46,604.18,PayPal
+ORD-10786,2025-05-15,James Carter,CUST-5007,Desks,Furniture,South,Georgia,Savannah,Amanda Martinez,1,470.94,0,470.94,470.94,134.26,336.68,Credit Card
+ORD-10357,2025-05-16,Omega Solutions,CUST-1005,Tablets,Technology,Central,Ohio,Columbus,Emma Rodriguez,1,538.76,0,538.76,538.76,201.38,337.38,Credit Card
+ORD-10483,2025-05-17,Linda Taylor,CUST-5010,Smartphones,Technology,West,California,Los Angeles,Jessica Taylor,1,940.7,5,940.7,893.66,270.99,622.67,Credit Card
+ORD-10766,2025-05-17,Pinnacle Group,CUST-1008,T-shirts,Apparel,Central,Texas,San Antonio,Emma Rodriguez,3,27.91,0,83.73,83.73,43.35,40.38,Credit Card
+ORD-10695,2025-05-18,David Wilson,CUST-5005,Monitors,Technology,West,Washington,Seattle,Michael Chang,1,334.0,15,334.0,283.9,59.89,224.01,Bank Transfer
+ORD-10726,2025-05-19,Emily Davis,CUST-5004,Laptops,Technology,South,Georgia,Atlanta,James Wilson,1,1481.29,5,1481.29,1407.23,526.52,880.71,PayPal
+ORD-10887,2025-05-19,TechStart LLC,CUST-1003,Binders,Office Supplies,Central,Texas,Houston,David Miller,11,12.35,5,135.85,129.06,70.07,58.99,Credit Card
+ORD-10076,2025-05-20,Apex Solutions,CUST-1007,T-shirts,Apparel,South,Georgia,Atlanta,Amanda Martinez,4,27.61,0,110.44,110.44,58.52,51.92,Credit Card
+ORD-10108,2025-05-20,Patricia Green,CUST-5008,Monitors,Technology,Central,Illinois,Chicago,David Miller,1,333.81,0,333.81,333.81,102.8,231.01,Credit Card
+ORD-10247,2025-05-20,Pinnacle Group,CUST-1008,Filing Cabinets,Furniture,Central,Ohio,Columbus,Emma Rodriguez,4,174.71,5,698.84,663.9,207.47,456.43,PayPal
+ORD-10437,2025-05-20,Robert Vance,CUST-5009,Paper,Office Supplies,Central,Texas,Austin,David Miller,13,15.19,5,197.47,187.6,113.11,74.49,Bank Transfer
+ORD-10819,2025-05-20,Pinnacle Group,CUST-1008,Backpacks,Apparel,Central,Texas,Dallas,Emma Rodriguez,4,67.45,5,269.8,256.31,116.7,139.61,Credit Card
+ORD-10118,2025-05-21,John Doe,CUST-5001,Tablets,Technology,Central,Texas,Austin,Emma Rodriguez,4,551.62,5,2206.48,2096.16,744.53,1351.63,Credit Card
+ORD-10147,2025-05-21,Jane Smith,CUST-5002,Backpacks,Apparel,East,Massachusetts,Worcester,Sarah Jenkins,2,63.2,5,126.4,120.08,51.35,68.73,Cash
+ORD-10185,2025-05-21,Emily Davis,CUST-5004,Envelopes,Office Supplies,West,Washington,Seattle,Michael Chang,8,8.67,0,69.36,69.36,38.95,30.41,Credit Card
+ORD-10295,2025-05-21,Emily Davis,CUST-5004,Smartphones,Technology,South,Georgia,Savannah,James Wilson,2,939.58,5,1879.16,1785.2,673.87,1111.33,Credit Card
+ORD-10536,2025-05-21,TechStart LLC,CUST-1003,Pens & Markers,Office Supplies,South,North Carolina,Charlotte,James Wilson,3,6.03,5,18.09,17.19,10.67,6.52,Bank Transfer
+ORD-10175,2025-05-22,Omega Solutions,CUST-1005,Jackets,Apparel,West,California,Los Angeles,Jessica Taylor,5,114.34,0,571.7,571.7,282.07,289.63,Cash
+ORD-10190,2025-05-22,Nexus Ventures,CUST-1006,Laptops,Technology,East,Pennsylvania,Pittsburgh,Sarah Jenkins,1,1494.64,5,1494.64,1419.91,455.53,964.38,PayPal
+ORD-10636,2025-05-22,Beacon Systems,CUST-1010,Filing Cabinets,Furniture,South,North Carolina,Raleigh,James Wilson,1,172.55,15,172.55,146.67,30.67,116.0,Cash
+ORD-10516,2025-05-24,James Carter,CUST-5007,Jackets,Apparel,West,Washington,Seattle,Jessica Taylor,4,108.17,10,432.68,389.41,154.05,235.36,Credit Card
+ORD-10964,2025-05-24,Sarah Connor,CUST-5006,Backpacks,Apparel,Central,Illinois,Chicago,Emma Rodriguez,3,63.64,5,190.92,181.37,92.21,89.16,Bank Transfer
+ORD-10764,2025-05-25,Nexus Ventures,CUST-1006,Jackets,Apparel,East,New York,Buffalo,Robert Chen,2,114.14,0,228.28,228.28,112.36,115.92,PayPal
+ORD-10126,2025-05-26,Beacon Systems,CUST-1010,T-shirts,Apparel,Central,Ohio,Cleveland,David Miller,5,28.23,0,141.15,141.15,65.72,75.43,Bank Transfer
+ORD-10422,2025-05-26,Omega Solutions,CUST-1005,Envelopes,Office Supplies,Central,Ohio,Columbus,David Miller,9,8.57,0,77.13,77.13,43.27,33.86,Credit Card
+ORD-10582,2025-05-26,Summit Enterprises,CUST-1009,Table Lamps,Furniture,South,Georgia,Savannah,Amanda Martinez,2,60.05,0,120.1,120.1,33.35,86.75,Bank Transfer
+ORD-10161,2025-05-27,Beacon Systems,CUST-1010,Tablets,Technology,West,California,Los Angeles,Michael Chang,1,558.5,5,558.5,530.57,193.38,337.19,Credit Card
+ORD-10223,2025-05-28,Apex Solutions,CUST-1007,Accessories,Technology,South,North Carolina,Charlotte,Amanda Martinez,1,45.2,0,45.2,45.2,16.23,28.97,PayPal
+ORD-10290,2025-05-28,Global Industries,CUST-1002,Bookshelves,Furniture,Central,Texas,Dallas,Emma Rodriguez,3,223.98,0,671.94,671.94,246.67,425.27,Credit Card
+ORD-10653,2025-05-28,Omega Solutions,CUST-1005,Bookshelves,Furniture,West,Oregon,Eugene,Michael Chang,5,217.33,0,1086.65,1086.65,267.71,818.94,PayPal
+ORD-10366,2025-05-29,James Carter,CUST-5007,Desks,Furniture,West,California,San Francisco,Jessica Taylor,1,450.59,5,450.59,428.06,107.59,320.47,Credit Card
+ORD-10453,2025-05-29,Apex Solutions,CUST-1007,Pens & Markers,Office Supplies,West,Washington,Seattle,Michael Chang,13,6.1,5,79.3,75.33,44.93,30.4,Credit Card
+ORD-10475,2025-05-30,Patricia Green,CUST-5008,Filing Cabinets,Furniture,South,Florida,Miami,James Wilson,2,183.35,10,366.7,330.03,49.52,280.51,Credit Card
+ORD-10650,2025-05-30,Acme Corporation,CUST-1001,Storage Boxes,Office Supplies,West,California,Sacramento,Jessica Taylor,8,34.02,0,272.16,272.16,153.0,119.16,Credit Card
+ORD-10848,2025-05-30,Jane Smith,CUST-5002,Table Lamps,Furniture,East,New York,New York City,Robert Chen,4,57.91,0,231.64,231.64,79.35,152.29,Credit Card
+ORD-10474,2025-05-31,John Doe,CUST-5001,Socks,Apparel,South,Florida,Orlando,James Wilson,14,12.39,0,173.46,173.46,91.0,82.46,Credit Card
+ORD-10758,2025-05-31,Omega Solutions,CUST-1005,Envelopes,Office Supplies,South,Georgia,Savannah,Amanda Martinez,11,8.89,5,97.79,92.9,54.03,38.87,Credit Card
+ORD-10787,2025-05-31,Omega Solutions,CUST-1005,Accessories,Technology,South,Florida,Tampa,James Wilson,1,45.32,0,45.32,45.32,16.76,28.56,Credit Card
+ORD-10925,2025-06-01,Emily Davis,CUST-5004,Bookshelves,Furniture,Central,Illinois,Chicago,David Miller,5,223.84,5,1119.2,1063.24,231.91,831.33,Bank Transfer
+ORD-10789,2025-06-02,Alpha Retailers,CUST-1004,T-shirts,Apparel,West,California,Sacramento,Jessica Taylor,1,27.88,0,27.88,27.88,15.03,12.85,Credit Card
+ORD-10189,2025-06-03,Global Industries,CUST-1002,Sneakers,Apparel,West,Washington,Spokane,Jessica Taylor,5,90.9,5,454.5,431.77,221.21,210.56,Credit Card
+ORD-10689,2025-06-03,David Wilson,CUST-5005,Bookshelves,Furniture,Central,Ohio,Cleveland,Emma Rodriguez,4,221.15,10,884.6,796.14,133.68,662.46,Cash
+ORD-10049,2025-06-04,Beacon Systems,CUST-1010,Sneakers,Apparel,West,Oregon,Portland,Jessica Taylor,5,93.85,0,469.25,469.25,222.77,246.48,PayPal
+ORD-10124,2025-06-04,Omega Solutions,CUST-1005,Desks,Furniture,West,Oregon,Eugene,Michael Chang,4,434.43,0,1737.72,1737.72,399.95,1337.77,PayPal
+ORD-10319,2025-06-04,John Doe,CUST-5001,Socks,Apparel,Central,Texas,San Antonio,David Miller,5,11.93,0,59.65,59.65,27.32,32.33,Credit Card
+ORD-10619,2025-06-04,TechStart LLC,CUST-1003,Jackets,Apparel,East,New York,New York City,Sarah Jenkins,5,105.51,5,527.55,501.17,256.43,244.74,Credit Card
+ORD-10905,2025-06-04,Sarah Connor,CUST-5006,Laptops,Technology,Central,Illinois,Chicago,David Miller,1,1502.74,5,1502.74,1427.6,511.84,915.76,Cash
+ORD-10754,2025-06-05,Emily Davis,CUST-5004,Bookshelves,Furniture,West,California,Sacramento,Jessica Taylor,2,216.09,0,432.18,432.18,148.03,284.15,PayPal
+ORD-10885,2025-06-05,Michael Johnson,CUST-5003,Bookshelves,Furniture,Central,Texas,Dallas,David Miller,2,212.46,10,424.92,382.43,70.94,311.49,Bank Transfer
+ORD-10227,2025-06-06,Jane Smith,CUST-5002,Sneakers,Apparel,West,California,Sacramento,Michael Chang,4,87.76,0,351.04,351.04,184.84,166.2,Credit Card
+ORD-10430,2025-06-06,Emily Davis,CUST-5004,Storage Boxes,Office Supplies,South,Florida,Orlando,James Wilson,11,35.17,5,386.87,367.53,223.2,144.33,Credit Card
+ORD-10617,2025-06-07,Nexus Ventures,CUST-1006,Laptops,Technology,South,Georgia,Atlanta,Amanda Martinez,1,1462.63,0,1462.63,1462.63,482.65,979.98,Bank Transfer
+ORD-10245,2025-06-08,Acme Corporation,CUST-1001,Monitors,Technology,South,Georgia,Savannah,Amanda Martinez,1,365.12,5,365.12,346.86,108.45,238.41,Cash
+ORD-10771,2025-06-08,David Wilson,CUST-5005,Sneakers,Apparel,South,North Carolina,Charlotte,Amanda Martinez,5,90.12,10,450.6,405.54,164.08,241.46,Bank Transfer
+ORD-10289,2025-06-09,Emily Davis,CUST-5004,Table Lamps,Furniture,Central,Illinois,Springfield,David Miller,1,61.72,10,61.72,55.55,8.89,46.66,PayPal
+ORD-10472,2025-06-09,Nexus Ventures,CUST-1006,Table Lamps,Furniture,West,Washington,Seattle,Jessica Taylor,1,60.96,0,60.96,60.96,21.1,39.86,Bank Transfer
+ORD-10461,2025-06-10,Robert Vance,CUST-5009,T-shirts,Apparel,East,New York,Rochester,Sarah Jenkins,3,28.77,5,86.31,81.99,37.38,44.61,Bank Transfer
+ORD-10662,2025-06-10,Jane Smith,CUST-5002,T-shirts,Apparel,West,Washington,Spokane,Michael Chang,5,27.73,0,138.65,138.65,70.31,68.34,Bank Transfer
+ORD-10142,2025-06-12,David Wilson,CUST-5005,Backpacks,Apparel,West,Washington,Spokane,Michael Chang,1,63.36,5,63.36,60.19,31.29,28.9,Credit Card
+ORD-10212,2025-06-12,Pinnacle Group,CUST-1008,Desks,Furniture,West,California,Los Angeles,Jessica Taylor,3,468.2,10,1404.6,1264.14,247.24,1016.9,Cash
+ORD-10291,2025-06-12,Acme Corporation,CUST-1001,Tablets,Technology,East,Pennsylvania,Pittsburgh,Robert Chen,1,547.52,0,547.52,547.52,177.08,370.44,Credit Card
+ORD-10546,2025-06-12,Michael Johnson,CUST-5003,Storage Boxes,Office Supplies,West,Oregon,Eugene,Michael Chang,7,34.5,5,241.5,229.42,128.46,100.96,PayPal
+ORD-10639,2025-06-12,Linda Taylor,CUST-5010,Pens & Markers,Office Supplies,West,California,San Francisco,Michael Chang,10,5.71,5,57.1,54.24,33.51,20.73,PayPal
+ORD-10580,2025-06-13,Jane Smith,CUST-5002,Jackets,Apparel,East,Massachusetts,Worcester,Robert Chen,3,110.59,10,331.77,298.59,138.6,159.99,Credit Card
+ORD-10463,2025-06-14,John Doe,CUST-5001,Envelopes,Office Supplies,West,Oregon,Eugene,Michael Chang,5,9.09,0,45.45,45.45,27.26,18.19,PayPal
+ORD-10004,2025-06-15,Michael Johnson,CUST-5003,Monitors,Technology,Central,Texas,San Antonio,David Miller,2,334.74,5,669.48,636.01,232.37,403.64,Credit Card
+ORD-10230,2025-06-15,Global Industries,CUST-1002,Table Lamps,Furniture,West,California,Los Angeles,Jessica Taylor,4,61.32,0,245.28,245.28,59.16,186.12,Credit Card
+ORD-10607,2025-06-15,Global Industries,CUST-1002,Office Chairs,Furniture,Central,Illinois,Springfield,David Miller,1,282.16,0,282.16,282.16,66.05,216.11,PayPal
+ORD-10805,2025-06-15,Emily Davis,CUST-5004,T-shirts,Apparel,East,Pennsylvania,Pittsburgh,Robert Chen,3,29.02,5,87.06,82.71,35.97,46.74,PayPal
+ORD-10814,2025-06-15,Linda Taylor,CUST-5010,Sneakers,Apparel,Central,Ohio,Columbus,Emma Rodriguez,4,94.16,15,376.64,320.14,115.26,204.88,Bank Transfer
+ORD-10009,2025-06-16,Jane Smith,CUST-5002,Office Chairs,Furniture,East,Massachusetts,Boston,Robert Chen,1,271.86,0,271.86,271.86,66.98,204.88,Credit Card
+ORD-10042,2025-06-16,Jane Smith,CUST-5002,Table Lamps,Furniture,East,Massachusetts,Boston,Sarah Jenkins,5,57.72,10,288.6,259.74,67.42,192.32,Cash
+ORD-10239,2025-06-16,Beacon Systems,CUST-1010,Accessories,Technology,West,Washington,Spokane,Jessica Taylor,1,46.23,5,46.23,43.92,11.9,32.02,Cash
+ORD-10237,2025-06-17,Nexus Ventures,CUST-1006,Tablets,Technology,West,Oregon,Eugene,Michael Chang,3,562.95,5,1688.85,1604.41,479.85,1124.56,PayPal
+ORD-10658,2025-06-17,Michael Johnson,CUST-5003,Desks,Furniture,Central,Illinois,Springfield,David Miller,1,439.06,5,439.06,417.11,88.18,328.93,Credit Card
+ORD-10778,2025-06-17,Omega Solutions,CUST-1005,Paper,Office Supplies,Central,Illinois,Chicago,David Miller,12,15.69,5,188.28,178.87,99.17,79.7,Cash
+ORD-10820,2025-06-17,John Doe,CUST-5001,Office Chairs,Furniture,West,Oregon,Eugene,Jessica Taylor,2,271.19,10,542.38,488.14,125.96,362.18,PayPal
+ORD-10828,2025-06-17,David Wilson,CUST-5005,Monitors,Technology,East,Massachusetts,Boston,Robert Chen,1,346.2,5,346.2,328.89,94.02,234.87,Credit Card
+ORD-10841,2025-06-17,Nexus Ventures,CUST-1006,Smartphones,Technology,West,Washington,Seattle,Jessica Taylor,1,915.69,10,915.69,824.12,194.67,629.45,PayPal
+ORD-10760,2025-06-18,Acme Corporation,CUST-1001,Socks,Apparel,East,New York,Buffalo,Sarah Jenkins,3,12.53,10,37.59,33.83,16.77,17.06,Credit Card
+ORD-10339,2025-06-20,James Carter,CUST-5007,Pens & Markers,Office Supplies,West,Oregon,Portland,Michael Chang,11,6.06,10,66.66,59.99,32.47,27.52,Credit Card
+ORD-10520,2025-06-20,Michael Johnson,CUST-5003,Paper,Office Supplies,East,Pennsylvania,Pittsburgh,Robert Chen,14,14.26,0,199.64,199.64,112.69,86.95,PayPal
+ORD-10375,2025-06-22,James Carter,CUST-5007,Laptops,Technology,Central,Ohio,Cleveland,David Miller,2,1467.49,0,2934.98,2934.98,891.74,2043.24,Bank Transfer
+ORD-10072,2025-06-24,Jane Smith,CUST-5002,Table Lamps,Furniture,West,California,San Francisco,Jessica Taylor,5,62.35,5,311.75,296.16,80.57,215.59,Credit Card
+ORD-10110,2025-06-25,Alpha Retailers,CUST-1004,Accessories,Technology,South,Georgia,Savannah,James Wilson,1,46.68,0,46.68,46.68,17.79,28.89,Credit Card
+ORD-10440,2025-06-25,Sarah Connor,CUST-5006,Binders,Office Supplies,Central,Illinois,Chicago,David Miller,9,12.28,0,110.52,110.52,62.39,48.13,Credit Card
+ORD-10558,2025-06-25,Michael Johnson,CUST-5003,Laptops,Technology,East,Massachusetts,Worcester,Robert Chen,2,1494.61,10,2989.22,2690.3,883.39,1806.91,Credit Card
+ORD-10686,2025-06-25,Patricia Green,CUST-5008,Pens & Markers,Office Supplies,East,Massachusetts,Boston,Robert Chen,4,6.2,15,24.8,21.08,11.01,10.07,Bank Transfer
+ORD-10802,2025-06-25,Robert Vance,CUST-5009,Table Lamps,Furniture,South,Georgia,Atlanta,James Wilson,3,62.95,0,188.85,188.85,60.06,128.79,Bank Transfer
+ORD-10001,2025-06-26,Summit Enterprises,CUST-1009,Smartphones,Technology,West,Washington,Seattle,Michael Chang,1,909.48,0,909.48,909.48,274.37,635.11,Cash
+ORD-10568,2025-06-26,James Carter,CUST-5007,Filing Cabinets,Furniture,South,Florida,Miami,James Wilson,1,182.28,0,182.28,182.28,61.95,120.33,PayPal
+ORD-10251,2025-06-27,Apex Solutions,CUST-1007,Paper,Office Supplies,South,Georgia,Savannah,Amanda Martinez,3,14.51,5,43.53,41.35,24.25,17.1,Cash
+ORD-10270,2025-06-27,TechStart LLC,CUST-1003,Tablets,Technology,Central,Texas,Dallas,David Miller,1,546.13,0,546.13,546.13,201.11,345.02,PayPal
+ORD-10756,2025-06-27,John Doe,CUST-5001,Tablets,Technology,East,Pennsylvania,Pittsburgh,Sarah Jenkins,2,558.6,5,1117.2,1061.34,403.89,657.45,Credit Card
+ORD-10781,2025-06-27,Emily Davis,CUST-5004,Sneakers,Apparel,West,Oregon,Eugene,Jessica Taylor,5,88.61,0,443.05,443.05,233.79,209.26,Cash
+ORD-10116,2025-06-28,Acme Corporation,CUST-1001,Envelopes,Office Supplies,East,New York,Buffalo,Sarah Jenkins,9,8.86,0,79.74,79.74,45.18,34.56,Credit Card
+ORD-10153,2025-06-29,Alpha Retailers,CUST-1004,Paper,Office Supplies,South,North Carolina,Raleigh,Amanda Martinez,7,15.31,10,107.17,96.45,55.3,41.15,Credit Card
+ORD-10981,2025-06-29,Nexus Ventures,CUST-1006,Pens & Markers,Office Supplies,West,Washington,Seattle,Michael Chang,4,6.11,0,24.44,24.44,13.94,10.5,PayPal
+ORD-10889,2025-06-30,John Doe,CUST-5001,Tablets,Technology,South,North Carolina,Charlotte,James Wilson,2,569.73,0,1139.46,1139.46,436.06,703.4,PayPal
+ORD-10990,2025-06-30,Acme Corporation,CUST-1001,Bookshelves,Furniture,East,Massachusetts,Worcester,Robert Chen,3,214.59,15,643.77,547.2,72.12,475.08,PayPal
+ORD-10081,2025-07-01,Jane Smith,CUST-5002,T-shirts,Apparel,South,North Carolina,Charlotte,Amanda Martinez,2,28.15,5,56.3,53.48,26.69,26.79,Bank Transfer
+ORD-10965,2025-07-01,Nexus Ventures,CUST-1006,Storage Boxes,Office Supplies,South,North Carolina,Charlotte,James Wilson,15,35.68,0,535.2,535.2,328.66,206.54,Bank Transfer
+ORD-10334,2025-07-02,Acme Corporation,CUST-1001,Paper,Office Supplies,South,North Carolina,Raleigh,James Wilson,6,14.81,5,88.86,84.42,50.14,34.28,Bank Transfer
+ORD-10393,2025-07-02,Robert Vance,CUST-5009,Storage Boxes,Office Supplies,South,North Carolina,Raleigh,James Wilson,6,36.28,0,217.68,217.68,131.34,86.34,Credit Card
+ORD-10785,2025-07-02,Emily Davis,CUST-5004,Pens & Markers,Office Supplies,South,Florida,Miami,Amanda Martinez,10,6.15,0,61.5,61.5,38.37,23.13,Credit Card
+ORD-10446,2025-07-03,Jane Smith,CUST-5002,Paper,Office Supplies,East,New York,Rochester,Robert Chen,12,14.43,0,173.16,173.16,103.31,69.85,PayPal
+ORD-10505,2025-07-03,Global Industries,CUST-1002,Office Chairs,Furniture,East,Massachusetts,Worcester,Sarah Jenkins,1,272.04,10,272.04,244.84,40.49,204.35,Credit Card
+ORD-10102,2025-07-05,Pinnacle Group,CUST-1008,Envelopes,Office Supplies,South,Georgia,Atlanta,James Wilson,15,9.26,0,138.9,138.9,83.74,55.16,Credit Card
+ORD-10651,2025-07-05,Summit Enterprises,CUST-1009,Monitors,Technology,East,Massachusetts,Boston,Robert Chen,1,362.99,10,362.99,326.69,103.71,222.98,PayPal
+ORD-10276,2025-07-06,Linda Taylor,CUST-5010,Table Lamps,Furniture,Central,Texas,Austin,David Miller,3,62.18,5,186.54,177.21,48.05,129.16,PayPal
+ORD-10723,2025-07-06,David Wilson,CUST-5005,Envelopes,Office Supplies,Central,Texas,Dallas,David Miller,14,8.92,0,124.88,124.88,76.26,48.62,Credit Card
+ORD-10953,2025-07-06,Emily Davis,CUST-5004,Storage Boxes,Office Supplies,Central,Illinois,Chicago,David Miller,14,34.55,5,483.7,459.51,269.14,190.37,Credit Card
+ORD-10509,2025-07-07,Robert Vance,CUST-5009,Smartphones,Technology,East,New York,Rochester,Sarah Jenkins,2,942.28,15,1884.56,1601.88,266.71,1335.17,Credit Card
+ORD-10615,2025-07-07,Jane Smith,CUST-5002,Bookshelves,Furniture,South,Florida,Tampa,Amanda Martinez,4,228.69,5,914.76,869.02,206.08,662.94,Bank Transfer
+ORD-10025,2025-07-08,Jane Smith,CUST-5002,Tablets,Technology,South,North Carolina,Charlotte,James Wilson,3,576.09,5,1728.27,1641.86,576.89,1064.97,PayPal
+ORD-10094,2025-07-08,Apex Solutions,CUST-1007,Sneakers,Apparel,Central,Ohio,Columbus,Emma Rodriguez,2,87.67,10,175.34,157.81,70.0,87.81,Cash
+ORD-10206,2025-07-08,Apex Solutions,CUST-1007,Office Chairs,Furniture,South,North Carolina,Raleigh,Amanda Martinez,1,279.71,15,279.71,237.75,26.8,210.95,PayPal
+ORD-10011,2025-07-09,Nexus Ventures,CUST-1006,Accessories,Technology,Central,Ohio,Columbus,Emma Rodriguez,1,44.63,5,44.63,42.4,15.12,27.28,Credit Card
+ORD-10609,2025-07-09,Robert Vance,CUST-5009,Sneakers,Apparel,West,Oregon,Portland,Michael Chang,5,88.6,5,443.0,420.85,200.96,219.89,PayPal
+ORD-10098,2025-07-10,TechStart LLC,CUST-1003,T-shirts,Apparel,West,Oregon,Portland,Michael Chang,4,27.57,10,110.28,99.25,38.65,60.6,PayPal
+ORD-10739,2025-07-11,Jane Smith,CUST-5002,T-shirts,Apparel,West,Oregon,Eugene,Michael Chang,2,28.9,5,57.8,54.91,27.48,27.43,Bank Transfer
+ORD-10673,2025-07-12,Beacon Systems,CUST-1010,Accessories,Technology,East,Pennsylvania,Philadelphia,Robert Chen,3,42.85,0,128.55,128.55,47.64,80.91,Credit Card
+ORD-10243,2025-07-13,David Wilson,CUST-5005,Binders,Office Supplies,Central,Texas,Austin,David Miller,5,11.52,0,57.6,57.6,34.61,22.99,Credit Card
+ORD-10318,2025-07-14,Global Industries,CUST-1002,Office Chairs,Furniture,West,California,Sacramento,Jessica Taylor,2,291.93,0,583.86,583.86,188.82,395.04,Credit Card
+ORD-10515,2025-07-14,Pinnacle Group,CUST-1008,Envelopes,Office Supplies,South,North Carolina,Raleigh,Amanda Martinez,6,9.34,0,56.04,56.04,32.88,23.16,Bank Transfer
+ORD-10537,2025-07-14,Omega Solutions,CUST-1005,Laptops,Technology,East,Pennsylvania,Philadelphia,Sarah Jenkins,1,1499.85,0,1499.85,1499.85,481.34,1018.51,Bank Transfer
+ORD-10555,2025-07-14,Patricia Green,CUST-5008,Paper,Office Supplies,West,California,San Francisco,Michael Chang,9,15.68,5,141.12,134.06,82.11,51.95,PayPal
+ORD-10630,2025-07-14,Nexus Ventures,CUST-1006,Smartphones,Technology,South,Georgia,Atlanta,James Wilson,1,972.96,5,972.96,924.31,294.93,629.38,PayPal
+ORD-10022,2025-07-15,Emily Davis,CUST-5004,Backpacks,Apparel,East,Massachusetts,Boston,Sarah Jenkins,3,64.55,5,193.65,183.97,93.92,90.05,Credit Card
+ORD-10224,2025-07-15,Jane Smith,CUST-5002,Paper,Office Supplies,Central,Texas,Austin,David Miller,4,15.33,10,61.32,55.19,30.54,24.65,Credit Card
+ORD-10562,2025-07-15,Emily Davis,CUST-5004,Monitors,Technology,South,Florida,Tampa,Amanda Martinez,2,339.48,0,678.96,678.96,251.6,427.36,Bank Transfer
+ORD-10194,2025-07-16,John Doe,CUST-5001,Laptops,Technology,West,California,San Diego,Michael Chang,2,1401.69,15,2803.38,2382.87,403.02,1979.85,Cash
+ORD-10403,2025-07-16,Jane Smith,CUST-5002,Monitors,Technology,Central,Ohio,Columbus,Emma Rodriguez,1,362.51,0,362.51,362.51,129.44,233.07,Credit Card
+ORD-10910,2025-07-16,Jane Smith,CUST-5002,Smartphones,Technology,East,New York,New York City,Robert Chen,2,931.15,10,1862.3,1676.07,528.58,1147.49,PayPal
+ORD-10337,2025-07-17,Robert Vance,CUST-5009,Pens & Markers,Office Supplies,Central,Ohio,Columbus,David Miller,9,6.23,0,56.07,56.07,32.02,24.05,Bank Transfer
+ORD-10591,2025-07-17,Omega Solutions,CUST-1005,Socks,Apparel,Central,Illinois,Springfield,Emma Rodriguez,3,11.58,0,34.74,34.74,18.74,16.0,Credit Card
+ORD-10831,2025-07-18,Apex Solutions,CUST-1007,Socks,Apparel,West,Washington,Spokane,Jessica Taylor,8,12.52,0,100.16,100.16,46.69,53.47,PayPal
+ORD-10198,2025-07-19,Patricia Green,CUST-5008,Binders,Office Supplies,West,Oregon,Portland,Jessica Taylor,5,12.37,5,61.85,58.76,32.21,26.55,PayPal
+ORD-10226,2025-07-19,Summit Enterprises,CUST-1009,Table Lamps,Furniture,South,North Carolina,Charlotte,James Wilson,2,57.64,5,115.28,109.52,27.36,82.16,Credit Card
+ORD-10584,2025-07-19,Patricia Green,CUST-5008,Binders,Office Supplies,South,Florida,Tampa,Amanda Martinez,8,12.49,5,99.92,94.92,58.56,36.36,Bank Transfer
+ORD-10656,2025-07-19,Linda Taylor,CUST-5010,Office Chairs,Furniture,West,Oregon,Eugene,Jessica Taylor,1,271.45,0,271.45,271.45,79.01,192.44,PayPal
+ORD-10944,2025-07-19,Sarah Connor,CUST-5006,Smartphones,Technology,West,California,San Diego,Michael Chang,1,949.82,0,949.82,949.82,370.8,579.02,Credit Card
+ORD-10122,2025-07-20,Summit Enterprises,CUST-1009,Accessories,Technology,South,North Carolina,Raleigh,Amanda Martinez,1,45.47,10,45.47,40.92,10.32,30.6,Bank Transfer
+ORD-10086,2025-07-21,James Carter,CUST-5007,Accessories,Technology,Central,Ohio,Columbus,David Miller,4,43.3,0,173.2,173.2,69.71,103.49,Credit Card
+ORD-10604,2025-07-21,David Wilson,CUST-5005,Pens & Markers,Office Supplies,East,Massachusetts,Worcester,Sarah Jenkins,3,5.95,0,17.85,17.85,10.78,7.07,Bank Transfer
+ORD-10988,2025-07-21,David Wilson,CUST-5005,Table Lamps,Furniture,East,New York,New York City,Sarah Jenkins,3,62.32,10,186.96,168.26,36.14,132.12,Credit Card
+ORD-10744,2025-07-22,Emily Davis,CUST-5004,Backpacks,Apparel,East,Pennsylvania,Philadelphia,Sarah Jenkins,5,65.8,0,329.0,329.0,168.81,160.19,Credit Card
+ORD-10423,2025-07-23,Emily Davis,CUST-5004,Monitors,Technology,South,North Carolina,Charlotte,Amanda Martinez,1,354.16,15,354.16,301.04,49.41,251.63,Credit Card
+ORD-10502,2025-07-23,TechStart LLC,CUST-1003,Bookshelves,Furniture,Central,Ohio,Cleveland,David Miller,5,219.77,5,1098.85,1043.91,238.92,804.99,Cash
+ORD-10236,2025-07-24,Global Industries,CUST-1002,Smartphones,Technology,Central,Ohio,Columbus,Emma Rodriguez,1,906.35,5,906.35,861.03,213.39,647.64,PayPal
+ORD-10238,2025-07-24,Pinnacle Group,CUST-1008,Filing Cabinets,Furniture,South,North Carolina,Charlotte,Amanda Martinez,4,187.63,10,750.52,675.47,168.09,507.38,Credit Card
+ORD-10164,2025-07-25,David Wilson,CUST-5005,Filing Cabinets,Furniture,East,Pennsylvania,Pittsburgh,Robert Chen,4,186.37,0,745.48,745.48,251.17,494.31,PayPal
+ORD-10253,2025-07-25,Omega Solutions,CUST-1005,Laptops,Technology,West,Washington,Spokane,Jessica Taylor,2,1403.14,0,2806.28,2806.28,830.67,1975.61,Credit Card
+ORD-10179,2025-07-26,Michael Johnson,CUST-5003,Smartphones,Technology,South,North Carolina,Charlotte,James Wilson,1,972.7,5,972.7,924.07,284.91,639.16,Bank Transfer
+ORD-10587,2025-07-26,Pinnacle Group,CUST-1008,Jackets,Apparel,East,New York,Buffalo,Robert Chen,4,109.58,5,438.32,416.4,182.36,234.04,Credit Card
+ORD-10058,2025-07-27,Linda Taylor,CUST-5010,Filing Cabinets,Furniture,West,California,Los Angeles,Michael Chang,2,176.46,15,352.92,299.98,54.95,245.03,PayPal
+ORD-10354,2025-07-27,Acme Corporation,CUST-1001,Sneakers,Apparel,East,Massachusetts,Worcester,Sarah Jenkins,5,85.85,0,429.25,429.25,219.54,209.71,Bank Transfer
+ORD-10763,2025-07-27,Acme Corporation,CUST-1001,Filing Cabinets,Furniture,East,Massachusetts,Worcester,Sarah Jenkins,3,186.43,5,559.29,531.33,174.89,356.44,Cash
+ORD-10132,2025-07-28,Jane Smith,CUST-5002,Filing Cabinets,Furniture,East,New York,Buffalo,Sarah Jenkins,5,180.39,5,901.95,856.85,286.32,570.53,Credit Card
+ORD-10874,2025-07-28,Emily Davis,CUST-5004,T-shirts,Apparel,West,California,Los Angeles,Jessica Taylor,4,27.69,0,110.76,110.76,60.78,49.98,PayPal
+ORD-10962,2025-07-28,John Doe,CUST-5001,Sneakers,Apparel,West,California,San Diego,Jessica Taylor,1,91.45,5,91.45,86.88,39.85,47.03,Bank Transfer
+ORD-10205,2025-07-30,Sarah Connor,CUST-5006,Table Lamps,Furniture,Central,Texas,Austin,Emma Rodriguez,3,58.16,10,174.48,157.03,27.59,129.44,Credit Card
+ORD-10353,2025-07-30,Pinnacle Group,CUST-1008,Socks,Apparel,West,Washington,Spokane,Michael Chang,13,12.01,0,156.13,156.13,72.12,84.01,Credit Card
+ORD-10780,2025-07-30,David Wilson,CUST-5005,Envelopes,Office Supplies,East,Massachusetts,Boston,Robert Chen,10,8.72,0,87.2,87.2,50.83,36.37,Credit Card
+ORD-10590,2025-07-31,Apex Solutions,CUST-1007,Monitors,Technology,South,North Carolina,Raleigh,Amanda Martinez,2,334.89,5,669.78,636.29,237.86,398.43,Credit Card
+ORD-10865,2025-07-31,Beacon Systems,CUST-1010,Tablets,Technology,East,Pennsylvania,Pittsburgh,Robert Chen,1,535.39,0,535.39,535.39,177.57,357.82,Cash
+ORD-10644,2025-08-01,James Carter,CUST-5007,Socks,Apparel,South,Georgia,Savannah,James Wilson,7,12.22,0,85.54,85.54,45.24,40.3,PayPal
+ORD-10000,2025-08-03,Sarah Connor,CUST-5006,Office Chairs,Furniture,Central,Ohio,Cleveland,Emma Rodriguez,1,284.66,0,284.66,284.66,101.91,182.75,PayPal
+ORD-10679,2025-08-03,Robert Vance,CUST-5009,Socks,Apparel,East,Pennsylvania,Philadelphia,Robert Chen,5,12.13,0,60.65,60.65,27.85,32.8,Credit Card
+ORD-10698,2025-08-03,Sarah Connor,CUST-5006,Envelopes,Office Supplies,East,New York,Rochester,Sarah Jenkins,5,9.05,0,45.25,45.25,25.93,19.32,PayPal
+ORD-10888,2025-08-04,Patricia Green,CUST-5008,Smartphones,Technology,South,Florida,Tampa,Amanda Martinez,4,993.2,0,3972.8,3972.8,1616.92,2355.88,Cash
+ORD-10929,2025-08-04,Pinnacle Group,CUST-1008,Sneakers,Apparel,South,Georgia,Savannah,Amanda Martinez,1,92.15,0,92.15,92.15,46.76,45.39,PayPal
+ORD-10265,2025-08-05,Pinnacle Group,CUST-1008,Laptops,Technology,East,Pennsylvania,Pittsburgh,Robert Chen,2,1379.74,0,2759.48,2759.48,1050.09,1709.39,PayPal
+ORD-10411,2025-08-05,Nexus Ventures,CUST-1006,Filing Cabinets,Furniture,West,Oregon,Eugene,Michael Chang,4,182.53,0,730.12,730.12,211.68,518.44,Credit Card
+ORD-10946,2025-08-05,Michael Johnson,CUST-5003,Office Chairs,Furniture,South,Florida,Orlando,Amanda Martinez,3,282.84,0,848.52,848.52,218.13,630.39,Credit Card
+ORD-10018,2025-08-06,Apex Solutions,CUST-1007,Table Lamps,Furniture,South,Florida,Miami,James Wilson,3,57.96,0,173.88,173.88,55.09,118.79,Credit Card
+ORD-10365,2025-08-06,Omega Solutions,CUST-1005,Pens & Markers,Office Supplies,Central,Illinois,Chicago,David Miller,7,6.11,0,42.77,42.77,24.62,18.15,Credit Card
+ORD-10544,2025-08-06,John Doe,CUST-5001,Bookshelves,Furniture,South,Florida,Orlando,James Wilson,1,211.51,0,211.51,211.51,55.28,156.23,PayPal
+ORD-10692,2025-08-06,Nexus Ventures,CUST-1006,Monitors,Technology,South,North Carolina,Charlotte,Amanda Martinez,2,349.47,5,698.94,663.99,241.27,422.72,Credit Card
+ORD-10029,2025-08-07,Global Industries,CUST-1002,Envelopes,Office Supplies,East,Massachusetts,Boston,Sarah Jenkins,8,9.29,0,74.32,74.32,41.74,32.58,Bank Transfer
+ORD-10252,2025-08-07,TechStart LLC,CUST-1003,Binders,Office Supplies,Central,Texas,Austin,Emma Rodriguez,11,11.57,0,127.27,127.27,81.21,46.06,PayPal
+ORD-10166,2025-08-08,Pinnacle Group,CUST-1008,Filing Cabinets,Furniture,South,Florida,Orlando,James Wilson,1,180.73,10,180.73,162.66,28.71,133.95,PayPal
+ORD-10358,2025-08-08,Acme Corporation,CUST-1001,Pens & Markers,Office Supplies,East,Massachusetts,Worcester,Sarah Jenkins,3,6.0,5,18.0,17.1,9.7,7.4,Credit Card
+ORD-10678,2025-08-08,Jane Smith,CUST-5002,Table Lamps,Furniture,East,Pennsylvania,Pittsburgh,Sarah Jenkins,4,62.72,0,250.88,250.88,78.58,172.3,Bank Transfer
+ORD-10743,2025-08-08,Alpha Retailers,CUST-1004,Monitors,Technology,East,Pennsylvania,Philadelphia,Sarah Jenkins,3,364.78,0,1094.34,1094.34,388.44,705.9,Credit Card
+ORD-10491,2025-08-09,Alpha Retailers,CUST-1004,Pens & Markers,Office Supplies,South,North Carolina,Raleigh,James Wilson,14,5.94,5,83.16,79.0,49.04,29.96,Credit Card
+ORD-10768,2025-08-09,Linda Taylor,CUST-5010,Envelopes,Office Supplies,Central,Ohio,Columbus,Emma Rodriguez,15,8.61,5,129.15,122.69,67.15,55.54,Bank Transfer
+ORD-10777,2025-08-09,Patricia Green,CUST-5008,Office Chairs,Furniture,West,Washington,Seattle,Michael Chang,1,280.59,0,280.59,280.59,75.7,204.89,Bank Transfer
+ORD-10002,2025-08-10,Global Industries,CUST-1002,Jackets,Apparel,Central,Texas,Dallas,David Miller,5,111.84,0,559.2,559.2,261.87,297.33,Bank Transfer
+ORD-10452,2025-08-10,Global Industries,CUST-1002,Table Lamps,Furniture,Central,Ohio,Cleveland,Emma Rodriguez,5,61.69,0,308.45,308.45,110.5,197.95,Credit Card
+ORD-10067,2025-08-11,David Wilson,CUST-5005,Table Lamps,Furniture,South,Georgia,Savannah,James Wilson,5,61.27,5,306.35,291.03,70.09,220.94,Bank Transfer
+ORD-10374,2025-08-11,Nexus Ventures,CUST-1006,Table Lamps,Furniture,Central,Texas,Austin,Emma Rodriguez,3,60.2,10,180.6,162.54,27.31,135.23,Bank Transfer
+ORD-10125,2025-08-12,Robert Vance,CUST-5009,Paper,Office Supplies,West,Washington,Spokane,Michael Chang,9,15.4,0,138.6,138.6,82.35,56.25,PayPal
+ORD-10183,2025-08-12,TechStart LLC,CUST-1003,Envelopes,Office Supplies,East,Pennsylvania,Pittsburgh,Sarah Jenkins,15,9.42,0,141.3,141.3,85.9,55.4,PayPal
+ORD-10734,2025-08-12,Jane Smith,CUST-5002,Backpacks,Apparel,West,Washington,Seattle,Jessica Taylor,4,64.24,10,256.96,231.26,107.56,123.7,PayPal
+ORD-10877,2025-08-12,Michael Johnson,CUST-5003,Socks,Apparel,West,California,San Francisco,Jessica Taylor,5,11.66,0,58.3,58.3,27.52,30.78,Bank Transfer
+ORD-10351,2025-08-14,Patricia Green,CUST-5008,Binders,Office Supplies,East,New York,New York City,Robert Chen,4,12.45,5,49.8,47.31,27.11,20.2,PayPal
+ORD-10741,2025-08-14,Emily Davis,CUST-5004,Binders,Office Supplies,Central,Ohio,Cleveland,Emma Rodriguez,8,12.18,0,97.44,97.44,54.57,42.87,Credit Card
+ORD-10970,2025-08-14,Patricia Green,CUST-5008,Smartphones,Technology,West,Oregon,Eugene,Michael Chang,1,955.91,5,955.91,908.11,240.73,667.38,Credit Card
+ORD-10560,2025-08-15,Apex Solutions,CUST-1007,Desks,Furniture,East,Massachusetts,Boston,Sarah Jenkins,3,453.09,5,1359.27,1291.31,423.94,867.37,Bank Transfer
+ORD-10089,2025-08-16,John Doe,CUST-5001,Tablets,Technology,South,Georgia,Savannah,Amanda Martinez,2,570.83,0,1141.66,1141.66,381.79,759.87,Cash
+ORD-10413,2025-08-16,Jane Smith,CUST-5002,Desks,Furniture,East,Massachusetts,Worcester,Sarah Jenkins,1,440.17,5,440.17,418.16,122.23,295.93,Credit Card
+ORD-10690,2025-08-16,John Doe,CUST-5001,Monitors,Technology,South,Georgia,Savannah,Amanda Martinez,1,342.6,15,342.6,291.21,68.66,222.55,PayPal
+ORD-10746,2025-08-18,John Doe,CUST-5001,Office Chairs,Furniture,South,North Carolina,Charlotte,Amanda Martinez,2,283.39,0,566.78,566.78,147.92,418.86,Bank Transfer
+ORD-10442,2025-08-19,Michael Johnson,CUST-5003,T-shirts,Apparel,South,Florida,Tampa,James Wilson,3,27.77,10,83.31,74.98,36.19,38.79,Credit Card
+ORD-10755,2025-08-19,Apex Solutions,CUST-1007,Jackets,Apparel,West,Oregon,Eugene,Michael Chang,3,112.56,5,337.68,320.8,167.1,153.7,PayPal
+ORD-10501,2025-08-20,Nexus Ventures,CUST-1006,Filing Cabinets,Furniture,East,New York,Rochester,Sarah Jenkins,2,179.4,10,358.8,322.92,54.63,268.29,Credit Card
+ORD-10626,2025-08-20,Linda Taylor,CUST-5010,Envelopes,Office Supplies,Central,Ohio,Cleveland,Emma Rodriguez,4,9.25,0,37.0,37.0,21.06,15.94,Credit Card
+ORD-10202,2025-08-21,Global Industries,CUST-1002,Bookshelves,Furniture,East,Massachusetts,Boston,Robert Chen,2,226.49,5,452.98,430.33,136.76,293.57,PayPal
+ORD-10701,2025-08-21,Beacon Systems,CUST-1010,T-shirts,Apparel,Central,Texas,Dallas,David Miller,4,27.58,0,110.32,110.32,50.37,59.95,Credit Card
+ORD-10062,2025-08-22,TechStart LLC,CUST-1003,Binders,Office Supplies,Central,Illinois,Chicago,Emma Rodriguez,10,11.96,0,119.6,119.6,75.59,44.01,PayPal
+ORD-10261,2025-08-22,Global Industries,CUST-1002,Socks,Apparel,South,North Carolina,Raleigh,James Wilson,9,11.54,0,103.86,103.86,53.44,50.42,PayPal
+ORD-10576,2025-08-22,Emily Davis,CUST-5004,Table Lamps,Furniture,South,North Carolina,Raleigh,James Wilson,5,57.58,5,287.9,273.5,88.87,184.63,Bank Transfer
+ORD-10840,2025-08-22,Summit Enterprises,CUST-1009,Pens & Markers,Office Supplies,Central,Illinois,Springfield,David Miller,11,6.06,5,66.66,63.33,38.08,25.25,Credit Card
+ORD-10150,2025-08-23,James Carter,CUST-5007,Table Lamps,Furniture,West,Washington,Spokane,Jessica Taylor,2,59.09,5,118.18,112.27,37.41,74.86,Credit Card
+ORD-10462,2025-08-23,TechStart LLC,CUST-1003,Bookshelves,Furniture,West,Washington,Seattle,Jessica Taylor,1,214.68,0,214.68,214.68,52.63,162.05,Credit Card
+ORD-10707,2025-08-23,Linda Taylor,CUST-5010,Jackets,Apparel,West,Oregon,Eugene,Michael Chang,2,108.18,0,216.36,216.36,116.38,99.98,PayPal
+ORD-10977,2025-08-24,David Wilson,CUST-5005,Pens & Markers,Office Supplies,West,Washington,Seattle,Michael Chang,11,5.79,5,63.69,60.51,32.78,27.73,PayPal
+ORD-10061,2025-08-25,Sarah Connor,CUST-5006,Storage Boxes,Office Supplies,East,Massachusetts,Worcester,Robert Chen,12,35.77,5,429.24,407.78,252.09,155.69,PayPal
+ORD-10129,2025-08-25,Robert Vance,CUST-5009,Pens & Markers,Office Supplies,East,Pennsylvania,Pittsburgh,Robert Chen,9,6.24,10,56.16,50.54,28.78,21.76,Bank Transfer
+ORD-10020,2025-08-26,James Carter,CUST-5007,Paper,Office Supplies,East,Pennsylvania,Philadelphia,Sarah Jenkins,12,15.33,0,183.96,183.96,116.27,67.69,Credit Card
+ORD-10347,2025-08-26,James Carter,CUST-5007,Sneakers,Apparel,South,North Carolina,Charlotte,James Wilson,1,92.37,0,92.37,92.37,48.99,43.38,PayPal
+ORD-10047,2025-08-27,Sarah Connor,CUST-5006,Laptops,Technology,West,Washington,Spokane,Jessica Taylor,1,1499.25,5,1499.25,1424.29,360.99,1063.3,Bank Transfer
+ORD-10053,2025-08-27,Nexus Ventures,CUST-1006,T-shirts,Apparel,Central,Illinois,Springfield,Emma Rodriguez,3,27.8,5,83.4,79.23,33.83,45.4,PayPal
+ORD-10071,2025-08-27,Summit Enterprises,CUST-1009,Binders,Office Supplies,East,Massachusetts,Worcester,Robert Chen,5,11.41,0,57.05,57.05,34.17,22.88,PayPal
+ORD-10201,2025-08-27,Alpha Retailers,CUST-1004,Pens & Markers,Office Supplies,South,Florida,Orlando,James Wilson,9,5.75,0,51.75,51.75,30.07,21.68,Credit Card
+ORD-10993,2025-08-28,Patricia Green,CUST-5008,Pens & Markers,Office Supplies,West,California,San Francisco,Jessica Taylor,3,6.0,0,18.0,18.0,11.02,6.98,PayPal
+ORD-10177,2025-08-29,Alpha Retailers,CUST-1004,Monitors,Technology,Central,Texas,San Antonio,David Miller,1,364.89,5,364.89,346.65,126.35,220.3,Credit Card
+ORD-10460,2025-08-29,Global Industries,CUST-1002,T-shirts,Apparel,East,Pennsylvania,Pittsburgh,Robert Chen,2,28.03,5,56.06,53.26,22.59,30.67,PayPal
+ORD-10550,2025-08-29,Global Industries,CUST-1002,Office Chairs,Furniture,South,Georgia,Atlanta,James Wilson,1,288.93,0,288.93,288.93,98.91,190.02,Credit Card
+ORD-10904,2025-08-29,TechStart LLC,CUST-1003,Accessories,Technology,South,Georgia,Savannah,Amanda Martinez,1,45.42,10,45.42,40.88,10.55,30.33,Credit Card
+ORD-10371,2025-08-30,Jane Smith,CUST-5002,Jackets,Apparel,West,Washington,Spokane,Michael Chang,5,112.67,15,563.35,478.85,202.81,276.04,Credit Card
+ORD-10961,2025-08-30,Acme Corporation,CUST-1001,Envelopes,Office Supplies,West,California,San Diego,Michael Chang,7,8.97,5,62.79,59.65,34.17,25.48,Credit Card
+ORD-10104,2025-08-31,TechStart LLC,CUST-1003,Monitors,Technology,West,Washington,Spokane,Michael Chang,1,349.05,0,349.05,349.05,119.57,229.48,Credit Card
+ORD-10853,2025-09-01,Pinnacle Group,CUST-1008,Desks,Furniture,West,Oregon,Eugene,Michael Chang,1,450.91,15,450.91,383.27,62.64,320.63,Bank Transfer
+ORD-10552,2025-09-02,Apex Solutions,CUST-1007,Socks,Apparel,East,Pennsylvania,Philadelphia,Sarah Jenkins,7,11.43,0,80.01,80.01,36.6,43.41,Credit Card
+ORD-10586,2025-09-02,Apex Solutions,CUST-1007,Pens & Markers,Office Supplies,East,Pennsylvania,Pittsburgh,Sarah Jenkins,14,5.78,0,80.92,80.92,46.94,33.98,Credit Card
+ORD-10775,2025-09-02,David Wilson,CUST-5005,Envelopes,Office Supplies,East,New York,Rochester,Sarah Jenkins,9,9.39,5,84.51,80.28,49.62,30.66,Credit Card
+ORD-10844,2025-09-02,Apex Solutions,CUST-1007,Jackets,Apparel,Central,Texas,Austin,David Miller,5,109.04,0,545.2,545.2,283.17,262.03,Credit Card
+ORD-10428,2025-09-04,Alpha Retailers,CUST-1004,Pens & Markers,Office Supplies,Central,Ohio,Columbus,Emma Rodriguez,9,5.99,5,53.91,51.21,29.39,21.82,PayPal
+ORD-10065,2025-09-05,Pinnacle Group,CUST-1008,Smartphones,Technology,West,Washington,Spokane,Jessica Taylor,2,985.79,0,1971.58,1971.58,625.02,1346.56,PayPal
+ORD-10078,2025-09-05,Omega Solutions,CUST-1005,Binders,Office Supplies,Central,Ohio,Columbus,Emma Rodriguez,12,11.84,0,142.08,142.08,81.05,61.03,Credit Card
+ORD-10565,2025-09-05,Patricia Green,CUST-5008,Backpacks,Apparel,Central,Illinois,Springfield,Emma Rodriguez,5,67.1,5,335.5,318.72,148.68,170.04,Credit Card
+ORD-10309,2025-09-07,Robert Vance,CUST-5009,T-shirts,Apparel,Central,Ohio,Cleveland,David Miller,2,28.07,10,56.14,50.53,22.17,28.36,Bank Transfer
+ORD-10578,2025-09-07,Alpha Retailers,CUST-1004,Filing Cabinets,Furniture,South,Florida,Miami,James Wilson,5,185.66,15,928.3,789.05,124.93,664.12,Credit Card
+ORD-10791,2025-09-07,Michael Johnson,CUST-5003,Pens & Markers,Office Supplies,East,New York,New York City,Robert Chen,5,5.92,0,29.6,29.6,18.4,11.2,Credit Card
+ORD-10281,2025-09-09,Nexus Ventures,CUST-1006,Office Chairs,Furniture,East,Massachusetts,Worcester,Sarah Jenkins,2,283.53,5,567.06,538.71,137.11,401.6,PayPal
+ORD-10504,2025-09-09,Summit Enterprises,CUST-1009,T-shirts,Apparel,East,New York,Buffalo,Sarah Jenkins,5,28.19,0,140.95,140.95,76.74,64.21,Credit Card
+ORD-10773,2025-09-09,David Wilson,CUST-5005,Binders,Office Supplies,Central,Illinois,Chicago,Emma Rodriguez,14,12.36,0,173.04,173.04,102.98,70.06,Credit Card
+ORD-10835,2025-09-09,Emily Davis,CUST-5004,Table Lamps,Furniture,West,Oregon,Eugene,Jessica Taylor,4,57.45,5,229.8,218.31,68.89,149.42,PayPal
+ORD-10810,2025-09-10,Sarah Connor,CUST-5006,Office Chairs,Furniture,East,Pennsylvania,Philadelphia,Sarah Jenkins,2,291.43,0,582.86,582.86,162.41,420.45,Credit Card
+ORD-10326,2025-09-11,Beacon Systems,CUST-1010,Jackets,Apparel,Central,Illinois,Chicago,David Miller,4,114.24,0,456.96,456.96,217.61,239.35,Credit Card
+ORD-10222,2025-09-12,Pinnacle Group,CUST-1008,Storage Boxes,Office Supplies,South,Florida,Orlando,Amanda Martinez,6,36.42,10,218.52,196.67,114.87,81.8,Credit Card
+ORD-10285,2025-09-12,Alpha Retailers,CUST-1004,Paper,Office Supplies,South,North Carolina,Raleigh,Amanda Martinez,8,15.26,5,122.08,115.98,71.54,44.44,Cash
+ORD-10535,2025-09-12,Jane Smith,CUST-5002,Monitors,Technology,West,California,San Francisco,Michael Chang,1,338.29,0,338.29,338.29,132.21,206.08,PayPal
+ORD-10721,2025-09-12,Summit Enterprises,CUST-1009,Bookshelves,Furniture,East,Pennsylvania,Philadelphia,Sarah Jenkins,3,218.8,5,656.4,623.58,201.98,421.6,Credit Card
+ORD-10182,2025-09-13,Linda Taylor,CUST-5010,Laptops,Technology,Central,Texas,San Antonio,David Miller,1,1466.01,5,1466.01,1392.71,426.3,966.41,PayPal
+ORD-10350,2025-09-13,Robert Vance,CUST-5009,Sneakers,Apparel,South,Florida,Orlando,James Wilson,1,87.17,0,87.17,87.17,41.72,45.45,PayPal
+ORD-10241,2025-09-14,John Doe,CUST-5001,Sneakers,Apparel,Central,Texas,Dallas,Emma Rodriguez,2,86.83,0,173.66,173.66,86.88,86.78,Credit Card
+ORD-10262,2025-09-14,Sarah Connor,CUST-5006,Table Lamps,Furniture,Central,Ohio,Cleveland,Emma Rodriguez,3,61.39,5,184.17,174.96,41.35,133.61,Bank Transfer
+ORD-10335,2025-09-15,Nexus Ventures,CUST-1006,Smartphones,Technology,West,California,San Diego,Jessica Taylor,1,978.34,0,978.34,978.34,404.56,573.78,Credit Card
+ORD-10340,2025-09-15,John Doe,CUST-5001,Bookshelves,Furniture,South,Florida,Tampa,Amanda Martinez,4,226.9,0,907.6,907.6,221.15,686.45,Bank Transfer
+ORD-10687,2025-09-15,Global Industries,CUST-1002,Envelopes,Office Supplies,South,North Carolina,Raleigh,Amanda Martinez,15,9.24,0,138.6,138.6,78.97,59.63,Credit Card
+ORD-10091,2025-09-16,Patricia Green,CUST-5008,Office Chairs,Furniture,West,Oregon,Eugene,Jessica Taylor,3,273.48,10,820.44,738.4,162.31,576.09,Credit Card
+ORD-10140,2025-09-16,Jane Smith,CUST-5002,Desks,Furniture,West,Oregon,Eugene,Michael Chang,2,434.36,10,868.72,781.85,194.51,587.34,Credit Card
+ORD-10155,2025-09-16,Michael Johnson,CUST-5003,Storage Boxes,Office Supplies,Central,Illinois,Springfield,David Miller,14,35.53,5,497.42,472.55,291.58,180.97,Bank Transfer
+ORD-10407,2025-09-16,TechStart LLC,CUST-1003,Socks,Apparel,South,North Carolina,Charlotte,Amanda Martinez,14,12.42,5,173.88,165.19,70.99,94.2,Credit Card
+ORD-10418,2025-09-21,TechStart LLC,CUST-1003,Envelopes,Office Supplies,East,New York,Rochester,Robert Chen,13,9.38,0,121.94,121.94,73.6,48.34,Bank Transfer
+ORD-10517,2025-09-21,Sarah Connor,CUST-5006,Socks,Apparel,West,California,Sacramento,Michael Chang,6,11.49,0,68.94,68.94,33.91,35.03,PayPal
+ORD-10310,2025-09-22,Nexus Ventures,CUST-1006,Office Chairs,Furniture,South,Florida,Orlando,Amanda Martinez,1,289.9,10,289.9,260.91,48.55,212.36,PayPal
+ORD-10847,2025-09-22,Patricia Green,CUST-5008,Table Lamps,Furniture,West,Washington,Spokane,Michael Chang,5,59.91,0,299.55,299.55,96.7,202.85,Bank Transfer
+ORD-10676,2025-09-23,Jane Smith,CUST-5002,Monitors,Technology,West,Oregon,Eugene,Jessica Taylor,1,342.15,0,342.15,342.15,111.44,230.71,Bank Transfer
+ORD-10287,2025-09-24,James Carter,CUST-5007,Filing Cabinets,Furniture,East,Massachusetts,Boston,Robert Chen,2,179.22,0,358.44,358.44,100.16,258.28,Credit Card
+ORD-10470,2025-09-24,Alpha Retailers,CUST-1004,Monitors,Technology,East,Pennsylvania,Pittsburgh,Sarah Jenkins,1,349.11,5,349.11,331.65,94.36,237.29,PayPal
+ORD-10380,2025-09-26,Michael Johnson,CUST-5003,Envelopes,Office Supplies,Central,Texas,Dallas,David Miller,14,9.11,5,127.54,121.16,68.26,52.9,Credit Card
+ORD-10900,2025-09-26,David Wilson,CUST-5005,Desks,Furniture,Central,Ohio,Columbus,Emma Rodriguez,1,446.26,5,446.26,423.95,90.45,333.5,PayPal
+ORD-10731,2025-09-27,James Carter,CUST-5007,Laptops,Technology,East,Massachusetts,Worcester,Robert Chen,1,1409.4,0,1409.4,1409.4,413.99,995.41,PayPal
+ORD-10784,2025-09-28,Sarah Connor,CUST-5006,Socks,Apparel,East,Pennsylvania,Pittsburgh,Robert Chen,11,11.91,10,131.01,117.91,57.04,60.87,Credit Card
+ORD-10920,2025-09-28,Omega Solutions,CUST-1005,Smartphones,Technology,East,Pennsylvania,Philadelphia,Sarah Jenkins,1,972.42,5,972.42,923.8,249.27,674.53,PayPal
+ORD-10059,2025-09-29,Nexus Ventures,CUST-1006,Desks,Furniture,Central,Texas,Austin,Emma Rodriguez,1,455.29,10,455.29,409.76,65.76,344.0,Credit Card
+ORD-10919,2025-09-29,Linda Taylor,CUST-5010,Accessories,Technology,South,Georgia,Savannah,Amanda Martinez,1,44.09,0,44.09,44.09,14.47,29.62,Bank Transfer
+ORD-10605,2025-09-30,Global Industries,CUST-1002,Desks,Furniture,East,Massachusetts,Boston,Robert Chen,1,470.75,5,470.75,447.21,128.06,319.15,Credit Card
+ORD-10618,2025-09-30,Robert Vance,CUST-5009,Socks,Apparel,Central,Illinois,Chicago,David Miller,4,11.51,15,46.04,39.13,14.73,24.4,Bank Transfer
+ORD-10444,2025-10-01,Beacon Systems,CUST-1010,Office Chairs,Furniture,East,Pennsylvania,Pittsburgh,Sarah Jenkins,4,285.94,0,1143.76,1143.76,304.82,838.94,Credit Card
+ORD-10989,2025-10-01,TechStart LLC,CUST-1003,Paper,Office Supplies,West,California,Sacramento,Michael Chang,13,15.67,15,203.71,173.15,94.79,78.36,Credit Card
+ORD-10646,2025-10-02,Nexus Ventures,CUST-1006,Binders,Office Supplies,Central,Ohio,Cleveland,David Miller,14,11.47,0,160.58,160.58,93.55,67.03,Bank Transfer
+ORD-10169,2025-10-04,Beacon Systems,CUST-1010,Laptops,Technology,West,Washington,Seattle,Jessica Taylor,2,1399.72,15,2799.44,2379.52,495.1,1884.42,PayPal
+ORD-10937,2025-10-04,Patricia Green,CUST-5008,Jackets,Apparel,Central,Texas,Austin,Emma Rodriguez,1,104.86,5,104.86,99.62,48.08,51.54,Credit Card
+ORD-10028,2025-10-05,David Wilson,CUST-5005,Office Chairs,Furniture,West,California,Sacramento,Michael Chang,1,277.19,5,277.19,263.33,67.06,196.27,Credit Card
+ORD-10113,2025-10-05,Summit Enterprises,CUST-1009,Desks,Furniture,South,Florida,Tampa,James Wilson,2,451.68,10,903.36,813.02,120.2,692.82,Bank Transfer
+ORD-10259,2025-10-05,David Wilson,CUST-5005,Smartphones,Technology,West,California,Los Angeles,Jessica Taylor,1,917.33,5,917.33,871.46,245.5,625.96,Bank Transfer
+ORD-10722,2025-10-05,Linda Taylor,CUST-5010,Office Chairs,Furniture,Central,Ohio,Columbus,Emma Rodriguez,2,288.11,0,576.22,576.22,172.56,403.66,Credit Card
+ORD-10297,2025-10-06,Sarah Connor,CUST-5006,Paper,Office Supplies,South,Georgia,Savannah,Amanda Martinez,8,15.18,0,121.44,121.44,70.79,50.65,Credit Card
+ORD-10935,2025-10-06,David Wilson,CUST-5005,Binders,Office Supplies,Central,Illinois,Chicago,David Miller,9,12.58,0,113.22,113.22,68.66,44.56,PayPal
+ORD-10266,2025-10-08,Alpha Retailers,CUST-1004,Pens & Markers,Office Supplies,East,New York,New York City,Robert Chen,11,6.23,0,68.53,68.53,42.29,26.24,Cash
+ORD-10006,2025-10-09,Nexus Ventures,CUST-1006,Laptops,Technology,West,Washington,Seattle,Jessica Taylor,1,1454.81,0,1454.81,1454.81,417.61,1037.2,Credit Card
+ORD-10174,2025-10-09,Apex Solutions,CUST-1007,Binders,Office Supplies,West,California,Sacramento,Jessica Taylor,4,12.44,5,49.76,47.27,27.64,19.63,PayPal
+ORD-10277,2025-10-09,David Wilson,CUST-5005,Storage Boxes,Office Supplies,South,Florida,Orlando,Amanda Martinez,13,33.94,0,441.22,441.22,261.1,180.12,Credit Card
+ORD-10675,2025-10-09,Emily Davis,CUST-5004,Laptops,Technology,South,Florida,Tampa,Amanda Martinez,2,1509.44,5,3018.88,2867.94,1074.15,1793.79,Bank Transfer
+ORD-10101,2025-10-13,Omega Solutions,CUST-1005,Socks,Apparel,West,Oregon,Portland,Jessica Taylor,5,12.05,0,60.25,60.25,28.27,31.98,Bank Transfer
+ORD-10384,2025-10-13,Linda Taylor,CUST-5010,Envelopes,Office Supplies,Central,Illinois,Springfield,Emma Rodriguez,15,9.22,0,138.3,138.3,84.87,53.43,Credit Card
+ORD-10603,2025-10-13,Summit Enterprises,CUST-1009,Monitors,Technology,East,Pennsylvania,Philadelphia,Sarah Jenkins,3,362.72,0,1088.16,1088.16,346.82,741.34,Credit Card
+ORD-10621,2025-10-13,Jane Smith,CUST-5002,Bookshelves,Furniture,South,Florida,Miami,Amanda Martinez,2,213.66,5,427.32,405.95,106.61,299.34,Credit Card
+ORD-10957,2025-10-13,Robert Vance,CUST-5009,Bookshelves,Furniture,South,Georgia,Savannah,James Wilson,5,218.92,0,1094.6,1094.6,308.06,786.54,Credit Card
+ORD-10003,2025-10-14,David Wilson,CUST-5005,Backpacks,Apparel,East,Massachusetts,Worcester,Robert Chen,1,64.1,5,64.1,60.89,31.03,29.86,Credit Card
+ORD-10419,2025-10-15,Global Industries,CUST-1002,Envelopes,Office Supplies,East,New York,Buffalo,Sarah Jenkins,10,8.68,5,86.8,82.46,46.83,35.63,Bank Transfer
+ORD-10320,2025-10-16,Linda Taylor,CUST-5010,Jackets,Apparel,East,Pennsylvania,Philadelphia,Sarah Jenkins,3,111.91,10,335.73,302.16,133.53,168.63,PayPal
+ORD-10882,2025-10-16,Michael Johnson,CUST-5003,Tablets,Technology,Central,Ohio,Cleveland,Emma Rodriguez,1,573.28,5,573.28,544.62,191.16,353.46,Cash
+ORD-10120,2025-10-17,Linda Taylor,CUST-5010,Bookshelves,Furniture,West,California,San Diego,Jessica Taylor,2,223.83,0,447.66,447.66,110.0,337.66,Bank Transfer
+ORD-10139,2025-10-17,Apex Solutions,CUST-1007,Filing Cabinets,Furniture,South,North Carolina,Raleigh,Amanda Martinez,1,175.07,15,175.07,148.81,21.49,127.32,PayPal
+ORD-10450,2025-10-17,Robert Vance,CUST-5009,Accessories,Technology,South,North Carolina,Charlotte,Amanda Martinez,1,43.86,0,43.86,43.86,14.46,29.4,PayPal
+ORD-10796,2025-10-17,Emily Davis,CUST-5004,T-shirts,Apparel,Central,Illinois,Chicago,Emma Rodriguez,1,27.56,0,27.56,27.56,12.41,15.15,Credit Card
+ORD-10311,2025-10-19,David Wilson,CUST-5005,Table Lamps,Furniture,West,Oregon,Eugene,Michael Chang,2,62.95,10,125.9,113.31,19.38,93.93,Credit Card
+ORD-10779,2025-10-19,Apex Solutions,CUST-1007,Table Lamps,Furniture,Central,Illinois,Springfield,David Miller,4,60.8,0,243.2,243.2,57.24,185.96,Credit Card
+ORD-10024,2025-10-20,Michael Johnson,CUST-5003,Socks,Apparel,West,Washington,Spokane,Michael Chang,13,12.37,15,160.81,136.69,61.86,74.83,PayPal
+ORD-10100,2025-10-20,Linda Taylor,CUST-5010,Envelopes,Office Supplies,Central,Illinois,Chicago,Emma Rodriguez,9,9.01,10,81.09,72.98,42.95,30.03,Credit Card
+ORD-10282,2025-10-21,TechStart LLC,CUST-1003,Monitors,Technology,West,California,San Francisco,Michael Chang,1,367.36,0,367.36,367.36,118.98,248.38,Bank Transfer
+ORD-10429,2025-10-21,Michael Johnson,CUST-5003,Socks,Apparel,West,Washington,Spokane,Jessica Taylor,5,11.68,10,58.4,52.56,22.38,30.18,PayPal
+ORD-10507,2025-10-21,Acme Corporation,CUST-1001,Laptops,Technology,South,Georgia,Savannah,Amanda Martinez,1,1444.82,0,1444.82,1444.82,509.2,935.62,PayPal
+ORD-10114,2025-10-22,Omega Solutions,CUST-1005,Sneakers,Apparel,East,Massachusetts,Boston,Robert Chen,1,85.5,15,85.5,72.67,31.27,41.4,Bank Transfer
+ORD-10499,2025-10-22,David Wilson,CUST-5005,Filing Cabinets,Furniture,West,California,San Diego,Jessica Taylor,5,180.93,0,904.65,904.65,274.98,629.67,PayPal
+ORD-10141,2025-10-23,Nexus Ventures,CUST-1006,Table Lamps,Furniture,South,North Carolina,Charlotte,Amanda Martinez,4,58.9,10,235.6,212.04,36.63,175.41,Credit Card
+ORD-10195,2025-10-23,Robert Vance,CUST-5009,Bookshelves,Furniture,South,Florida,Miami,James Wilson,1,230.81,0,230.81,230.81,60.27,170.54,Cash
+ORD-10818,2025-10-23,Linda Taylor,CUST-5010,Binders,Office Supplies,South,North Carolina,Charlotte,James Wilson,10,11.99,5,119.9,113.91,61.4,52.51,Bank Transfer
+ORD-10488,2025-10-24,Jane Smith,CUST-5002,Bookshelves,Furniture,Central,Illinois,Springfield,David Miller,5,214.42,0,1072.1,1072.1,355.88,716.22,Credit Card
+ORD-10804,2025-10-24,John Doe,CUST-5001,Smartphones,Technology,South,Georgia,Savannah,James Wilson,2,978.05,0,1956.1,1956.1,766.31,1189.79,PayPal
+ORD-10963,2025-10-24,Sarah Connor,CUST-5006,Filing Cabinets,Furniture,East,New York,Buffalo,Sarah Jenkins,5,183.28,0,916.4,916.4,263.73,652.67,Credit Card
+ORD-10373,2025-10-25,Nexus Ventures,CUST-1006,Office Chairs,Furniture,East,New York,New York City,Robert Chen,3,282.35,5,847.05,804.7,183.6,621.1,PayPal
+ORD-10812,2025-10-25,TechStart LLC,CUST-1003,Tablets,Technology,Central,Ohio,Cleveland,Emma Rodriguez,2,576.32,5,1152.64,1095.01,413.02,681.99,PayPal
+ORD-10292,2025-10-26,Nexus Ventures,CUST-1006,Accessories,Technology,South,Florida,Orlando,Amanda Martinez,2,43.57,0,87.14,87.14,28.95,58.19,Credit Card
+ORD-10485,2025-10-26,Beacon Systems,CUST-1010,Smartphones,Technology,South,North Carolina,Charlotte,James Wilson,1,908.6,0,908.6,908.6,338.38,570.22,Bank Transfer
+ORD-10732,2025-10-26,Robert Vance,CUST-5009,Bookshelves,Furniture,East,Pennsylvania,Pittsburgh,Robert Chen,1,210.87,0,210.87,210.87,61.97,148.9,Cash
+ORD-10851,2025-10-26,Summit Enterprises,CUST-1009,Jackets,Apparel,Central,Texas,Houston,David Miller,3,105.58,0,316.74,316.74,165.49,151.25,Cash
+ORD-10390,2025-10-27,Michael Johnson,CUST-5003,Jackets,Apparel,West,Washington,Spokane,Michael Chang,2,111.0,5,222.0,210.9,104.81,106.09,PayPal
+ORD-10969,2025-10-27,Pinnacle Group,CUST-1008,Desks,Furniture,East,Pennsylvania,Philadelphia,Robert Chen,1,432.98,15,432.98,368.03,61.84,306.19,Credit Card
+ORD-10023,2025-10-28,Apex Solutions,CUST-1007,Pens & Markers,Office Supplies,East,Pennsylvania,Philadelphia,Robert Chen,10,6.08,5,60.8,57.76,34.07,23.69,Credit Card
+ORD-10232,2025-10-28,Acme Corporation,CUST-1001,Desks,Furniture,West,Washington,Seattle,Michael Chang,2,471.88,10,943.76,849.38,152.96,696.42,Credit Card
+ORD-10268,2025-10-28,Global Industries,CUST-1002,Smartphones,Technology,Central,Texas,San Antonio,Emma Rodriguez,3,942.36,5,2827.08,2685.73,991.17,1694.56,PayPal
+ORD-10417,2025-10-28,David Wilson,CUST-5005,Bookshelves,Furniture,West,Washington,Spokane,Jessica Taylor,2,212.34,0,424.68,424.68,138.48,286.2,PayPal
+ORD-10700,2025-10-28,John Doe,CUST-5001,Envelopes,Office Supplies,West,Washington,Spokane,Michael Chang,11,8.9,5,97.9,93.0,54.22,38.78,Bank Transfer
+ORD-10096,2025-10-29,David Wilson,CUST-5005,Office Chairs,Furniture,Central,Ohio,Cleveland,David Miller,3,268.84,5,806.52,766.19,161.91,604.28,Bank Transfer
+ORD-10145,2025-10-29,Michael Johnson,CUST-5003,Jackets,Apparel,West,Oregon,Portland,Michael Chang,5,108.78,5,543.9,516.7,234.1,282.6,Credit Card
+ORD-10490,2025-10-29,Beacon Systems,CUST-1010,Paper,Office Supplies,East,New York,Rochester,Robert Chen,4,14.4,0,57.6,57.6,35.23,22.37,Bank Transfer
+ORD-10620,2025-10-31,Nexus Ventures,CUST-1006,T-shirts,Apparel,East,Pennsylvania,Pittsburgh,Sarah Jenkins,3,29.14,5,87.42,83.05,39.4,43.65,PayPal
+ORD-10897,2025-10-31,Linda Taylor,CUST-5010,Paper,Office Supplies,East,Pennsylvania,Philadelphia,Robert Chen,15,14.55,0,218.25,218.25,126.41,91.84,Credit Card
+ORD-10959,2025-10-31,Patricia Green,CUST-5008,Binders,Office Supplies,Central,Texas,Houston,David Miller,3,12.48,0,37.44,37.44,23.78,13.66,PayPal
+ORD-10514,2025-11-02,James Carter,CUST-5007,Envelopes,Office Supplies,Central,Texas,San Antonio,Emma Rodriguez,9,9.19,20,82.71,66.17,33.01,33.16,Credit Card
+ORD-10927,2025-11-03,Beacon Systems,CUST-1010,Table Lamps,Furniture,East,New York,Rochester,Robert Chen,1,61.74,20,61.74,49.39,2.64,46.75,Cash
+ORD-10154,2025-11-04,Nexus Ventures,CUST-1006,Backpacks,Apparel,South,Georgia,Savannah,James Wilson,3,63.74,5,191.22,181.66,89.32,92.34,PayPal
+ORD-10890,2025-11-05,Apex Solutions,CUST-1007,Pens & Markers,Office Supplies,Central,Ohio,Columbus,Emma Rodriguez,9,6.07,0,54.63,54.63,34.36,20.27,Credit Card
+ORD-10761,2025-11-06,Omega Solutions,CUST-1005,Binders,Office Supplies,Central,Illinois,Springfield,David Miller,13,11.99,20,155.87,124.7,63.01,61.69,PayPal
+ORD-10972,2025-11-06,Alpha Retailers,CUST-1004,Paper,Office Supplies,South,Florida,Miami,Amanda Martinez,7,14.41,5,100.87,95.83,56.14,39.69,Credit Card
+ORD-10246,2025-11-07,Linda Taylor,CUST-5010,Binders,Office Supplies,West,Oregon,Eugene,Jessica Taylor,14,11.73,15,164.22,139.59,71.31,68.28,Credit Card
+ORD-10456,2025-11-07,Beacon Systems,CUST-1010,Bookshelves,Furniture,Central,Ohio,Columbus,David Miller,1,216.35,20,216.35,173.08,8.64,164.44,Cash
+ORD-10657,2025-11-07,James Carter,CUST-5007,Paper,Office Supplies,Central,Texas,Houston,Emma Rodriguez,9,15.16,10,136.44,122.8,65.71,57.09,Credit Card
+ORD-10725,2025-11-07,Nexus Ventures,CUST-1006,Storage Boxes,Office Supplies,East,Massachusetts,Worcester,Robert Chen,9,35.3,0,317.7,317.7,185.12,132.58,Credit Card
+ORD-10864,2025-11-07,Acme Corporation,CUST-1001,Binders,Office Supplies,Central,Ohio,Cleveland,Emma Rodriguez,13,11.63,0,151.19,151.19,91.17,60.02,Credit Card
+ORD-10235,2025-11-08,Emily Davis,CUST-5004,Sneakers,Apparel,South,Florida,Tampa,Amanda Martinez,2,89.07,10,178.14,160.33,73.73,86.6,Credit Card
+ORD-10313,2025-11-09,James Carter,CUST-5007,Smartphones,Technology,South,North Carolina,Raleigh,Amanda Martinez,2,916.22,0,1832.44,1832.44,628.97,1203.47,PayPal
+ORD-10362,2025-11-09,Acme Corporation,CUST-1001,Laptops,Technology,West,Washington,Spokane,Jessica Taylor,1,1379.89,5,1379.89,1310.9,421.2,889.7,Bank Transfer
+ORD-10554,2025-11-09,Michael Johnson,CUST-5003,Envelopes,Office Supplies,West,Washington,Seattle,Michael Chang,4,9.11,25,36.44,27.33,12.32,15.01,Bank Transfer
+ORD-10798,2025-11-13,Alpha Retailers,CUST-1004,Paper,Office Supplies,South,Georgia,Atlanta,Amanda Martinez,4,15.25,10,61.0,54.9,29.99,24.91,PayPal
+ORD-10079,2025-11-14,Summit Enterprises,CUST-1009,Tablets,Technology,South,Florida,Orlando,Amanda Martinez,2,543.2,10,1086.4,977.76,264.43,713.33,Credit Card
+ORD-10500,2025-11-14,Jane Smith,CUST-5002,Binders,Office Supplies,South,Georgia,Savannah,James Wilson,9,11.49,15,103.41,87.9,43.81,44.09,Credit Card
+ORD-10469,2025-11-15,John Doe,CUST-5001,Storage Boxes,Office Supplies,West,Washington,Seattle,Michael Chang,15,34.37,5,515.55,489.77,267.23,222.54,PayPal
+ORD-10677,2025-11-16,David Wilson,CUST-5005,Backpacks,Apparel,East,Pennsylvania,Philadelphia,Robert Chen,3,64.31,10,192.93,173.64,77.21,96.43,Credit Card
+ORD-10133,2025-11-18,Emily Davis,CUST-5004,Filing Cabinets,Furniture,East,Massachusetts,Boston,Sarah Jenkins,5,173.86,15,869.3,738.9,143.66,595.24,Bank Transfer
+ORD-10709,2025-11-18,David Wilson,CUST-5005,Accessories,Technology,Central,Illinois,Springfield,David Miller,4,44.03,15,176.12,149.7,35.92,113.78,Bank Transfer
+ORD-10747,2025-11-18,Summit Enterprises,CUST-1009,Envelopes,Office Supplies,Central,Illinois,Chicago,David Miller,5,9.03,20,45.15,36.12,19.85,16.27,PayPal
+ORD-10121,2025-11-19,Patricia Green,CUST-5008,Monitors,Technology,South,Georgia,Atlanta,James Wilson,1,359.07,10,359.07,323.16,74.29,248.87,PayPal
+ORD-10543,2025-11-19,Robert Vance,CUST-5009,Socks,Apparel,South,North Carolina,Raleigh,Amanda Martinez,15,12.57,15,188.55,160.27,68.36,91.91,Bank Transfer
+ORD-10753,2025-11-19,TechStart LLC,CUST-1003,Socks,Apparel,West,Oregon,Portland,Jessica Taylor,4,11.45,5,45.8,43.51,21.03,22.48,Credit Card
+ORD-10770,2025-11-19,Acme Corporation,CUST-1001,Tablets,Technology,Central,Texas,Dallas,Emma Rodriguez,3,575.76,15,1727.28,1468.19,296.44,1171.75,Bank Transfer
+ORD-10396,2025-11-21,Acme Corporation,CUST-1001,Monitors,Technology,West,Oregon,Portland,Michael Chang,4,353.84,5,1415.36,1344.59,348.98,995.61,Credit Card
+ORD-10521,2025-11-21,Sarah Connor,CUST-5006,Filing Cabinets,Furniture,West,Washington,Spokane,Michael Chang,2,174.64,0,349.28,349.28,93.7,255.58,PayPal
+ORD-10769,2025-11-22,Nexus Ventures,CUST-1006,Monitors,Technology,Central,Texas,Houston,David Miller,2,339.87,15,679.74,577.78,166.33,411.45,PayPal
+ORD-10845,2025-11-22,Patricia Green,CUST-5008,Laptops,Technology,East,Massachusetts,Worcester,Sarah Jenkins,2,1497.85,5,2995.7,2845.91,1050.73,1795.18,PayPal
+ORD-10912,2025-11-22,Sarah Connor,CUST-5006,Jackets,Apparel,Central,Texas,Austin,Emma Rodriguez,1,112.65,10,112.65,101.39,46.52,54.87,Credit Card
+ORD-10833,2025-11-23,Michael Johnson,CUST-5003,Socks,Apparel,East,New York,Rochester,Robert Chen,3,12.55,5,37.65,35.77,16.45,19.32,Credit Card
+ORD-10441,2025-11-24,Acme Corporation,CUST-1001,Desks,Furniture,West,California,San Diego,Jessica Taylor,4,435.66,10,1742.64,1568.38,226.59,1341.79,PayPal
+ORD-10702,2025-11-24,Acme Corporation,CUST-1001,Office Chairs,Furniture,West,Washington,Spokane,Jessica Taylor,1,280.93,5,280.93,266.88,65.57,201.31,Credit Card
+ORD-10733,2025-11-24,Emily Davis,CUST-5004,T-shirts,Apparel,West,Washington,Seattle,Michael Chang,5,27.27,20,136.35,109.08,42.05,67.03,Credit Card
+ORD-10176,2025-11-25,Sarah Connor,CUST-5006,Laptops,Technology,East,New York,New York City,Sarah Jenkins,1,1442.7,0,1442.7,1442.7,555.02,887.68,PayPal
+ORD-10296,2025-11-25,Nexus Ventures,CUST-1006,Bookshelves,Furniture,West,Washington,Spokane,Michael Chang,1,217.0,10,217.0,195.3,57.75,137.55,Credit Card
+ORD-10203,2025-11-26,Alpha Retailers,CUST-1004,Accessories,Technology,West,Oregon,Portland,Jessica Taylor,2,46.62,15,93.24,79.25,17.84,61.41,Credit Card
+ORD-10299,2025-11-26,David Wilson,CUST-5005,Sneakers,Apparel,Central,Illinois,Chicago,Emma Rodriguez,5,87.04,5,435.2,413.44,199.09,214.35,Credit Card
+ORD-10307,2025-11-26,Beacon Systems,CUST-1010,Paper,Office Supplies,West,Oregon,Portland,Jessica Taylor,9,14.73,25,132.57,99.43,48.01,51.42,PayPal
+ORD-10606,2025-11-26,Pinnacle Group,CUST-1008,Storage Boxes,Office Supplies,South,North Carolina,Raleigh,Amanda Martinez,9,36.16,0,325.44,325.44,187.29,138.15,Bank Transfer
+ORD-10720,2025-11-26,TechStart LLC,CUST-1003,Backpacks,Apparel,West,California,Sacramento,Michael Chang,2,64.06,15,128.12,108.9,43.62,65.28,Credit Card
+ORD-10825,2025-11-27,Omega Solutions,CUST-1005,Table Lamps,Furniture,West,Washington,Seattle,Michael Chang,4,58.25,15,233.0,198.05,50.62,147.43,Cash
+ORD-10156,2025-11-29,Acme Corporation,CUST-1001,Socks,Apparel,East,Massachusetts,Worcester,Robert Chen,15,11.6,10,174.0,156.6,62.78,93.82,Credit Card
+ORD-10629,2025-11-29,Pinnacle Group,CUST-1008,Accessories,Technology,Central,Ohio,Cleveland,Emma Rodriguez,1,47.16,15,47.16,40.09,6.99,33.1,Cash
+ORD-10250,2025-11-30,Alpha Retailers,CUST-1004,Bookshelves,Furniture,Central,Illinois,Springfield,Emma Rodriguez,4,220.24,0,880.96,880.96,217.8,663.16,Credit Card
+ORD-10344,2025-12-01,David Wilson,CUST-5005,Table Lamps,Furniture,South,North Carolina,Charlotte,James Wilson,2,59.98,15,119.96,101.97,20.18,81.79,Credit Card
+ORD-10583,2025-12-01,Patricia Green,CUST-5008,Bookshelves,Furniture,Central,Illinois,Springfield,David Miller,1,212.33,10,212.33,191.1,38.73,152.37,Credit Card
+ORD-10625,2025-12-01,Apex Solutions,CUST-1007,T-shirts,Apparel,East,New York,Buffalo,Sarah Jenkins,5,27.94,20,139.7,111.76,45.69,66.07,Credit Card
+ORD-10426,2025-12-02,David Wilson,CUST-5005,Accessories,Technology,Central,Ohio,Columbus,David Miller,2,45.26,5,90.52,85.99,31.15,54.84,Bank Transfer
+ORD-10561,2025-12-02,Nexus Ventures,CUST-1006,Pens & Markers,Office Supplies,Central,Ohio,Columbus,Emma Rodriguez,3,5.94,10,17.82,16.04,9.32,6.72,Bank Transfer
+ORD-10329,2025-12-03,Linda Taylor,CUST-5010,Filing Cabinets,Furniture,East,New York,New York City,Sarah Jenkins,3,175.71,5,527.13,500.77,165.07,335.7,Cash
+ORD-10412,2025-12-03,James Carter,CUST-5007,Jackets,Apparel,East,New York,Rochester,Robert Chen,1,104.68,15,104.68,88.98,35.8,53.18,Bank Transfer
+ORD-10088,2025-12-04,Global Industries,CUST-1002,Jackets,Apparel,Central,Texas,Austin,David Miller,3,106.28,5,318.84,302.9,141.44,161.46,Credit Card
+ORD-10924,2025-12-04,Omega Solutions,CUST-1005,T-shirts,Apparel,West,California,San Diego,Jessica Taylor,2,28.55,10,57.1,51.39,23.53,27.86,Credit Card
+ORD-10173,2025-12-05,Pinnacle Group,CUST-1008,Storage Boxes,Office Supplies,East,Massachusetts,Worcester,Robert Chen,5,36.51,10,182.55,164.3,96.95,67.35,Credit Card
+ORD-10495,2025-12-05,Jane Smith,CUST-5002,Desks,Furniture,South,Georgia,Savannah,Amanda Martinez,1,427.78,5,427.78,406.39,90.22,316.17,Credit Card
+ORD-10717,2025-12-05,Sarah Connor,CUST-5006,Accessories,Technology,South,North Carolina,Charlotte,Amanda Martinez,2,44.93,20,89.86,71.89,11.18,60.71,Credit Card
+ORD-10922,2025-12-05,TechStart LLC,CUST-1003,Sneakers,Apparel,Central,Texas,Austin,Emma Rodriguez,5,86.74,5,433.7,412.01,173.88,238.13,PayPal
+ORD-10934,2025-12-05,Robert Vance,CUST-5009,Binders,Office Supplies,East,New York,New York City,Robert Chen,12,11.63,15,139.56,118.63,65.32,53.31,Cash
+ORD-10168,2025-12-06,Patricia Green,CUST-5008,Binders,Office Supplies,West,Oregon,Eugene,Jessica Taylor,10,12.37,0,123.7,123.7,78.84,44.86,Credit Card
+ORD-10466,2025-12-06,John Doe,CUST-5001,Tablets,Technology,East,Pennsylvania,Philadelphia,Robert Chen,3,530.79,15,1592.37,1353.51,259.7,1093.81,Credit Card
+ORD-10127,2025-12-07,Patricia Green,CUST-5008,T-shirts,Apparel,West,Oregon,Portland,Jessica Taylor,5,26.68,0,133.4,133.4,60.92,72.48,PayPal
+ORD-10144,2025-12-07,Beacon Systems,CUST-1010,Pens & Markers,Office Supplies,South,Florida,Tampa,Amanda Martinez,7,5.7,0,39.9,39.9,24.62,15.28,Bank Transfer
+ORD-10421,2025-12-07,Nexus Ventures,CUST-1006,Jackets,Apparel,East,Pennsylvania,Pittsburgh,Robert Chen,2,106.3,20,212.6,170.08,63.08,107.0,Bank Transfer
+ORD-10762,2025-12-07,Global Industries,CUST-1002,Storage Boxes,Office Supplies,East,New York,Rochester,Sarah Jenkins,6,35.99,20,215.94,172.75,93.91,78.84,PayPal
+ORD-10037,2025-12-08,David Wilson,CUST-5005,Table Lamps,Furniture,East,Massachusetts,Worcester,Robert Chen,1,61.28,10,61.28,55.15,12.51,42.64,PayPal
+ORD-10255,2025-12-08,Emily Davis,CUST-5004,Desks,Furniture,Central,Ohio,Cleveland,Emma Rodriguez,2,445.56,0,891.12,891.12,319.8,571.32,Credit Card
+ORD-10438,2025-12-08,James Carter,CUST-5007,Binders,Office Supplies,South,North Carolina,Raleigh,James Wilson,4,11.55,10,46.2,41.58,24.15,17.43,Credit Card
+ORD-10566,2025-12-08,Acme Corporation,CUST-1001,Socks,Apparel,West,California,San Diego,Jessica Taylor,15,11.42,10,171.3,154.17,64.8,89.37,Credit Card
+ORD-10613,2025-12-08,John Doe,CUST-5001,Office Chairs,Furniture,West,Washington,Seattle,Michael Chang,2,291.68,5,583.36,554.19,159.71,394.48,Credit Card
+ORD-10136,2025-12-10,David Wilson,CUST-5005,Sneakers,Apparel,Central,Illinois,Springfield,David Miller,1,88.06,10,88.06,79.25,31.52,47.73,PayPal
+ORD-10665,2025-12-10,Pinnacle Group,CUST-1008,Tablets,Technology,West,Oregon,Portland,Jessica Taylor,1,532.17,10,532.17,478.95,110.33,368.62,PayPal
+ORD-10703,2025-12-11,Summit Enterprises,CUST-1009,Smartphones,Technology,South,Georgia,Savannah,James Wilson,2,946.53,25,1893.06,1419.8,243.53,1176.27,Credit Card
+ORD-10843,2025-12-11,James Carter,CUST-5007,Accessories,Technology,Central,Texas,Dallas,David Miller,3,46.43,10,139.29,125.36,30.18,95.18,PayPal
+ORD-10400,2025-12-12,TechStart LLC,CUST-1003,Pens & Markers,Office Supplies,West,Washington,Spokane,Jessica Taylor,5,5.8,10,29.0,26.1,14.19,11.91,PayPal
+ORD-10527,2025-12-12,David Wilson,CUST-5005,Envelopes,Office Supplies,Central,Illinois,Springfield,Emma Rodriguez,10,9.26,5,92.6,87.97,51.79,36.18,PayPal
+ORD-10800,2025-12-13,Jane Smith,CUST-5002,Laptops,Technology,Central,Texas,Houston,Emma Rodriguez,1,1480.48,20,1480.48,1184.38,184.49,999.89,Credit Card
+ORD-10066,2025-12-15,Beacon Systems,CUST-1010,Laptops,Technology,South,Florida,Orlando,James Wilson,1,1498.2,10,1498.2,1348.38,321.53,1026.85,Cash
+ORD-10260,2025-12-15,David Wilson,CUST-5005,Bookshelves,Furniture,West,Washington,Seattle,Michael Chang,1,219.29,10,219.29,197.36,53.32,144.04,Credit Card
+ORD-10489,2025-12-15,Omega Solutions,CUST-1005,Pens & Markers,Office Supplies,West,California,San Diego,Jessica Taylor,13,5.76,15,74.88,63.65,34.19,29.46,Cash
+ORD-10958,2025-12-15,Apex Solutions,CUST-1007,Accessories,Technology,West,California,Los Angeles,Michael Chang,1,45.03,25,45.03,33.77,6.51,27.26,Credit Card
+ORD-10523,2025-12-16,Alpha Retailers,CUST-1004,Paper,Office Supplies,East,Pennsylvania,Pittsburgh,Robert Chen,14,14.77,5,206.78,196.44,117.22,79.22,Credit Card
+ORD-10713,2025-12-16,Robert Vance,CUST-5009,Table Lamps,Furniture,East,New York,New York City,Sarah Jenkins,3,62.25,5,186.75,177.41,36.05,141.36,Credit Card
+ORD-10364,2025-12-17,Sarah Connor,CUST-5006,Tablets,Technology,West,California,Los Angeles,Michael Chang,1,557.52,15,557.52,473.89,102.19,371.7,PayPal
+ORD-10572,2025-12-17,Sarah Connor,CUST-5006,Table Lamps,Furniture,East,Pennsylvania,Philadelphia,Sarah Jenkins,5,58.14,15,290.7,247.09,36.16,210.93,Bank Transfer
+ORD-10666,2025-12-17,Apex Solutions,CUST-1007,Backpacks,Apparel,West,Washington,Spokane,Michael Chang,1,67.38,5,67.38,64.01,31.22,32.79,PayPal
+ORD-10034,2025-12-18,James Carter,CUST-5007,Paper,Office Supplies,West,Oregon,Eugene,Michael Chang,7,15.17,0,106.19,106.19,61.03,45.16,PayPal
+ORD-10064,2025-12-18,James Carter,CUST-5007,Laptops,Technology,South,Florida,Miami,James Wilson,2,1395.47,0,2790.94,2790.94,980.23,1810.71,PayPal
+ORD-10635,2025-12-18,John Doe,CUST-5001,Jackets,Apparel,East,New York,Rochester,Robert Chen,3,109.62,10,328.86,295.97,120.45,175.52,Bank Transfer
+ORD-10404,2025-12-19,John Doe,CUST-5001,Office Chairs,Furniture,South,Florida,Tampa,James Wilson,2,290.57,10,581.14,523.03,83.64,439.39,Bank Transfer
+ORD-10772,2025-12-20,John Doe,CUST-5001,Sneakers,Apparel,East,New York,Buffalo,Robert Chen,2,93.33,0,186.66,186.66,91.17,95.49,Bank Transfer
+ORD-10633,2025-12-21,Michael Johnson,CUST-5003,Tablets,Technology,Central,Ohio,Columbus,Emma Rodriguez,1,547.76,10,547.76,492.98,151.06,341.92,Credit Card
+ORD-10947,2025-12-22,Robert Vance,CUST-5009,Envelopes,Office Supplies,East,Pennsylvania,Philadelphia,Robert Chen,5,9.21,0,46.05,46.05,27.07,18.98,Credit Card
+ORD-10031,2025-12-23,Sarah Connor,CUST-5006,Accessories,Technology,East,Pennsylvania,Philadelphia,Robert Chen,2,46.22,10,92.44,83.2,18.72,64.48,Bank Transfer
+ORD-10075,2025-12-23,Global Industries,CUST-1002,Envelopes,Office Supplies,West,Oregon,Portland,Jessica Taylor,8,8.83,5,70.64,67.11,39.39,27.72,PayPal
+ORD-10557,2025-12-23,Summit Enterprises,CUST-1009,Storage Boxes,Office Supplies,South,Florida,Orlando,James Wilson,6,36.21,5,217.26,206.4,116.04,90.36,Bank Transfer
+ORD-10063,2025-12-24,Summit Enterprises,CUST-1009,Table Lamps,Furniture,West,Washington,Seattle,Jessica Taylor,1,57.99,15,57.99,49.29,6.77,42.52,Bank Transfer
+ORD-10976,2025-12-24,Patricia Green,CUST-5008,Desks,Furniture,Central,Illinois,Springfield,Emma Rodriguez,1,427.76,5,427.76,406.37,119.53,286.84,Credit Card
+ORD-10157,2025-12-25,Omega Solutions,CUST-1005,Smartphones,Technology,East,Massachusetts,Worcester,Sarah Jenkins,1,954.54,0,954.54,954.54,302.41,652.13,Credit Card
+ORD-10816,2025-12-25,Beacon Systems,CUST-1010,Binders,Office Supplies,South,North Carolina,Raleigh,Amanda Martinez,14,11.55,15,161.7,137.44,78.73,58.71,PayPal
+ORD-10938,2025-12-25,Jane Smith,CUST-5002,Sneakers,Apparel,Central,Illinois,Chicago,David Miller,4,90.57,10,362.28,326.05,151.16,174.89,Bank Transfer
+ORD-10861,2025-12-26,Robert Vance,CUST-5009,Laptops,Technology,South,North Carolina,Charlotte,Amanda Martinez,1,1495.14,0,1495.14,1495.14,476.39,1018.75,Bank Transfer
+ORD-10301,2025-12-27,Acme Corporation,CUST-1001,Storage Boxes,Office Supplies,East,New York,New York City,Robert Chen,12,34.35,25,412.2,309.15,136.28,172.87,PayPal
+ORD-10345,2025-12-27,Robert Vance,CUST-5009,Socks,Apparel,Central,Illinois,Springfield,David Miller,3,11.88,25,35.64,26.73,9.89,16.84,Credit Card
+ORD-10808,2025-12-27,Sarah Connor,CUST-5006,Table Lamps,Furniture,South,Florida,Miami,Amanda Martinez,2,61.24,25,122.48,91.86,9.86,82.0,Credit Card
+ORD-10085,2025-12-28,Jane Smith,CUST-5002,Backpacks,Apparel,South,Georgia,Savannah,Amanda Martinez,1,62.54,0,62.54,62.54,30.17,32.37,PayPal
+ORD-10704,2025-12-28,Apex Solutions,CUST-1007,Tablets,Technology,East,Massachusetts,Boston,Robert Chen,2,569.3,15,1138.6,967.81,180.21,787.6,Credit Card
+ORD-10903,2025-12-28,Sarah Connor,CUST-5006,Accessories,Technology,South,Georgia,Savannah,James Wilson,2,44.47,0,88.94,88.94,36.75,52.19,Bank Transfer
+ORD-10984,2025-12-28,Patricia Green,CUST-5008,Backpacks,Apparel,South,Florida,Miami,Amanda Martinez,2,63.97,15,127.94,108.75,42.61,66.14,Credit Card
+ORD-10381,2025-12-29,Pinnacle Group,CUST-1008,Smartphones,Technology,East,Pennsylvania,Philadelphia,Sarah Jenkins,1,962.82,0,962.82,962.82,286.19,676.63,Credit Card
+ORD-10712,2025-12-29,Acme Corporation,CUST-1001,T-shirts,Apparel,East,Massachusetts,Worcester,Sarah Jenkins,2,29.3,5,58.6,55.67,23.52,32.15,Credit Card
+ORD-10871,2025-12-29,Beacon Systems,CUST-1010,Table Lamps,Furniture,West,California,Sacramento,Jessica Taylor,1,62.12,10,62.12,55.91,11.81,44.1,PayPal
+ORD-10048,2025-12-30,Beacon Systems,CUST-1010,Storage Boxes,Office Supplies,West,Oregon,Eugene,Michael Chang,15,35.75,15,536.25,455.81,252.94,202.87,Credit Card
+ORD-10522,2025-12-30,Patricia Green,CUST-5008,Binders,Office Supplies,West,Oregon,Portland,Michael Chang,3,12.39,10,37.17,33.45,19.02,14.43,Credit Card
+ORD-10532,2025-12-30,Michael Johnson,CUST-5003,Envelopes,Office Supplies,West,Oregon,Portland,Jessica Taylor,9,9.0,20,81.0,64.8,30.63,34.17,PayPal
+ORD-10943,2025-12-31,James Carter,CUST-5007,Bookshelves,Furniture,South,Georgia,Savannah,James Wilson,1,227.87,0,227.87,227.87,70.53,157.34,PayPal
+ORD-10898,2026-01-01,John Doe,CUST-5001,Office Chairs,Furniture,West,Washington,Seattle,Michael Chang,1,287.19,0,287.19,287.19,83.73,203.46,Credit Card
+ORD-10233,2026-01-02,Patricia Green,CUST-5008,Table Lamps,Furniture,West,Oregon,Portland,Michael Chang,4,58.41,0,233.64,233.64,77.68,155.96,Credit Card
+ORD-10836,2026-01-02,Sarah Connor,CUST-5006,T-shirts,Apparel,Central,Illinois,Springfield,David Miller,5,27.76,0,138.8,138.8,70.62,68.18,Credit Card
+ORD-10090,2026-01-03,Nexus Ventures,CUST-1006,Binders,Office Supplies,West,Oregon,Eugene,Michael Chang,4,11.59,5,46.36,44.04,24.68,19.36,Credit Card
+ORD-10128,2026-01-03,Omega Solutions,CUST-1005,Backpacks,Apparel,South,North Carolina,Raleigh,James Wilson,1,67.18,10,67.18,60.46,25.6,34.86,Credit Card
+ORD-10284,2026-01-03,Summit Enterprises,CUST-1009,Storage Boxes,Office Supplies,Central,Illinois,Chicago,Emma Rodriguez,10,35.42,0,354.2,354.2,198.78,155.42,PayPal
+ORD-10752,2026-01-03,Sarah Connor,CUST-5006,Binders,Office Supplies,West,Oregon,Eugene,Michael Chang,13,12.49,5,162.37,154.25,84.29,69.96,Credit Card
+ORD-10869,2026-01-03,Michael Johnson,CUST-5003,Tablets,Technology,West,Washington,Spokane,Jessica Taylor,1,549.01,10,549.01,494.11,117.53,376.58,Credit Card
+ORD-10280,2026-01-05,James Carter,CUST-5007,Table Lamps,Furniture,Central,Texas,Houston,Emma Rodriguez,4,61.65,0,246.6,246.6,82.52,164.08,Credit Card
+ORD-10909,2026-01-05,Sarah Connor,CUST-5006,Paper,Office Supplies,West,California,Los Angeles,Jessica Taylor,5,15.55,0,77.75,77.75,49.25,28.5,Bank Transfer
+ORD-10333,2026-01-06,Jane Smith,CUST-5002,Accessories,Technology,Central,Texas,Austin,Emma Rodriguez,4,46.04,0,184.16,184.16,64.48,119.68,Cash
+ORD-10443,2026-01-06,Omega Solutions,CUST-1005,Backpacks,Apparel,Central,Ohio,Columbus,Emma Rodriguez,1,62.35,5,62.35,59.23,30.46,28.77,Bank Transfer
+ORD-10541,2026-01-06,TechStart LLC,CUST-1003,Office Chairs,Furniture,West,California,Sacramento,Jessica Taylor,1,269.83,0,269.83,269.83,75.23,194.6,Credit Card
+ORD-10685,2026-01-06,Acme Corporation,CUST-1001,T-shirts,Apparel,East,Pennsylvania,Pittsburgh,Sarah Jenkins,4,27.56,0,110.24,110.24,55.76,54.48,Credit Card
+ORD-10398,2026-01-07,Michael Johnson,CUST-5003,Jackets,Apparel,South,Georgia,Atlanta,Amanda Martinez,2,113.24,0,226.48,226.48,107.52,118.96,Credit Card
+ORD-10883,2026-01-07,Sarah Connor,CUST-5006,Storage Boxes,Office Supplies,Central,Ohio,Columbus,Emma Rodriguez,12,36.37,0,436.44,436.44,258.92,177.52,PayPal
+ORD-10664,2026-01-08,James Carter,CUST-5007,Accessories,Technology,West,California,San Francisco,Jessica Taylor,1,43.33,5,43.33,41.16,15.17,25.99,PayPal
+ORD-10948,2026-01-08,Robert Vance,CUST-5009,Monitors,Technology,South,Georgia,Atlanta,Amanda Martinez,1,364.18,0,364.18,364.18,109.61,254.57,Bank Transfer
+ORD-10305,2026-01-09,Nexus Ventures,CUST-1006,Sneakers,Apparel,South,North Carolina,Charlotte,Amanda Martinez,2,94.0,10,188.0,169.2,74.19,95.01,PayPal
+ORD-10286,2026-01-10,Nexus Ventures,CUST-1006,Socks,Apparel,East,Massachusetts,Boston,Sarah Jenkins,9,12.4,0,111.6,111.6,58.82,52.78,Bank Transfer
+ORD-10481,2026-01-10,Patricia Green,CUST-5008,Filing Cabinets,Furniture,East,Massachusetts,Worcester,Robert Chen,5,184.09,10,920.45,828.41,166.08,662.33,PayPal
+ORD-10503,2026-01-10,Pinnacle Group,CUST-1008,Monitors,Technology,South,Georgia,Savannah,Amanda Martinez,2,335.66,5,671.32,637.75,184.7,453.05,Bank Transfer
+ORD-10856,2026-01-10,Jane Smith,CUST-5002,Bookshelves,Furniture,West,Oregon,Eugene,Michael Chang,1,214.83,0,214.83,214.83,59.87,154.96,PayPal
+ORD-10911,2026-01-10,James Carter,CUST-5007,Sneakers,Apparel,South,North Carolina,Charlotte,Amanda Martinez,2,88.48,0,176.96,176.96,79.69,97.27,Bank Transfer
+ORD-10056,2026-01-11,Nexus Ventures,CUST-1006,Binders,Office Supplies,West,Washington,Seattle,Jessica Taylor,12,11.79,10,141.48,127.33,71.26,56.07,Cash
+ORD-10409,2026-01-11,Sarah Connor,CUST-5006,Binders,Office Supplies,West,California,Los Angeles,Michael Chang,15,12.49,10,187.35,168.62,96.41,72.21,Cash
+ORD-10134,2026-01-12,Global Industries,CUST-1002,Bookshelves,Furniture,South,Florida,Orlando,Amanda Martinez,5,215.86,0,1079.3,1079.3,332.87,746.43,Credit Card
+ORD-10372,2026-01-12,Sarah Connor,CUST-5006,Desks,Furniture,West,California,Sacramento,Jessica Taylor,1,467.82,5,467.82,444.43,128.34,316.09,Credit Card
+ORD-10465,2026-01-14,Pinnacle Group,CUST-1008,Jackets,Apparel,Central,Texas,San Antonio,Emma Rodriguez,4,105.36,10,421.44,379.3,183.24,196.06,Credit Card
+ORD-10538,2026-01-14,James Carter,CUST-5007,Binders,Office Supplies,East,Pennsylvania,Philadelphia,Robert Chen,10,11.58,5,115.8,110.01,62.55,47.46,Credit Card
+ORD-10279,2026-01-17,John Doe,CUST-5001,Pens & Markers,Office Supplies,West,Oregon,Portland,Michael Chang,15,5.81,0,87.15,87.15,49.28,37.87,Bank Transfer
+ORD-10356,2026-01-17,James Carter,CUST-5007,Storage Boxes,Office Supplies,Central,Illinois,Chicago,David Miller,14,36.01,0,504.14,504.14,312.49,191.65,Bank Transfer
+ORD-10640,2026-01-17,Beacon Systems,CUST-1010,Accessories,Technology,Central,Texas,Dallas,David Miller,2,44.71,5,89.42,84.95,27.93,57.02,Cash
+ORD-10267,2026-01-19,Apex Solutions,CUST-1007,Tablets,Technology,South,Georgia,Savannah,James Wilson,2,541.08,10,1082.16,973.94,318.03,655.91,Bank Transfer
+ORD-10671,2026-01-19,TechStart LLC,CUST-1003,Smartphones,Technology,West,California,Los Angeles,Jessica Taylor,1,939.52,5,939.52,892.54,268.65,623.89,Credit Card
+ORD-10745,2026-01-19,Linda Taylor,CUST-5010,Table Lamps,Furniture,South,Florida,Miami,Amanda Martinez,4,62.1,10,248.4,223.56,51.89,171.67,Credit Card
+ORD-10573,2026-01-20,Pinnacle Group,CUST-1008,Socks,Apparel,Central,Ohio,Columbus,Emma Rodriguez,11,12.28,0,135.08,135.08,70.07,65.01,PayPal
+ORD-10858,2026-01-20,Pinnacle Group,CUST-1008,Envelopes,Office Supplies,East,Pennsylvania,Philadelphia,Robert Chen,4,9.09,0,36.36,36.36,22.94,13.42,Credit Card
+ORD-10044,2026-01-21,Michael Johnson,CUST-5003,Pens & Markers,Office Supplies,West,California,Sacramento,Michael Chang,4,5.71,15,22.84,19.41,10.27,9.14,PayPal
+ORD-10204,2026-01-21,Sarah Connor,CUST-5006,Envelopes,Office Supplies,West,Oregon,Eugene,Michael Chang,10,8.6,10,86.0,77.4,42.5,34.9,Cash
+ORD-10439,2026-01-21,TechStart LLC,CUST-1003,Envelopes,Office Supplies,Central,Illinois,Springfield,Emma Rodriguez,8,8.72,5,69.76,66.27,37.97,28.3,Credit Card
+ORD-10797,2026-01-22,Summit Enterprises,CUST-1009,Bookshelves,Furniture,South,Georgia,Atlanta,Amanda Martinez,1,215.43,0,215.43,215.43,68.4,147.03,Cash
+ORD-10479,2026-01-24,Pinnacle Group,CUST-1008,Office Chairs,Furniture,West,Oregon,Eugene,Jessica Taylor,1,293.57,0,293.57,293.57,82.75,210.82,Credit Card
+ORD-10681,2026-01-24,Michael Johnson,CUST-5003,Bookshelves,Furniture,South,Florida,Orlando,James Wilson,2,228.55,0,457.1,457.1,166.4,290.7,Cash
+ORD-10866,2026-01-24,Global Industries,CUST-1002,Storage Boxes,Office Supplies,South,Georgia,Atlanta,Amanda Martinez,4,34.62,15,138.48,117.71,66.47,51.24,Credit Card
+ORD-10577,2026-01-25,Acme Corporation,CUST-1001,Envelopes,Office Supplies,East,New York,Rochester,Sarah Jenkins,12,9.23,0,110.76,110.76,63.88,46.88,Credit Card
+ORD-10027,2026-01-26,Alpha Retailers,CUST-1004,Monitors,Technology,South,Florida,Miami,Amanda Martinez,4,356.59,0,1426.36,1426.36,528.8,897.56,Bank Transfer
+ORD-10431,2026-01-27,Jane Smith,CUST-5002,Paper,Office Supplies,South,Florida,Tampa,James Wilson,10,14.93,0,149.3,149.3,93.81,55.49,Credit Card
+ORD-10923,2026-01-27,Beacon Systems,CUST-1010,Backpacks,Apparel,Central,Illinois,Springfield,David Miller,5,64.65,5,323.25,307.09,157.96,149.13,Cash
+ORD-10008,2026-01-28,Nexus Ventures,CUST-1006,Envelopes,Office Supplies,South,Georgia,Savannah,James Wilson,6,9.21,0,55.26,55.26,33.82,21.44,Credit Card
+ORD-10162,2026-01-28,Pinnacle Group,CUST-1008,Filing Cabinets,Furniture,East,Massachusetts,Boston,Sarah Jenkins,5,186.35,0,931.75,931.75,306.2,625.55,Credit Card
+ORD-10399,2026-01-28,Beacon Systems,CUST-1010,Socks,Apparel,East,Massachusetts,Worcester,Robert Chen,7,12.58,10,88.06,79.25,34.89,44.36,Credit Card
+ORD-10697,2026-01-28,Linda Taylor,CUST-5010,Pens & Markers,Office Supplies,East,New York,Rochester,Sarah Jenkins,5,6.05,5,30.25,28.74,17.83,10.91,Credit Card
+ORD-10377,2026-01-29,Michael Johnson,CUST-5003,Tablets,Technology,South,Florida,Tampa,Amanda Martinez,1,558.33,15,558.33,474.58,104.15,370.43,Credit Card
+ORD-10391,2026-01-29,Apex Solutions,CUST-1007,Tablets,Technology,West,California,Sacramento,Michael Chang,1,533.65,15,533.65,453.6,82.11,371.49,Credit Card
+ORD-10682,2026-01-29,Michael Johnson,CUST-5003,Binders,Office Supplies,South,North Carolina,Charlotte,Amanda Martinez,10,12.41,0,124.1,124.1,72.46,51.64,Cash
+ORD-10171,2026-01-31,Emily Davis,CUST-5004,Backpacks,Apparel,South,Georgia,Atlanta,Amanda Martinez,2,63.55,15,127.1,108.03,48.59,59.44,PayPal
+ORD-10655,2026-01-31,Sarah Connor,CUST-5006,Jackets,Apparel,East,Pennsylvania,Philadelphia,Robert Chen,3,109.04,0,327.12,327.12,176.61,150.51,Credit Card
+ORD-10579,2026-02-01,Apex Solutions,CUST-1007,Socks,Apparel,Central,Ohio,Cleveland,David Miller,9,11.75,5,105.75,100.46,48.43,52.03,PayPal
+ORD-10149,2026-02-02,Emily Davis,CUST-5004,Storage Boxes,Office Supplies,South,North Carolina,Raleigh,James Wilson,6,33.34,5,200.04,190.04,103.97,86.07,Credit Card
+ORD-10152,2026-02-02,Apex Solutions,CUST-1007,Monitors,Technology,Central,Texas,San Antonio,Emma Rodriguez,1,340.89,10,340.89,306.8,93.16,213.64,PayPal
+ORD-10749,2026-02-02,Apex Solutions,CUST-1007,Sneakers,Apparel,West,Oregon,Eugene,Michael Chang,2,90.29,5,180.58,171.55,72.41,99.14,Credit Card
+ORD-10854,2026-02-02,Jane Smith,CUST-5002,Desks,Furniture,East,New York,Rochester,Robert Chen,1,451.18,0,451.18,451.18,144.59,306.59,PayPal
+ORD-10275,2026-02-03,Apex Solutions,CUST-1007,Socks,Apparel,East,Massachusetts,Worcester,Robert Chen,6,11.47,15,68.82,58.5,23.3,35.2,Bank Transfer
+ORD-10643,2026-02-03,Sarah Connor,CUST-5006,Binders,Office Supplies,West,Washington,Seattle,Jessica Taylor,7,11.51,5,80.57,76.54,46.27,30.27,Credit Card
+ORD-10645,2026-02-03,Beacon Systems,CUST-1010,Desks,Furniture,East,New York,New York City,Sarah Jenkins,1,464.88,0,464.88,464.88,107.55,357.33,Cash
+ORD-10109,2026-02-04,Acme Corporation,CUST-1001,Backpacks,Apparel,South,North Carolina,Raleigh,James Wilson,2,64.06,10,128.12,115.31,57.52,57.79,Credit Card
+ORD-10200,2026-02-04,TechStart LLC,CUST-1003,Binders,Office Supplies,Central,Texas,San Antonio,Emma Rodriguez,12,11.66,5,139.92,132.92,72.28,60.64,Bank Transfer
+ORD-10567,2026-02-04,Summit Enterprises,CUST-1009,Binders,Office Supplies,East,New York,New York City,Robert Chen,3,12.57,5,37.71,35.82,19.81,16.01,Credit Card
+ORD-10757,2026-02-04,Beacon Systems,CUST-1010,Office Chairs,Furniture,Central,Texas,Austin,David Miller,1,277.21,5,277.21,263.35,52.95,210.4,PayPal
+ORD-10402,2026-02-05,Sarah Connor,CUST-5006,T-shirts,Apparel,South,Florida,Tampa,Amanda Martinez,2,28.21,0,56.42,56.42,28.33,28.09,Credit Card
+ORD-10451,2026-02-05,Summit Enterprises,CUST-1009,Paper,Office Supplies,South,Georgia,Savannah,Amanda Martinez,3,14.37,0,43.11,43.11,24.31,18.8,Credit Card
+ORD-10477,2026-02-05,TechStart LLC,CUST-1003,Socks,Apparel,Central,Ohio,Columbus,David Miller,8,12.2,0,97.6,97.6,52.26,45.34,Credit Card
+ORD-10033,2026-02-06,Alpha Retailers,CUST-1004,Tablets,Technology,Central,Illinois,Springfield,Emma Rodriguez,1,539.77,0,539.77,539.77,177.97,361.8,Credit Card
+ORD-10410,2026-02-06,Patricia Green,CUST-5008,Sneakers,Apparel,West,Oregon,Portland,Michael Chang,3,85.6,0,256.8,256.8,137.91,118.89,PayPal
+ORD-10809,2026-02-06,John Doe,CUST-5001,Filing Cabinets,Furniture,South,Florida,Miami,James Wilson,3,185.5,0,556.5,556.5,171.07,385.43,Bank Transfer
+ORD-10824,2026-02-06,Robert Vance,CUST-5009,Bookshelves,Furniture,South,North Carolina,Charlotte,James Wilson,4,223.32,5,893.28,848.62,227.14,621.48,PayPal
+ORD-10642,2026-02-07,Michael Johnson,CUST-5003,Tablets,Technology,South,Georgia,Savannah,James Wilson,4,536.52,10,2146.08,1931.47,638.23,1293.24,Credit Card
+ORD-10616,2026-02-08,Beacon Systems,CUST-1010,Accessories,Technology,South,Georgia,Atlanta,Amanda Martinez,2,44.03,5,88.06,83.66,23.15,60.51,Bank Transfer
+ORD-10571,2026-02-09,David Wilson,CUST-5005,Socks,Apparel,West,California,San Francisco,Jessica Taylor,7,12.45,0,87.15,87.15,40.11,47.04,PayPal
+ORD-10598,2026-02-09,Jane Smith,CUST-5002,Envelopes,Office Supplies,South,Florida,Tampa,Amanda Martinez,4,9.19,5,36.76,34.92,20.42,14.5,Credit Card
+ORD-10837,2026-02-09,Summit Enterprises,CUST-1009,Paper,Office Supplies,West,Oregon,Portland,Michael Chang,4,15.54,0,62.16,62.16,36.6,25.56,Cash
+ORD-10649,2026-02-10,TechStart LLC,CUST-1003,Socks,Apparel,South,North Carolina,Charlotte,Amanda Martinez,9,12.52,10,112.68,101.41,45.73,55.68,Credit Card
+ORD-10660,2026-02-10,Alpha Retailers,CUST-1004,Bookshelves,Furniture,South,Florida,Tampa,Amanda Martinez,2,220.96,0,441.92,441.92,160.78,281.14,PayPal
+ORD-10007,2026-02-12,Apex Solutions,CUST-1007,Smartphones,Technology,East,Massachusetts,Worcester,Robert Chen,2,939.34,0,1878.68,1878.68,636.39,1242.29,PayPal
+ORD-10530,2026-02-13,Beacon Systems,CUST-1010,Smartphones,Technology,West,Washington,Seattle,Jessica Taylor,2,993.28,5,1986.56,1887.23,649.37,1237.86,PayPal
+ORD-10729,2026-02-13,John Doe,CUST-5001,Accessories,Technology,Central,Ohio,Columbus,Emma Rodriguez,1,43.54,5,43.54,41.36,15.52,25.84,Bank Transfer
+ORD-10870,2026-02-15,Acme Corporation,CUST-1001,Table Lamps,Furniture,Central,Ohio,Columbus,Emma Rodriguez,2,59.78,0,119.56,119.56,28.33,91.23,PayPal
+ORD-10954,2026-02-17,Robert Vance,CUST-5009,Desks,Furniture,West,Washington,Seattle,Jessica Taylor,2,451.37,5,902.74,857.6,216.7,640.9,Credit Card
+ORD-10051,2026-02-19,Patricia Green,CUST-5008,Office Chairs,Furniture,East,Massachusetts,Boston,Robert Chen,3,269.74,0,809.22,809.22,226.96,582.26,Bank Transfer
+ORD-10654,2026-02-19,David Wilson,CUST-5005,Bookshelves,Furniture,Central,Ohio,Cleveland,Emma Rodriguez,3,214.83,0,644.49,644.49,211.58,432.91,Credit Card
+ORD-10013,2026-02-20,Robert Vance,CUST-5009,Desks,Furniture,East,Massachusetts,Worcester,Robert Chen,1,460.45,10,460.45,414.4,86.81,327.59,Cash
+ORD-10220,2026-02-21,Beacon Systems,CUST-1010,Laptops,Technology,East,Pennsylvania,Philadelphia,Sarah Jenkins,1,1398.99,10,1398.99,1259.09,415.62,843.47,Credit Card
+ORD-10288,2026-02-21,John Doe,CUST-5001,Filing Cabinets,Furniture,West,Oregon,Eugene,Michael Chang,5,188.63,5,943.15,895.99,202.01,693.98,Bank Transfer
+ORD-10359,2026-02-21,James Carter,CUST-5007,Laptops,Technology,South,North Carolina,Charlotte,James Wilson,3,1389.89,0,4169.67,4169.67,1560.93,2608.74,Credit Card
+ORD-10050,2026-02-22,Robert Vance,CUST-5009,Accessories,Technology,East,Massachusetts,Worcester,Sarah Jenkins,1,46.84,0,46.84,46.84,18.43,28.41,Credit Card
+ORD-10188,2026-02-22,Apex Solutions,CUST-1007,Monitors,Technology,West,Washington,Spokane,Michael Chang,1,345.92,10,345.92,311.33,101.84,209.49,Cash
+ORD-10197,2026-02-22,TechStart LLC,CUST-1003,Paper,Office Supplies,Central,Texas,Dallas,David Miller,11,14.86,5,163.46,155.29,91.82,63.47,Credit Card
+ORD-10256,2026-02-22,Beacon Systems,CUST-1010,Laptops,Technology,South,Georgia,Atlanta,James Wilson,1,1479.89,0,1479.89,1479.89,532.15,947.74,Credit Card
+ORD-10519,2026-02-22,TechStart LLC,CUST-1003,Paper,Office Supplies,Central,Illinois,Springfield,Emma Rodriguez,15,14.56,5,218.4,207.48,121.1,86.38,PayPal
+ORD-10956,2026-02-22,Pinnacle Group,CUST-1008,Monitors,Technology,West,California,San Diego,Jessica Taylor,2,349.62,0,699.24,699.24,269.35,429.89,PayPal
+ORD-10995,2026-02-22,Acme Corporation,CUST-1001,Filing Cabinets,Furniture,East,New York,Buffalo,Sarah Jenkins,5,171.26,0,856.3,856.3,204.75,651.55,PayPal
+ORD-10021,2026-02-23,Linda Taylor,CUST-5010,Binders,Office Supplies,South,Florida,Tampa,Amanda Martinez,8,12.21,0,97.68,97.68,57.69,39.99,Credit Card
+ORD-10389,2026-02-23,John Doe,CUST-5001,Monitors,Technology,East,Pennsylvania,Pittsburgh,Robert Chen,1,355.19,5,355.19,337.43,94.83,242.6,Cash
+ORD-10199,2026-02-24,Alpha Retailers,CUST-1004,Envelopes,Office Supplies,Central,Ohio,Columbus,David Miller,12,9.21,10,110.52,99.47,57.96,41.51,Bank Transfer
+ORD-10991,2026-02-24,Global Industries,CUST-1002,Sneakers,Apparel,South,Florida,Tampa,Amanda Martinez,4,86.2,5,344.8,327.56,149.4,178.16,Credit Card
+ORD-10868,2026-02-25,Apex Solutions,CUST-1007,Storage Boxes,Office Supplies,Central,Ohio,Columbus,David Miller,13,34.72,0,451.36,451.36,275.77,175.59,Credit Card
+ORD-10907,2026-02-25,Beacon Systems,CUST-1010,Sneakers,Apparel,East,Massachusetts,Boston,Robert Chen,5,92.87,10,464.35,417.92,170.13,247.79,Credit Card
+ORD-10542,2026-02-26,Pinnacle Group,CUST-1008,Tablets,Technology,East,Pennsylvania,Philadelphia,Sarah Jenkins,1,524.77,10,524.77,472.29,110.39,361.9,Bank Transfer
+ORD-10967,2026-02-26,Summit Enterprises,CUST-1009,Bookshelves,Furniture,Central,Illinois,Chicago,Emma Rodriguez,4,212.38,0,849.52,849.52,250.68,598.84,Credit Card
+ORD-10979,2026-02-26,Jane Smith,CUST-5002,Table Lamps,Furniture,West,California,San Diego,Michael Chang,5,62.05,10,310.25,279.23,79.12,200.11,Bank Transfer
+ORD-10039,2026-02-27,James Carter,CUST-5007,Smartphones,Technology,East,New York,Buffalo,Sarah Jenkins,2,992.32,0,1984.64,1984.64,600.56,1384.08,PayPal
+ORD-10192,2026-02-28,Pinnacle Group,CUST-1008,Monitors,Technology,Central,Illinois,Chicago,Emma Rodriguez,1,358.29,0,358.29,358.29,110.96,247.33,Credit Card
+ORD-10454,2026-02-28,Apex Solutions,CUST-1007,Bookshelves,Furniture,South,Florida,Tampa,James Wilson,5,220.93,5,1104.65,1049.42,268.42,781.0,PayPal
+ORD-10181,2026-03-01,David Wilson,CUST-5005,Binders,Office Supplies,East,New York,Buffalo,Robert Chen,14,12.23,10,171.22,154.1,92.06,62.04,PayPal
+ORD-10950,2026-03-01,Global Industries,CUST-1002,Laptops,Technology,Central,Texas,Houston,Emma Rodriguez,1,1424.86,0,1424.86,1424.86,429.09,995.77,PayPal
+ORD-10387,2026-03-04,Patricia Green,CUST-5008,T-shirts,Apparel,West,Washington,Seattle,Michael Chang,1,27.93,0,27.93,27.93,14.56,13.37,PayPal
+ORD-10533,2026-03-04,John Doe,CUST-5001,Backpacks,Apparel,South,Florida,Tampa,James Wilson,4,66.23,0,264.92,264.92,133.7,131.22,Credit Card
+ORD-10634,2026-03-04,Summit Enterprises,CUST-1009,Office Chairs,Furniture,Central,Illinois,Chicago,David Miller,3,284.8,0,854.4,854.4,291.35,563.05,Bank Transfer
+ORD-10817,2026-03-04,Alpha Retailers,CUST-1004,Jackets,Apparel,Central,Illinois,Springfield,David Miller,4,107.13,0,428.52,428.52,227.64,200.88,PayPal
+ORD-10526,2026-03-05,John Doe,CUST-5001,Storage Boxes,Office Supplies,Central,Texas,Houston,Emma Rodriguez,5,33.76,5,168.8,160.36,96.64,63.72,PayPal
+ORD-10518,2026-03-06,Robert Vance,CUST-5009,Bookshelves,Furniture,Central,Texas,Austin,Emma Rodriguez,5,224.03,0,1120.15,1120.15,386.64,733.51,Credit Card
+ORD-10849,2026-03-08,Sarah Connor,CUST-5006,Office Chairs,Furniture,Central,Illinois,Springfield,David Miller,1,272.66,0,272.66,272.66,96.08,176.58,Credit Card
+ORD-10015,2026-03-09,Acme Corporation,CUST-1001,Office Chairs,Furniture,West,California,San Francisco,Michael Chang,1,285.99,0,285.99,285.99,102.77,183.22,PayPal
+ORD-10068,2026-03-09,Acme Corporation,CUST-1001,Desks,Furniture,East,Pennsylvania,Philadelphia,Robert Chen,2,471.32,10,942.64,848.38,184.93,663.45,Cash
+ORD-10715,2026-03-09,Nexus Ventures,CUST-1006,Bookshelves,Furniture,West,Washington,Seattle,Michael Chang,4,212.49,0,849.96,849.96,257.89,592.07,PayPal
+ORD-10624,2026-03-10,John Doe,CUST-5001,Backpacks,Apparel,East,Pennsylvania,Philadelphia,Sarah Jenkins,1,62.4,5,62.4,59.28,25.58,33.7,PayPal
+ORD-10827,2026-03-10,Global Industries,CUST-1002,Sneakers,Apparel,East,Massachusetts,Boston,Sarah Jenkins,5,88.96,0,444.8,444.8,204.99,239.81,PayPal
+ORD-10838,2026-03-10,Acme Corporation,CUST-1001,Jackets,Apparel,East,Massachusetts,Boston,Sarah Jenkins,1,105.38,0,105.38,105.38,50.92,54.46,Bank Transfer
+ORD-10852,2026-03-10,TechStart LLC,CUST-1003,Backpacks,Apparel,West,California,Los Angeles,Michael Chang,4,65.03,0,260.12,260.12,142.25,117.87,Credit Card
+ORD-10112,2026-03-11,Beacon Systems,CUST-1010,Envelopes,Office Supplies,West,California,San Francisco,Jessica Taylor,6,8.71,0,52.26,52.26,31.74,20.52,Bank Transfer
+ORD-10641,2026-03-12,Global Industries,CUST-1002,Laptops,Technology,Central,Ohio,Columbus,Emma Rodriguez,2,1436.33,5,2872.66,2729.03,685.02,2044.01,Credit Card
+ORD-10694,2026-03-12,Emily Davis,CUST-5004,T-shirts,Apparel,East,Massachusetts,Boston,Robert Chen,5,27.04,0,135.2,135.2,69.85,65.35,Credit Card
+ORD-10306,2026-03-13,TechStart LLC,CUST-1003,Laptops,Technology,East,New York,Rochester,Robert Chen,1,1511.56,0,1511.56,1511.56,570.4,941.16,Credit Card
+ORD-10711,2026-03-14,Michael Johnson,CUST-5003,Pens & Markers,Office Supplies,Central,Ohio,Cleveland,David Miller,4,5.86,0,23.44,23.44,14.7,8.74,PayPal
+ORD-10258,2026-03-15,Alpha Retailers,CUST-1004,Bookshelves,Furniture,South,Florida,Orlando,James Wilson,3,211.85,5,635.55,603.77,154.05,449.72,Credit Card
+ORD-10738,2026-03-15,Michael Johnson,CUST-5003,Bookshelves,Furniture,Central,Texas,Dallas,David Miller,2,221.78,0,443.56,443.56,135.73,307.83,Bank Transfer
+ORD-10917,2026-03-15,James Carter,CUST-5007,Sneakers,Apparel,East,New York,New York City,Robert Chen,3,88.78,0,266.34,266.34,125.42,140.92,Credit Card
+ORD-10980,2026-03-15,James Carter,CUST-5007,Jackets,Apparel,South,Georgia,Atlanta,Amanda Martinez,5,115.06,0,575.3,575.3,296.54,278.76,Cash
+ORD-10850,2026-03-16,Linda Taylor,CUST-5010,Desks,Furniture,West,Oregon,Portland,Jessica Taylor,1,454.83,0,454.83,454.83,136.3,318.53,Credit Card
+ORD-10487,2026-03-17,Omega Solutions,CUST-1005,Backpacks,Apparel,East,Massachusetts,Worcester,Sarah Jenkins,5,64.78,15,323.9,275.31,115.44,159.87,Bank Transfer
+ORD-10994,2026-03-17,James Carter,CUST-5007,Desks,Furniture,South,Florida,Orlando,James Wilson,1,456.87,0,456.87,456.87,127.72,329.15,Credit Card
+ORD-10264,2026-03-18,TechStart LLC,CUST-1003,Binders,Office Supplies,West,California,San Francisco,Michael Chang,6,11.83,0,70.98,70.98,43.6,27.38,Credit Card
+ORD-10886,2026-03-18,Pinnacle Group,CUST-1008,Office Chairs,Furniture,Central,Ohio,Columbus,David Miller,1,285.54,10,285.54,256.99,77.02,179.97,PayPal
+ORD-10742,2026-03-19,John Doe,CUST-5001,Accessories,Technology,Central,Texas,Dallas,Emma Rodriguez,1,44.56,0,44.56,44.56,17.39,27.17,Credit Card
+ORD-10602,2026-03-20,John Doe,CUST-5001,Monitors,Technology,West,California,San Diego,Michael Chang,1,344.03,5,344.03,326.83,92.27,234.56,Credit Card
+ORD-10187,2026-03-21,Global Industries,CUST-1002,Socks,Apparel,West,Washington,Spokane,Jessica Taylor,13,11.47,0,149.11,149.11,76.58,72.53,Credit Card
+ORD-10892,2026-03-21,Michael Johnson,CUST-5003,Backpacks,Apparel,West,Washington,Seattle,Michael Chang,2,68.09,0,136.18,136.18,73.58,62.6,Credit Card
+ORD-10304,2026-03-22,James Carter,CUST-5007,Table Lamps,Furniture,West,Oregon,Portland,Michael Chang,5,61.71,0,308.55,308.55,99.03,209.52,Credit Card
+ORD-10913,2026-03-24,Jane Smith,CUST-5002,Pens & Markers,Office Supplies,Central,Illinois,Chicago,Emma Rodriguez,4,6.3,0,25.2,25.2,14.24,10.96,Credit Card
+ORD-10099,2026-03-25,Emily Davis,CUST-5004,Pens & Markers,Office Supplies,Central,Illinois,Chicago,David Miller,3,5.99,0,17.97,17.97,10.52,7.45,Bank Transfer
+ORD-10097,2026-03-26,Global Industries,CUST-1002,Laptops,Technology,East,New York,Rochester,Sarah Jenkins,1,1433.08,5,1433.08,1361.43,481.29,880.14,Credit Card
+ORD-10298,2026-03-26,TechStart LLC,CUST-1003,Laptops,Technology,South,Georgia,Atlanta,Amanda Martinez,2,1382.85,0,2765.7,2765.7,953.54,1812.16,Credit Card
+ORD-10480,2026-03-26,Acme Corporation,CUST-1001,Desks,Furniture,East,Pennsylvania,Philadelphia,Sarah Jenkins,1,434.18,15,434.18,369.05,77.35,291.7,Cash
+ORD-10806,2026-03-26,Patricia Green,CUST-5008,Smartphones,Technology,East,Massachusetts,Boston,Robert Chen,1,911.15,15,911.15,774.48,149.86,624.62,PayPal
+ORD-10035,2026-03-27,Patricia Green,CUST-5008,Office Chairs,Furniture,West,Washington,Seattle,Jessica Taylor,3,266.43,0,799.29,799.29,280.28,519.01,Credit Card
+ORD-10881,2026-03-28,Linda Taylor,CUST-5010,Binders,Office Supplies,East,Massachusetts,Worcester,Sarah Jenkins,4,11.49,0,45.96,45.96,27.77,18.19,Cash
+ORD-10378,2026-03-29,Global Industries,CUST-1002,Socks,Apparel,East,Pennsylvania,Philadelphia,Robert Chen,5,11.73,5,58.65,55.72,24.7,31.02,Bank Transfer
+ORD-10719,2026-03-29,Summit Enterprises,CUST-1009,Office Chairs,Furniture,Central,Illinois,Springfield,David Miller,2,292.74,5,585.48,556.21,123.81,432.4,PayPal
+ORD-10955,2026-03-29,Global Industries,CUST-1002,Paper,Office Supplies,Central,Texas,San Antonio,David Miller,8,14.38,5,115.04,109.29,66.76,42.53,Credit Card
+ORD-10476,2026-03-30,Michael Johnson,CUST-5003,Smartphones,Technology,East,New York,Rochester,Robert Chen,1,928.08,5,928.08,881.68,225.17,656.51,Credit Card
+ORD-10596,2026-03-30,Acme Corporation,CUST-1001,Accessories,Technology,West,Washington,Seattle,Jessica Taylor,1,44.07,0,44.07,44.07,17.44,26.63,Credit Card
+ORD-10159,2026-04-01,Beacon Systems,CUST-1010,Pens & Markers,Office Supplies,South,North Carolina,Raleigh,James Wilson,9,5.87,10,52.83,47.55,24.66,22.89,Bank Transfer
+ORD-10360,2026-04-01,Pinnacle Group,CUST-1008,Tablets,Technology,South,Florida,Orlando,James Wilson,1,561.36,0,561.36,561.36,228.4,332.96,Credit Card
+ORD-10540,2026-04-01,Apex Solutions,CUST-1007,Bookshelves,Furniture,Central,Texas,Houston,Emma Rodriguez,1,219.66,5,219.66,208.68,64.45,144.23,Credit Card
+ORD-10792,2026-04-01,Apex Solutions,CUST-1007,Tablets,Technology,East,Pennsylvania,Pittsburgh,Robert Chen,1,558.0,0,558.0,558.0,191.87,366.13,Credit Card
+ORD-10278,2026-04-02,Robert Vance,CUST-5009,Socks,Apparel,Central,Ohio,Columbus,Emma Rodriguez,8,12.39,0,99.12,99.12,53.52,45.6,Credit Card
+ORD-10302,2026-04-02,Global Industries,CUST-1002,Filing Cabinets,Furniture,South,Florida,Tampa,Amanda Martinez,5,182.1,5,910.5,864.97,233.05,631.92,Credit Card
+ORD-10652,2026-04-04,Jane Smith,CUST-5002,Smartphones,Technology,West,California,Los Angeles,Michael Chang,1,989.0,0,989.0,989.0,337.93,651.07,PayPal
+ORD-10793,2026-04-05,Beacon Systems,CUST-1010,Socks,Apparel,South,Florida,Miami,James Wilson,12,11.83,5,141.96,134.86,58.03,76.83,Credit Card
+ORD-10659,2026-04-06,Michael Johnson,CUST-5003,Binders,Office Supplies,East,Pennsylvania,Pittsburgh,Sarah Jenkins,6,11.87,0,71.22,71.22,43.36,27.86,Bank Transfer
+ORD-10790,2026-04-06,Pinnacle Group,CUST-1008,Desks,Furniture,East,Pennsylvania,Philadelphia,Robert Chen,3,465.42,5,1396.26,1326.45,394.17,932.28,PayPal
+ORD-10783,2026-04-07,David Wilson,CUST-5005,Jackets,Apparel,Central,Illinois,Chicago,David Miller,4,112.9,5,451.6,429.02,191.94,237.08,PayPal
+ORD-10074,2026-04-09,Pinnacle Group,CUST-1008,Bookshelves,Furniture,West,California,San Francisco,Jessica Taylor,3,209.35,0,628.05,628.05,162.46,465.59,Bank Transfer
+ORD-10137,2026-04-10,James Carter,CUST-5007,Smartphones,Technology,Central,Texas,Houston,David Miller,3,958.47,5,2875.41,2731.64,681.35,2050.29,PayPal
+ORD-10348,2026-04-10,James Carter,CUST-5007,Binders,Office Supplies,West,Oregon,Eugene,Michael Chang,12,12.55,0,150.6,150.6,91.76,58.84,PayPal
+ORD-10455,2026-04-10,Patricia Green,CUST-5008,Binders,Office Supplies,East,Massachusetts,Boston,Sarah Jenkins,3,11.46,5,34.38,32.66,20.19,12.47,Credit Card
+ORD-10323,2026-04-11,Global Industries,CUST-1002,Laptops,Technology,West,California,San Francisco,Michael Chang,1,1502.39,0,1502.39,1502.39,453.96,1048.43,Credit Card
+ORD-10510,2026-04-11,Nexus Ventures,CUST-1006,Filing Cabinets,Furniture,South,Florida,Tampa,James Wilson,5,173.64,10,868.2,781.38,221.19,560.19,Cash
+ORD-10595,2026-04-12,Beacon Systems,CUST-1010,Table Lamps,Furniture,South,North Carolina,Raleigh,Amanda Martinez,2,59.82,10,119.64,107.68,29.47,78.21,Cash
+ORD-10751,2026-04-12,John Doe,CUST-5001,Paper,Office Supplies,South,North Carolina,Charlotte,James Wilson,6,14.92,15,89.52,76.09,43.7,32.39,Bank Transfer
+ORD-10449,2026-04-13,Omega Solutions,CUST-1005,Laptops,Technology,South,North Carolina,Raleigh,James Wilson,1,1421.93,0,1421.93,1421.93,541.6,880.33,Bank Transfer
+ORD-10799,2026-04-13,James Carter,CUST-5007,Desks,Furniture,Central,Ohio,Cleveland,Emma Rodriguez,1,458.04,15,458.04,389.33,97.07,292.26,Cash
+ORD-10926,2026-04-13,Patricia Green,CUST-5008,Bookshelves,Furniture,Central,Texas,Houston,David Miller,5,221.95,10,1109.75,998.77,171.71,827.06,Bank Transfer
+ORD-10178,2026-04-14,Linda Taylor,CUST-5010,Smartphones,Technology,South,Florida,Orlando,Amanda Martinez,1,956.36,10,956.36,860.72,204.12,656.6,Credit Card
+ORD-10382,2026-04-14,Global Industries,CUST-1002,T-shirts,Apparel,South,Florida,Orlando,Amanda Martinez,4,27.18,0,108.72,108.72,55.9,52.82,Cash
+ORD-10143,2026-04-15,Summit Enterprises,CUST-1009,Table Lamps,Furniture,South,North Carolina,Raleigh,Amanda Martinez,1,58.19,0,58.19,58.19,14.56,43.63,PayPal
+ORD-10191,2026-04-16,Nexus Ventures,CUST-1006,Socks,Apparel,West,Oregon,Portland,Jessica Taylor,14,12.11,0,169.54,169.54,90.93,78.61,PayPal
+ORD-10534,2026-04-16,Acme Corporation,CUST-1001,Backpacks,Apparel,South,Georgia,Atlanta,Amanda Martinez,4,63.73,0,254.92,254.92,117.67,137.25,Credit Card
+ORD-10867,2026-04-16,Apex Solutions,CUST-1007,Accessories,Technology,South,Florida,Tampa,James Wilson,4,43.97,5,175.88,167.09,45.21,121.88,Bank Transfer
+ORD-10019,2026-04-17,TechStart LLC,CUST-1003,Socks,Apparel,Central,Ohio,Columbus,Emma Rodriguez,8,12.04,5,96.32,91.5,39.58,51.92,Cash
+ORD-10834,2026-04-18,Beacon Systems,CUST-1010,Smartphones,Technology,West,Washington,Seattle,Michael Chang,1,915.88,0,915.88,915.88,314.69,601.19,PayPal
+ORD-10524,2026-04-19,TechStart LLC,CUST-1003,T-shirts,Apparel,Central,Ohio,Cleveland,David Miller,3,28.51,10,85.53,76.98,32.74,44.24,Credit Card
+ORD-10931,2026-04-19,Patricia Green,CUST-5008,Paper,Office Supplies,East,Pennsylvania,Pittsburgh,Sarah Jenkins,14,14.65,5,205.1,194.84,107.59,87.25,Credit Card
+ORD-10632,2026-04-20,Apex Solutions,CUST-1007,T-shirts,Apparel,West,Washington,Spokane,Jessica Taylor,5,27.03,0,135.15,135.15,72.17,62.98,PayPal
+ORD-10706,2026-04-20,Linda Taylor,CUST-5010,Accessories,Technology,West,California,Sacramento,Jessica Taylor,1,44.17,5,44.17,41.96,16.1,25.86,Cash
+ORD-10151,2026-04-21,Nexus Ventures,CUST-1006,Tablets,Technology,East,Massachusetts,Boston,Robert Chen,1,544.75,15,544.75,463.04,90.8,372.24,Bank Transfer
+ORD-10242,2026-04-21,Apex Solutions,CUST-1007,Jackets,Apparel,West,Oregon,Portland,Jessica Taylor,4,114.29,0,457.16,457.16,216.38,240.78,Credit Card
+ORD-10821,2026-04-21,David Wilson,CUST-5005,T-shirts,Apparel,South,Florida,Tampa,Amanda Martinez,2,29.29,5,58.58,55.65,28.75,26.9,Cash
+ORD-10815,2026-04-23,Robert Vance,CUST-5009,Backpacks,Apparel,Central,Texas,Dallas,David Miller,2,64.06,5,128.12,121.71,52.05,69.66,Cash
+ORD-10346,2026-04-24,Sarah Connor,CUST-5006,Monitors,Technology,South,Florida,Miami,James Wilson,1,352.18,0,352.18,352.18,118.74,233.44,Cash
+ORD-10748,2026-04-24,Global Industries,CUST-1002,Table Lamps,Furniture,West,California,San Diego,Jessica Taylor,4,62.45,0,249.8,249.8,77.06,172.74,Credit Card
+ORD-10894,2026-04-24,TechStart LLC,CUST-1003,Backpacks,Apparel,Central,Illinois,Springfield,Emma Rodriguez,4,64.41,0,257.64,257.64,120.88,136.76,Credit Card
+ORD-10207,2026-04-26,Michael Johnson,CUST-5003,Desks,Furniture,East,Massachusetts,Boston,Sarah Jenkins,1,467.3,0,467.3,467.3,171.22,296.08,Bank Transfer
+ORD-10680,2026-04-26,Michael Johnson,CUST-5003,Pens & Markers,Office Supplies,East,New York,Rochester,Robert Chen,15,6.18,0,92.7,92.7,58.16,34.54,Credit Card
+ORD-10826,2026-04-26,Omega Solutions,CUST-1005,T-shirts,Apparel,Central,Illinois,Chicago,David Miller,4,27.84,0,111.36,111.36,51.1,60.26,Cash
+ORD-10080,2026-04-27,Pinnacle Group,CUST-1008,Tablets,Technology,West,Oregon,Portland,Jessica Taylor,4,540.03,5,2160.12,2052.11,689.83,1362.28,Credit Card
+ORD-10592,2026-04-27,Summit Enterprises,CUST-1009,Storage Boxes,Office Supplies,West,Oregon,Portland,Jessica Taylor,9,33.35,0,300.15,300.15,180.48,119.67,Bank Transfer
+ORD-10493,2026-04-28,Global Industries,CUST-1002,Binders,Office Supplies,West,Washington,Spokane,Michael Chang,7,11.6,0,81.2,81.2,48.06,33.14,Credit Card
+ORD-10244,2026-04-29,Summit Enterprises,CUST-1009,Pens & Markers,Office Supplies,Central,Ohio,Columbus,Emma Rodriguez,8,6.13,5,49.04,46.59,28.85,17.74,Credit Card
+ORD-10432,2026-04-29,Acme Corporation,CUST-1001,Paper,Office Supplies,South,Georgia,Savannah,James Wilson,11,15.09,0,165.99,165.99,97.2,68.79,Bank Transfer
+ORD-10215,2026-04-30,Summit Enterprises,CUST-1009,Socks,Apparel,Central,Texas,Houston,Emma Rodriguez,14,11.72,10,164.08,147.67,65.16,82.51,PayPal
+ORD-10794,2026-04-30,Global Industries,CUST-1002,Laptops,Technology,East,New York,New York City,Sarah Jenkins,1,1461.91,10,1461.91,1315.72,352.3,963.42,Bank Transfer
+ORD-10106,2026-05-01,David Wilson,CUST-5005,Socks,Apparel,South,North Carolina,Charlotte,James Wilson,5,12.17,10,60.85,54.77,24.75,30.02,Bank Transfer
+ORD-10332,2026-05-01,Alpha Retailers,CUST-1004,Accessories,Technology,West,California,Sacramento,Michael Chang,2,45.43,5,90.86,86.32,31.33,54.99,Cash
+ORD-10593,2026-05-03,Acme Corporation,CUST-1001,Laptops,Technology,South,Georgia,Atlanta,Amanda Martinez,1,1381.5,0,1381.5,1381.5,571.35,810.15,Cash
+ORD-10691,2026-05-04,Jane Smith,CUST-5002,Bookshelves,Furniture,East,New York,Buffalo,Sarah Jenkins,3,219.92,0,659.76,659.76,159.0,500.76,PayPal
+ORD-10370,2026-05-05,Emily Davis,CUST-5004,Storage Boxes,Office Supplies,South,North Carolina,Charlotte,Amanda Martinez,12,34.83,10,417.96,376.16,215.92,160.24,Cash
+ORD-10767,2026-05-05,Robert Vance,CUST-5009,Office Chairs,Furniture,East,Massachusetts,Worcester,Robert Chen,2,266.27,0,532.54,532.54,189.12,343.42,PayPal
+ORD-10902,2026-05-05,Apex Solutions,CUST-1007,Envelopes,Office Supplies,South,North Carolina,Charlotte,James Wilson,3,8.8,10,26.4,23.76,13.09,10.67,Credit Card
+ORD-10180,2026-05-06,James Carter,CUST-5007,Smartphones,Technology,East,New York,Buffalo,Robert Chen,2,948.15,0,1896.3,1896.3,771.85,1124.45,Credit Card
+ORD-10342,2026-05-06,Apex Solutions,CUST-1007,Smartphones,Technology,West,Washington,Spokane,Jessica Taylor,1,919.5,0,919.5,919.5,317.55,601.95,Credit Card
+ORD-10211,2026-05-07,James Carter,CUST-5007,Desks,Furniture,Central,Texas,San Antonio,David Miller,4,436.37,0,1745.48,1745.48,449.94,1295.54,Bank Transfer
+ORD-10321,2026-05-08,Summit Enterprises,CUST-1009,Jackets,Apparel,West,Oregon,Eugene,Jessica Taylor,3,105.49,5,316.47,300.65,147.81,152.84,Credit Card
+ORD-10448,2026-05-08,TechStart LLC,CUST-1003,Laptops,Technology,West,Washington,Spokane,Jessica Taylor,1,1417.35,0,1417.35,1417.35,449.85,967.5,Cash
+ORD-10930,2026-05-09,Pinnacle Group,CUST-1008,Sneakers,Apparel,East,Pennsylvania,Philadelphia,Sarah Jenkins,5,94.16,0,470.8,470.8,231.9,238.9,Credit Card
+ORD-10336,2026-05-10,Global Industries,CUST-1002,Smartphones,Technology,West,Oregon,Portland,Jessica Taylor,2,990.4,0,1980.8,1980.8,681.82,1298.98,Credit Card
+ORD-10622,2026-05-10,Global Industries,CUST-1002,Desks,Furniture,West,Washington,Seattle,Jessica Taylor,4,453.3,5,1813.2,1722.54,442.18,1280.36,Credit Card
+ORD-10055,2026-05-11,Michael Johnson,CUST-5003,Binders,Office Supplies,South,Georgia,Atlanta,Amanda Martinez,14,12.5,5,175.0,166.25,95.42,70.83,Credit Card
+ORD-10388,2026-05-11,Nexus Ventures,CUST-1006,Socks,Apparel,East,Massachusetts,Boston,Sarah Jenkins,12,11.56,0,138.72,138.72,68.18,70.54,Cash
+ORD-10234,2026-05-12,Apex Solutions,CUST-1007,Laptops,Technology,South,North Carolina,Charlotte,Amanda Martinez,1,1516.8,0,1516.8,1516.8,519.33,997.47,Credit Card
+ORD-10254,2026-05-12,Summit Enterprises,CUST-1009,Table Lamps,Furniture,South,Georgia,Atlanta,Amanda Martinez,2,61.88,0,123.76,123.76,35.82,87.94,Credit Card
+ORD-10496,2026-05-12,Linda Taylor,CUST-5010,Smartphones,Technology,Central,Ohio,Columbus,David Miller,1,944.57,0,944.57,944.57,270.5,674.07,Credit Card
+ORD-10036,2026-05-13,Acme Corporation,CUST-1001,Bookshelves,Furniture,West,California,San Diego,Jessica Taylor,1,220.04,10,220.04,198.04,58.41,139.63,Bank Transfer
+ORD-10473,2026-05-13,Michael Johnson,CUST-5003,Socks,Apparel,West,Washington,Seattle,Michael Chang,12,11.85,0,142.2,142.2,64.33,77.87,PayPal
+ORD-10506,2026-05-14,Sarah Connor,CUST-5006,Binders,Office Supplies,South,Georgia,Atlanta,Amanda Martinez,3,12.37,10,37.11,33.4,17.87,15.53,PayPal
+ORD-10750,2026-05-14,James Carter,CUST-5007,Smartphones,Technology,South,Florida,Orlando,James Wilson,3,995.73,15,2987.19,2539.11,646.24,1892.87,Bank Transfer
+ORD-10219,2026-05-16,Michael Johnson,CUST-5003,Envelopes,Office Supplies,South,Florida,Tampa,Amanda Martinez,3,8.94,10,26.82,24.14,13.49,10.65,Cash
+ORD-10012,2026-05-17,James Carter,CUST-5007,Desks,Furniture,South,Georgia,Atlanta,James Wilson,4,450.2,10,1800.8,1620.72,373.85,1246.87,Credit Card
+ORD-10163,2026-05-17,Summit Enterprises,CUST-1009,Envelopes,Office Supplies,Central,Texas,Dallas,Emma Rodriguez,15,9.14,0,137.1,137.1,77.85,59.25,Credit Card
+ORD-10788,2026-05-18,Robert Vance,CUST-5009,Table Lamps,Furniture,East,Pennsylvania,Philadelphia,Robert Chen,4,60.97,0,243.88,243.88,58.02,185.86,Credit Card
+ORD-10095,2026-05-19,Global Industries,CUST-1002,Tablets,Technology,West,Oregon,Portland,Jessica Taylor,1,549.0,0,549.0,549.0,191.31,357.69,Cash
+ORD-10718,2026-05-19,Omega Solutions,CUST-1005,Sneakers,Apparel,West,Washington,Spokane,Michael Chang,1,89.88,0,89.88,89.88,41.54,48.34,Credit Card
+ORD-10093,2026-05-20,Nexus Ventures,CUST-1006,Envelopes,Office Supplies,Central,Texas,Houston,David Miller,12,9.22,0,110.64,110.64,67.02,43.62,Bank Transfer
+ORD-10386,2026-05-20,Apex Solutions,CUST-1007,Accessories,Technology,East,Massachusetts,Worcester,Robert Chen,2,45.36,10,90.72,81.65,17.72,63.93,PayPal
+ORD-10315,2026-05-21,James Carter,CUST-5007,Smartphones,Technology,Central,Illinois,Chicago,Emma Rodriguez,1,928.79,0,928.79,928.79,374.47,554.32,Bank Transfer
+ORD-10401,2026-05-21,David Wilson,CUST-5005,Sneakers,Apparel,South,North Carolina,Charlotte,James Wilson,1,88.87,0,88.87,88.87,41.23,47.64,Credit Card
+ORD-10860,2026-05-21,Nexus Ventures,CUST-1006,Filing Cabinets,Furniture,West,Washington,Spokane,Michael Chang,4,173.12,5,692.48,657.86,215.83,442.03,Credit Card
+ORD-10668,2026-05-22,Michael Johnson,CUST-5003,Filing Cabinets,Furniture,Central,Ohio,Cleveland,David Miller,2,183.97,5,367.94,349.54,84.26,265.28,Credit Card
+ORD-10992,2026-05-22,Global Industries,CUST-1002,Envelopes,Office Supplies,South,Georgia,Atlanta,Amanda Martinez,5,8.67,5,43.35,41.18,22.21,18.97,Credit Card
+ORD-10974,2026-05-23,David Wilson,CUST-5005,Table Lamps,Furniture,South,North Carolina,Raleigh,Amanda Martinez,2,57.3,0,114.6,114.6,30.18,84.42,Credit Card
+ORD-10193,2026-05-24,John Doe,CUST-5001,Desks,Furniture,East,New York,New York City,Sarah Jenkins,1,438.3,5,438.3,416.38,137.81,278.57,Bank Transfer
+ORD-10327,2026-05-24,Michael Johnson,CUST-5003,Table Lamps,Furniture,West,California,San Diego,Michael Chang,2,60.77,5,121.54,115.46,27.71,87.75,Credit Card
+ORD-10107,2026-05-25,Global Industries,CUST-1002,Smartphones,Technology,Central,Illinois,Springfield,David Miller,2,991.58,5,1983.16,1884.0,498.22,1385.78,Credit Card
+ORD-10167,2026-05-25,Emily Davis,CUST-5004,Sneakers,Apparel,East,New York,Buffalo,Sarah Jenkins,5,87.11,5,435.55,413.77,186.6,227.17,Credit Card
+ORD-10213,2026-05-25,Pinnacle Group,CUST-1008,T-shirts,Apparel,East,New York,Buffalo,Sarah Jenkins,1,28.32,0,28.32,28.32,13.21,15.11,Bank Transfer
+ORD-10216,2026-05-26,Global Industries,CUST-1002,Paper,Office Supplies,West,California,Sacramento,Jessica Taylor,14,15.6,10,218.4,196.56,115.4,81.16,Cash
+ORD-10482,2026-05-28,Apex Solutions,CUST-1007,Desks,Furniture,West,Washington,Spokane,Michael Chang,3,452.04,5,1356.12,1288.31,394.51,893.8,Bank Transfer
+ORD-10610,2026-05-28,TechStart LLC,CUST-1003,Storage Boxes,Office Supplies,East,Pennsylvania,Philadelphia,Sarah Jenkins,5,35.82,5,179.1,170.14,99.35,70.79,Cash
+ORD-10043,2026-05-29,Michael Johnson,CUST-5003,Table Lamps,Furniture,East,New York,Buffalo,Robert Chen,2,59.36,0,118.72,118.72,43.33,75.39,PayPal
+ORD-10684,2026-05-29,Acme Corporation,CUST-1001,Jackets,Apparel,East,Massachusetts,Boston,Robert Chen,5,109.14,5,545.7,518.41,231.23,287.18,PayPal
+ORD-10878,2026-05-29,Robert Vance,CUST-5009,Tablets,Technology,East,Pennsylvania,Philadelphia,Robert Chen,2,576.65,5,1153.3,1095.63,324.5,771.13,PayPal
+ORD-10545,2026-05-30,Apex Solutions,CUST-1007,Filing Cabinets,Furniture,Central,Illinois,Chicago,Emma Rodriguez,5,186.18,0,930.9,930.9,258.45,672.45,Credit Card
+ORD-10549,2026-05-30,Alpha Retailers,CUST-1004,Monitors,Technology,West,Washington,Seattle,Jessica Taylor,2,345.92,0,691.84,691.84,217.21,474.63,Bank Transfer
+ORD-10638,2026-05-30,Global Industries,CUST-1002,Monitors,Technology,East,Massachusetts,Boston,Robert Chen,2,347.2,0,694.4,694.4,213.29,481.11,Credit Card
+ORD-10674,2026-05-30,Apex Solutions,CUST-1007,Desks,Furniture,Central,Ohio,Columbus,David Miller,1,471.78,0,471.78,471.78,164.79,306.99,PayPal
+ORD-10170,2026-05-31,Global Industries,CUST-1002,Laptops,Technology,Central,Texas,San Antonio,David Miller,3,1435.73,5,4307.19,4091.83,1535.81,2556.02,PayPal
+ORD-10433,2026-05-31,Summit Enterprises,CUST-1009,Bookshelves,Furniture,South,Florida,Orlando,Amanda Martinez,2,230.26,0,460.52,460.52,132.38,328.14,Credit Card
+ORD-10511,2026-05-31,Jane Smith,CUST-5002,Paper,Office Supplies,South,Georgia,Atlanta,James Wilson,4,15.55,10,62.2,55.98,28.86,27.12,Cash
+ORD-10765,2026-05-31,Acme Corporation,CUST-1001,Socks,Apparel,South,North Carolina,Raleigh,James Wilson,13,12.43,5,161.59,153.51,65.04,88.47,Bank Transfer
+ORD-10832,2026-05-31,Global Industries,CUST-1002,Paper,Office Supplies,East,Massachusetts,Worcester,Robert Chen,11,14.95,0,164.45,164.45,100.01,64.44,Credit Card
+ORD-10873,2026-06-01,Acme Corporation,CUST-1001,Tablets,Technology,East,New York,New York City,Sarah Jenkins,1,573.61,15,573.61,487.57,84.34,403.23,PayPal
+ORD-10513,2026-06-02,Jane Smith,CUST-5002,Tablets,Technology,Central,Ohio,Cleveland,Emma Rodriguez,1,574.77,5,574.77,546.03,203.29,342.74,PayPal
+ORD-10069,2026-06-03,Robert Vance,CUST-5009,Smartphones,Technology,East,Massachusetts,Worcester,Robert Chen,1,956.09,0,956.09,956.09,282.61,673.48,PayPal
+ORD-10379,2026-06-03,Acme Corporation,CUST-1001,Accessories,Technology,West,Washington,Seattle,Michael Chang,1,45.36,10,45.36,40.82,11.33,29.49,Credit Card
+ORD-10876,2026-06-03,Apex Solutions,CUST-1007,Accessories,Technology,South,Georgia,Savannah,Amanda Martinez,2,44.51,5,89.02,84.57,22.29,62.28,Credit Card
+ORD-10735,2026-06-05,Pinnacle Group,CUST-1008,Desks,Furniture,West,Washington,Seattle,Jessica Taylor,1,441.82,10,441.82,397.64,93.77,303.87,Bank Transfer
+ORD-10214,2026-06-06,John Doe,CUST-5001,Paper,Office Supplies,East,Massachusetts,Boston,Robert Chen,7,14.98,5,104.86,99.62,60.29,39.33,Bank Transfer
+ORD-10672,2026-06-06,Pinnacle Group,CUST-1008,Envelopes,Office Supplies,East,New York,Rochester,Sarah Jenkins,9,8.61,5,77.49,73.62,40.84,32.78,Credit Card
+ORD-10317,2026-06-07,John Doe,CUST-5001,Sneakers,Apparel,Central,Texas,Austin,David Miller,3,87.85,10,263.55,237.2,112.87,124.33,PayPal
+ORD-10447,2026-06-07,Summit Enterprises,CUST-1009,Socks,Apparel,Central,Ohio,Cleveland,David Miller,6,11.84,5,71.04,67.49,28.58,38.91,PayPal
+ORD-10397,2026-06-08,Alpha Retailers,CUST-1004,Bookshelves,Furniture,Central,Texas,Austin,Emma Rodriguez,5,216.95,10,1084.75,976.27,291.09,685.18,Credit Card
+ORD-10936,2026-06-08,Beacon Systems,CUST-1010,Accessories,Technology,West,California,San Francisco,Michael Chang,4,44.95,5,179.8,170.81,45.64,125.17,PayPal
+ORD-10978,2026-06-09,Linda Taylor,CUST-5010,Backpacks,Apparel,Central,Ohio,Columbus,David Miller,2,67.95,0,135.9,135.9,71.16,64.74,PayPal
+ORD-10547,2026-06-10,Patricia Green,CUST-5008,Table Lamps,Furniture,East,Pennsylvania,Philadelphia,Sarah Jenkins,1,62.73,5,62.73,59.59,13.11,46.48,Credit Card
+ORD-10017,2026-06-11,Acme Corporation,CUST-1001,Storage Boxes,Office Supplies,East,Massachusetts,Worcester,Robert Chen,3,36.71,0,110.13,110.13,61.91,48.22,PayPal
+ORD-10737,2026-06-11,Jane Smith,CUST-5002,Office Chairs,Furniture,West,California,Sacramento,Michael Chang,1,275.58,5,275.58,261.8,77.31,184.49,Credit Card
+ORD-10040,2026-06-12,Robert Vance,CUST-5009,Binders,Office Supplies,East,Pennsylvania,Pittsburgh,Sarah Jenkins,5,12.05,5,60.25,57.24,33.56,23.68,Bank Transfer
+ORD-10070,2026-06-12,Michael Johnson,CUST-5003,Accessories,Technology,East,Massachusetts,Boston,Robert Chen,1,45.99,5,45.99,43.69,15.11,28.58,Bank Transfer
+ORD-10801,2026-06-12,Patricia Green,CUST-5008,T-shirts,Apparel,West,Washington,Spokane,Jessica Taylor,5,29.17,0,145.85,145.85,67.74,78.11,Bank Transfer
+ORD-10648,2026-06-13,Summit Enterprises,CUST-1009,Backpacks,Apparel,South,Florida,Orlando,James Wilson,4,64.1,10,256.4,230.76,112.47,118.29,Credit Card
+ORD-10730,2026-06-13,Emily Davis,CUST-5004,Tablets,Technology,South,Georgia,Atlanta,James Wilson,4,527.82,5,2111.28,2005.72,745.42,1260.3,Bank Transfer
+ORD-10073,2026-06-14,David Wilson,CUST-5005,Smartphones,Technology,West,Washington,Seattle,Jessica Taylor,3,994.65,5,2983.95,2834.75,764.86,2069.89,Cash
+ORD-10273,2026-06-14,Emily Davis,CUST-5004,Storage Boxes,Office Supplies,East,Massachusetts,Worcester,Robert Chen,9,33.43,0,300.87,300.87,192.55,108.32,Bank Transfer
+ORD-10341,2026-06-14,Omega Solutions,CUST-1005,Laptops,Technology,East,Massachusetts,Boston,Sarah Jenkins,2,1418.95,0,2837.9,2837.9,944.47,1893.43,Bank Transfer
+ORD-10932,2026-06-14,Emily Davis,CUST-5004,Jackets,Apparel,West,California,Sacramento,Michael Chang,1,109.99,5,109.99,104.49,44.51,59.98,Credit Card
+ORD-10880,2026-06-17,TechStart LLC,CUST-1003,Tablets,Technology,East,Pennsylvania,Pittsburgh,Robert Chen,4,524.57,5,2098.28,1993.37,667.78,1325.59,Credit Card
+ORD-10872,2026-06-18,Acme Corporation,CUST-1001,Smartphones,Technology,Central,Ohio,Cleveland,Emma Rodriguez,1,971.67,0,971.67,971.67,338.34,633.33,Credit Card
+ORD-10975,2026-06-18,John Doe,CUST-5001,Sneakers,Apparel,East,Massachusetts,Boston,Robert Chen,2,89.39,10,178.78,160.9,68.54,92.36,PayPal
+ORD-10688,2026-06-19,Jane Smith,CUST-5002,Filing Cabinets,Furniture,South,Florida,Miami,James Wilson,2,177.23,0,354.46,354.46,104.91,249.55,Credit Card
+ORD-10736,2026-06-19,Patricia Green,CUST-5008,Binders,Office Supplies,Central,Illinois,Chicago,Emma Rodriguez,8,11.47,5,91.76,87.17,49.22,37.95,Credit Card
